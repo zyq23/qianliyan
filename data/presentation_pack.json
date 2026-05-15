@@ -1,0 +1,44 @@
+{
+  "latest_assets": {
+    "latest_package_json": "data/exports/20260511-111048-热泵政策解读.json",
+    "latest_display_html": "data/exports/20260511-111048-热泵政策解读.display.html",
+    "exports_index": "data/exports/index.html",
+    "plan_index": "data/publish_scheduler/plan_index.html",
+    "latest_acceptance_json": "data/acceptance/20260508-161800-real-llm-acceptance.json",
+    "acceptance_index": "data/acceptance/acceptance_index.html"
+  },
+  "recommended_demo_order": [
+    "工作台顶部 Demo Status",
+    "工作台阶段总览与执行时间线",
+    "发布计划面板",
+    "结果中心主结果卡",
+    "结果页 display_html",
+    "acceptance_index 或 exports index"
+  ],
+  "screenshot_targets": [
+    {
+      "name": "web_workbench_top",
+      "target": "前端工作台顶部 Demo Status + 阶段总览"
+    },
+    {
+      "name": "web_plan_panel",
+      "target": "前端发布计划面板：任务计数、最近运行、执行按钮"
+    },
+    {
+      "name": "web_result_spotlight",
+      "target": "前端结果中心主结果卡：标题、模式、score、coverage"
+    },
+    {
+      "name": "result_page",
+      "target": "data/exports/20260511-111048-热泵政策解读.display.html"
+    },
+    {
+      "name": "acceptance_index",
+      "target": "data/acceptance/acceptance_index.html"
+    },
+    {
+      "name": "plan_index",
+      "target": "data/publish_scheduler/plan_index.html"
+    }
+  ]
+}

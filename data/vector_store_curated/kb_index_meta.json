@@ -1,0 +1,9 @@
+{
+  "backend": "tfidf",
+  "artifact_path": "tfidf_vectorizer.pkl",
+  "chunk_size": 500,
+  "chunk_overlap": 100,
+  "doc_count": 10,
+  "chunk_count": 25,
+  "source_signature": "8a1ead4079b7ed9ad3526783bf5e2c1b0c2a9e52874d482dadec11b1f66a6795"
+}

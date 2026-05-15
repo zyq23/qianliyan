@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Local environments
+.env
+.venv/
+qianliyan/
+.pip_cache/
+
+# IDE
+.vscode/.ropeproject
+
+# OS
+.DS_Store
+
+# Project data
+data/kb_raw/
+data/kb_processed/
+data/vector_store/
+data/external_cache/
+data/runs/
+data/exports/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/

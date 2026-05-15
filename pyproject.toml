@@ -1,0 +1,67 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qianliyan-multi-agent"
+version = "0.1.0"
+description = "A controllable multi-agent content generation workflow for enterprise WeChat articles."
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+  "pydantic>=2.10,<3.0",
+  "pydantic-settings>=2.6,<3.0",
+  "python-dotenv>=1.0,<2.0",
+  "fastapi>=0.115,<1.0",
+  "uvicorn>=0.30,<1.0",
+]
+
+[project.scripts]
+qianliyan = "app.main:main"
+qianliyan-web = "app.web_main:main"
+qianliyan-demo-smoke = "app.demo_smoke_main:main"
+qianliyan-presentation-pack = "app.presentation_pack_main:main"
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=7.4,<9.0",
+  "pytest-asyncio>=0.23,<1.0",
+  "ruff>=0.11,<1.0",
+  "httpx>=0.27,<1.0",
+]
+workflow = [
+  "langgraph>=0.2,<1.0",
+  "langchain-core>=0.3,<1.0",
+]
+ingest = [
+  "httpx>=0.27,<1.0",
+  "beautifulsoup4>=4.12,<5.0",
+  "lxml>=5.0,<6.0",
+  "readability-lxml>=0.8.1,<1.0",
+  "tenacity>=8.2,<10.0",
+]
+search = [
+  "tavily-python>=0.5,<1.0",
+]
+rag = [
+  "faiss-cpu>=1.8,<2.0",
+  "numpy>=1.26,<3.0",
+  "scikit-learn>=1.5,<2.0",
+]
+rag-semantic = [
+  "fastembed>=0.7,<1.0",
+]
+llm = [
+  "websockets>=12,<16",
+]
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 88

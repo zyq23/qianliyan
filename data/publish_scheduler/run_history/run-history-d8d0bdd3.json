@@ -1,0 +1,16 @@
+{
+  "history_id": "run-history-d8d0bdd3",
+  "plan_id": "plan-77a014c4",
+  "plan_name": "热泵政策解读发布计划",
+  "planned_task_id": "planned-task-ab117ccb",
+  "topic": "热泵政策解读",
+  "scheduled_for": "2026-05-18T09:00:00+08:00",
+  "triggered_at": "2026-05-18T09:00:00+08:00",
+  "finished_at": "2026-05-18T09:00:00+08:00",
+  "success": true,
+  "run_id": "run-c0ebd9f0",
+  "workflow_status": "failed",
+  "result_title": "热泵政策解读：关键信号、现实影响与应对建议",
+  "export_paths": {},
+  "error": ""
+}

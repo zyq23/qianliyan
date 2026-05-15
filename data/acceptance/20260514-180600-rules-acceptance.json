@@ -1,0 +1,990 @@
+{
+  "generated_at": "2026-05-14T18:06:00.738421",
+  "requested_modes": {
+    "use_spark": false,
+    "use_real_tools": false
+  },
+  "cases": [
+    {
+      "slug": "policy-heat-pump-interpretation",
+      "case_name": "policy",
+      "topic": "帮我生成一篇热泵政策解读公众号文章",
+      "status": "finalized",
+      "route_decision": {
+        "strategy": "hybrid",
+        "use_internal_knowledge": true,
+        "use_external_search": true,
+        "next_nodes": [
+          "query_internal_kb",
+          "query_external_sources",
+          "synthesize",
+          "writer"
+        ],
+        "reason": "Task explicitly requires both internal knowledge and external research.",
+        "confidence": 0.98
+      },
+      "runtime_summary": {
+        "planner_mode": "rules",
+        "writer_mode": "rules",
+        "reviewer_mode": "rules",
+        "internal_retrieval_mode": "faiss",
+        "external_retrieval_mode": "mock_external",
+        "used_real_tools": true,
+        "used_llm": false,
+        "requested_use_real_tools": false,
+        "requested_use_llm": false,
+        "warnings": []
+      },
+      "review_report": {
+        "passed": true,
+        "score": 100,
+        "strengths": [
+          "文章包含明确标题。",
+          "文章结构较完整，包含多个分节。",
+          "文章包含结语收束。",
+          "文章保留了参考线索，具备基础可追溯性。",
+          "文章长度达到最小草稿要求。",
+          "草稿已体现一定的证据意识。",
+          "章节正文与已分配证据基本保持一致。"
+        ],
+        "issues": [],
+        "revision_actions": []
+      },
+      "retrieval_summary": {
+        "internal_count": 3,
+        "external_count": 3,
+        "source_coverage_count": 1,
+        "external_titles": [
+          "行业动态：帮我生成一篇热泵政策解读公众号文章",
+          "行业动态：帮我生成一篇热泵政策解读公众号文章 政策 文件 解读",
+          "行业动态：帮我生成一篇热泵政策解读公众号文章 通知 指南 标准"
+        ]
+      },
+      "section_evidence_mapping": [
+        {
+          "heading": "行业背景与现实问题",
+          "objective": "用外部变化建立文章切入点。",
+          "evidence_count": 1,
+          "primary_evidence": {
+            "title": "行业动态：帮我生成一篇热泵政策解读公众号文章 通知 指南 标准",
+            "source_name": "Mock Tavily Search",
+            "source_id": "mock_external_search",
+            "doc_subtype": "",
+            "url": "https://example.com/external/3"
+          }
+        },
+        {
+          "heading": "企业方案如何响应这些变化",
+          "objective": "把外部趋势与企业能力建立连接。",
+          "evidence_count": 1,
+          "primary_evidence": {
+            "title": "政策聚焦 | 工信部等四部门联合印发工业热泵等节能装备高质量发展实施方案",
+            "source_name": "www.gdjikang.com",
+            "source_id": "",
+            "doc_subtype": "policy.guide",
+            "url": "https://www.gdjikang.com/news_29/809.html"
+          }
+        },
+        {
+          "heading": "落地价值与下一步建议",
+          "objective": "强化说服力并收束全文。",
+          "evidence_count": 1,
+          "primary_evidence": {
+            "title": "关于公开征求《空调和热泵智能化长效节能评价标准（征求意见稿）》意见的通知",
+            "source_name": "www.chpa.org.cn",
+            "source_id": "",
+            "doc_subtype": "policy.notice",
+            "url": "https://www.chpa.org.cn/news/detail/8793.html"
+          }
+        }
+      ],
+      "generated_package": {
+        "package_id": "pkg-e8f5fe9b",
+        "run_id": "run-4f7e2902",
+        "task_id": "task-901b5a65",
+        "topic": "帮我生成一篇热泵政策解读公众号文章",
+        "channel": "wechat",
+        "audience": "市场推广负责人",
+        "title": "帮我生成一篇热泵政策解读公众号文章：关键信号、现实影响与应对建议",
+        "body_markdown": "# 帮我生成一篇热泵政策解读公众号文章：关键信号、现实影响与应对建议\n\n围绕“帮我生成一篇热泵政策解读公众号文章”，本文面向市场推广负责人展开分析，围绕政策文件的关键信号、核心要求与落地建议组织内容。\n\n读完后，读者应获得这样的核心认识：让市场推广负责人理解“帮我生成一篇热泵政策解读公众号文章”与其业务目标“生成一篇公众号趋势解读稿”之间的直接价值。\n\n## 行业背景与现实问题\n《行业动态：帮我生成一篇热泵政策解读公众号文章 通知 指南 标准》提到，模拟外部检索结果，覆盖政策变化、行业趋势与技术动态\n围绕最近行业或政策信号、这些变化对读者带来的新挑战，这一节更适合继续补充与本节目标直接相关且可核验的说明。\n\n## 企业方案如何响应这些变化\n《政策聚焦 | 工信部等四部门联合印发工业热泵等节能装备高质量发展实施方案》这份政策解读提到，》，提出加快工业热泵等先进节能装备的研发与推广，为热泵技术在工业节能领域的应用注入强劲政策动能\n围绕企业方案与行业需求的对应关系、内部能力如何解决外部问题，这一节更适合继续补充与本节目标直接相关且可核验的说明。\n\n## 落地价值与下一步建议\n关于公开征求《空调和热泵智能化长效节能评价标准（征求意见稿）》意见的通知这份正式通知提到，关于公开征求《空调和热泵智能化长效节能评价标准（征求意见稿）》意见的通知\n围绕读者可获得的业务价值、下一步了解或合作建议，这一节更适合继续补充与本节目标直接相关且可核验的说明。\n\n## 结语\n如果你也在关注生成一篇公众号趋势解读稿，欢迎进一步交流“帮我生成一篇热泵政策解读公众号文章”的落地路径。\n\n## 参考线索\n- 行业动态：帮我生成一篇热泵政策解读公众号文章 通知 指南 标准 -> https://example.com/external/3\n- 政策聚焦 | 工信部等四部门联合印发工业热泵等节能装备高质量发展实施方案 -> https://www.gdjikang.com/news_29/809.html\n- 关于公开征求《空调和热泵智能化长效节能评价标准（征求意见稿）》意见的通知 -> https://www.chpa.org.cn/news/detail/8793.html\n\n<!-- audience: 市场推广负责人; tone: professional; goal: 生成一篇公众号趋势解读稿 -->",
+        "body_plaintext_excerpt": "帮我生成一篇热泵政策解读公众号文章：关键信号、现实影响与应对建议 围绕“帮我生成一篇热泵政策解读公众号文章”，本文面向市场推广负责人展开分析，围绕政策文件的关键信号、核心要求与落地建议组织内容。 读完后，读者应获得这样的核心认识：让市场推广负责人理解“帮我生成一篇热泵政策解读公众号文章”与其业务目标“生成一篇公众号趋势解读稿”之间的直接价值。 行业背景与现实",
+        "cover_asset": {
+          "cover_svg_path": "data/exports/20260514-180559-帮我生成一篇热泵政策解读公众号文章.cover.svg",
+          "cover_title": "帮我生成一篇热泵政策解读公众号文章：关键信号、现实影响与应对建议",
+          "visual_direction": "稳重政务风",
+          "palette": [
+            "#0F2747",
+            "#1E4E8C",
+            "#DCE8F7"
+          ],
+          "layout_notes": [
+            "顶部保留主标题区，强调公众号封面可读性。",
+            "中部使用两层色块与短标签强化主题识别。",
+            "底部预留品牌或渠道说明位置。"
+          ],
+          "image_prompt": "为公众号文章《帮我生成一篇热泵政策解读公众号文章：关键信号、现实影响与应对建议》生成一张稳重政务风封面图，主色使用 #0F2747, #1E4E8C, #DCE8F7，包含这些标签元素：POLICY / 热泵 / 政策，整体强调专业、清晰、适合市场推广展示。"
+        },
+        "evaluation": {
+          "passed": true,
+          "score": 100,
+          "strengths": [
+            "文章包含明确标题。",
+            "文章结构较完整，包含多个分节。",
+            "文章包含结语收束。",
+            "文章保留了参考线索，具备基础可追溯性。",
+            "文章长度达到最小草稿要求。",
+            "草稿已体现一定的证据意识。",
+            "章节正文与已分配证据基本保持一致。"
+          ],
+          "issues": [],
+          "revision_actions": []
+        },
+        "evidence_digest": {
+          "internal_sources": [
+            {
+              "title": "关于公开征求《空调和热泵智能化长效节能评价标准（征求意见稿）》意见的通知",
+              "source_name": "www.chpa.org.cn",
+              "source_id": "",
+              "source_category": "",
+              "url": "https://www.chpa.org.cn/news/detail/8793.html",
+              "published_at": "2025-11-03",
+              "doc_subtype": "policy.notice",
+              "subtype_reason": ""
+            },
+            {
+              "title": "政策聚焦 | 工信部等四部门联合印发工业热泵等节能装备高质量发展实施方案",
+              "source_name": "www.gdjikang.com",
+              "source_id": "",
+              "source_category": "",
+              "url": "https://www.gdjikang.com/news_29/809.html",
+              "published_at": "2026-03-24",
+              "doc_subtype": "policy.guide",
+              "subtype_reason": ""
+            },
+            {
+              "title": "2022新年贺辞：努力开创热泵发展的新黄金十年",
+              "source_name": "www.chpa.org.cn",
+              "source_id": "",
+              "source_category": "",
+              "url": "https://www.chpa.org.cn/news/detail/7651.html",
+              "published_at": "2022-01-07",
+              "doc_subtype": "policy.standard",
+              "subtype_reason": ""
+            }
+          ],
+          "external_sources": [
+            {
+              "title": "行业动态：帮我生成一篇热泵政策解读公众号文章",
+              "source_name": "Mock Tavily Search",
+              "source_id": "mock_external_search",
+              "source_category": "mock",
+              "url": "https://example.com/external/1",
+              "published_at": "",
+              "doc_subtype": "",
+              "subtype_reason": ""
+            },
+            {
+              "title": "行业动态：帮我生成一篇热泵政策解读公众号文章 政策 文件 解读",
+              "source_name": "Mock Tavily Search",
+              "source_id": "mock_external_search",
+              "source_category": "mock",
+              "url": "https://example.com/external/2",
+              "published_at": "",
+              "doc_subtype": "",
+              "subtype_reason": ""
+            },
+            {
+              "title": "行业动态：帮我生成一篇热泵政策解读公众号文章 通知 指南 标准",
+              "source_name": "Mock Tavily Search",
+              "source_id": "mock_external_search",
+              "source_category": "mock",
+              "url": "https://example.com/external/3",
+              "published_at": "",
+              "doc_subtype": "",
+              "subtype_reason": ""
+            }
+          ],
+          "external_source_coverage": [
+            {
+              "source_id": "mock_external_search",
+              "source_name": "Mock Tavily Search",
+              "source_category": "mock",
+              "selected_domains": [],
+              "coverage_hit": true,
+              "matched_items": 3,
+              "matched_doc_subtypes": [],
+              "matched_titles": [],
+              "matched_reason_lines": []
+            }
+          ],
+          "coverage_report_lines": [
+            "mock_external_search [mock] hit; matched_items=3; subtypes=-; reasons=-; domains=-"
+          ],
+          "primary_citations": [
+            {
+              "section_heading": "行业背景与现实问题",
+              "title": "行业动态：帮我生成一篇热泵政策解读公众号文章 通知 指南 标准",
+              "source_name": "Mock Tavily Search",
+              "url": "https://example.com/external/3",
+              "doc_subtype": ""
+            },
+            {
+              "section_heading": "企业方案如何响应这些变化",
+              "title": "政策聚焦 | 工信部等四部门联合印发工业热泵等节能装备高质量发展实施方案",
+              "source_name": "www.gdjikang.com",
+              "url": "https://www.gdjikang.com/news_29/809.html",
+              "doc_subtype": "policy.guide"
+            },
+            {
+              "section_heading": "落地价值与下一步建议",
+              "title": "关于公开征求《空调和热泵智能化长效节能评价标准（征求意见稿）》意见的通知",
+              "source_name": "www.chpa.org.cn",
+              "url": "https://www.chpa.org.cn/news/detail/8793.html",
+              "doc_subtype": "policy.notice"
+            }
+          ],
+          "source_coverage_count": 1
+        },
+        "runtime_summary": {
+          "planner_mode": "rules",
+          "writer_mode": "rules",
+          "reviewer_mode": "rules",
+          "internal_retrieval_mode": "faiss",
+          "external_retrieval_mode": "mock_external",
+          "used_real_tools": true,
+          "used_llm": false,
+          "requested_use_real_tools": false,
+          "requested_use_llm": false,
+          "warnings": []
+        },
+        "presentation_summary": {
+          "mode_badge": "部分降级",
+          "mode_explanation_lines": [
+            "planner=rules; writer=rules; reviewer=rules",
+            "internal=faiss; external=mock_external; requested_use_llm=false; requested_use_real_tools=false"
+          ],
+          "evaluation_summary": {
+            "passed": true,
+            "score": 100,
+            "strengths": [
+              "文章包含明确标题。",
+              "文章结构较完整，包含多个分节。",
+              "文章包含结语收束。",
+              "文章保留了参考线索，具备基础可追溯性。",
+              "文章长度达到最小草稿要求。"
+            ],
+            "issues": [],
+            "revision_actions": []
+          },
+          "evidence_summary": {
+            "internal_source_count": 3,
+            "external_source_count": 3,
+            "source_coverage_count": 1,
+            "primary_citation_titles": [
+              "行业动态：帮我生成一篇热泵政策解读公众号文章 通知 指南 标准",
+              "政策聚焦 | 工信部等四部门联合印发工业热泵等节能装备高质量发展实施方案",
+              "关于公开征求《空调和热泵智能化长效节能评价标准（征求意见稿）》意见的通知"
+            ],
+            "summary_lines": [
+              "内部证据 3 条，外部证据 3 条，coverage 命中来源 1 个。",
+              "主引用章节涉及：行业背景与现实问题 <- 行业动态：帮我生成一篇热泵政策解读公众号文章 通知 指南 标准；企业方案如何响应这些变化 <- 政策聚焦 | 工信部等四部门联合印发工业热泵等节能装备高质量发展实施方案；落地价值与下一步建议 <- 关于公开征求《空调和热泵智能化长效节能评价标准（征求意见稿）》意见的通知。",
+              "coverage 摘要：mock_external_search [mock] hit; matched_items=3; subtypes=-; reasons=-; domains=-"
+            ]
+          },
+          "coverage_highlights": [
+            {
+              "source_id": "mock_external_search",
+              "source_name": "Mock Tavily Search",
+              "source_category": "mock",
+              "summary_line": "mock_external_search [mock] matched_items=3; subtypes=-; titles=-; reasons=-"
+            }
+          ],
+          "demo_talking_points": [
+            "本次产物标题为《帮我生成一篇热泵政策解读公众号文章：关键信号、现实影响与应对建议》，最终 package 已同时导出文章、JSON、封面和展示页。",
+            "运行模式为 部分降级，planner=rules、writer=rules、reviewer=rules。",
+            "评审结果 passed=true，score=100。",
+            "证据层共汇总内部 3 条、外部 3 条，coverage 命中 1 个来源。"
+          ]
+        },
+        "export_paths": {
+          "markdown": "data/exports/20260514-180559-帮我生成一篇热泵政策解读公众号文章.md",
+          "json": "data/exports/20260514-180559-帮我生成一篇热泵政策解读公众号文章.json",
+          "cover_svg": "data/exports/20260514-180559-帮我生成一篇热泵政策解读公众号文章.cover.svg",
+          "display_markdown": "data/exports/20260514-180559-帮我生成一篇热泵政策解读公众号文章.display.md",
+          "display_html": "data/exports/20260514-180559-帮我生成一篇热泵政策解读公众号文章.display.html",
+          "latest": "data/exports/latest.json",
+          "package_index": "data/exports/index.html"
+        }
+      },
+      "export_paths": {
+        "markdown": "data/exports/20260514-180559-帮我生成一篇热泵政策解读公众号文章.md",
+        "json": "data/exports/20260514-180559-帮我生成一篇热泵政策解读公众号文章.json",
+        "cover_svg": "data/exports/20260514-180559-帮我生成一篇热泵政策解读公众号文章.cover.svg",
+        "display_markdown": "data/exports/20260514-180559-帮我生成一篇热泵政策解读公众号文章.display.md",
+        "display_html": "data/exports/20260514-180559-帮我生成一篇热泵政策解读公众号文章.display.html",
+        "latest": "data/exports/latest.json",
+        "package_index": "data/exports/index.html"
+      },
+      "runtime_warnings": [],
+      "errors": [],
+      "acceptance_failures": []
+    },
+    {
+      "slug": "technical-food-drying",
+      "case_name": "technical",
+      "topic": "低温除湿干化技术在食品加工中的应用",
+      "status": "finalized",
+      "route_decision": {
+        "strategy": "hybrid",
+        "use_internal_knowledge": true,
+        "use_external_search": true,
+        "next_nodes": [
+          "query_internal_kb",
+          "query_external_sources",
+          "synthesize",
+          "writer"
+        ],
+        "reason": "Task explicitly requires both internal knowledge and external research.",
+        "confidence": 0.98
+      },
+      "runtime_summary": {
+        "planner_mode": "rules",
+        "writer_mode": "rules",
+        "reviewer_mode": "rules",
+        "internal_retrieval_mode": "faiss",
+        "external_retrieval_mode": "mock_external",
+        "used_real_tools": true,
+        "used_llm": false,
+        "requested_use_real_tools": false,
+        "requested_use_llm": false,
+        "warnings": []
+      },
+      "review_report": {
+        "passed": true,
+        "score": 90,
+        "strengths": [
+          "文章包含明确标题。",
+          "文章结构较完整，包含多个分节。",
+          "文章包含结语收束。",
+          "文章保留了参考线索，具备基础可追溯性。",
+          "文章长度达到最小草稿要求。",
+          "草稿已体现一定的证据意识。"
+        ],
+        "issues": [
+          "章节《技术原理与参数边界》越界引用了不属于本节的证据《跨界突破｜吉康环境拓展食品烘干领域，夏威夷果项目设备发货》。"
+        ],
+        "revision_actions": [
+          "移除章节中不属于本节的证据表述，避免跨节混用。"
+        ]
+      },
+      "retrieval_summary": {
+        "internal_count": 3,
+        "external_count": 3,
+        "source_coverage_count": 1,
+        "external_titles": [
+          "行业动态：低温除湿干化技术在食品加工中的应用",
+          "行业动态：低温除湿干化技术在食品加工中的应用 工艺 参数 质量",
+          "行业动态：低温除湿干化技术在食品加工中的应用 温湿度 能耗 案例"
+        ]
+      },
+      "section_evidence_mapping": [
+        {
+          "heading": "工艺场景与现实问题",
+          "objective": "说明当前场景中的质量、能耗与过程控制问题。",
+          "evidence_count": 1,
+          "primary_evidence": {
+            "title": "跨界突破｜吉康环境拓展食品烘干领域，夏威夷果项目设备发货",
+            "source_name": "www.gdjikang.com",
+            "source_id": "",
+            "doc_subtype": "internal.technical",
+            "url": "https://www.gdjikang.com/news_28/808.html"
+          }
+        },
+        {
+          "heading": "技术原理与参数边界",
+          "objective": "解释核心技术机理，并明确参数只能写到可核验边界。",
+          "evidence_count": 0,
+          "primary_evidence": null
+        },
+        {
+          "heading": "质量控制与实施建议",
+          "objective": "收束到小试验证、质量控制与落地建议。",
+          "evidence_count": 1,
+          "primary_evidence": {
+            "title": "跨界突破｜吉康环境拓展食品烘干领域，夏威夷果项目设备发货",
+            "source_name": "www.gdjikang.com",
+            "source_id": "",
+            "doc_subtype": "internal.technical",
+            "url": "https://www.gdjikang.com/news_28/808.html"
+          }
+        }
+      ],
+      "generated_package": {
+        "package_id": "pkg-1f3e11c4",
+        "run_id": "run-68909219",
+        "task_id": "task-13ec8427",
+        "topic": "低温除湿干化技术在食品加工中的应用",
+        "channel": "wechat",
+        "audience": "食品加工企业负责人",
+        "title": "低温除湿干化技术在食品加工中的应用：技术原理、应用边界与实施建议",
+        "body_markdown": "# 低温除湿干化技术在食品加工中的应用：技术原理、应用边界与实施建议\n\n围绕“低温除湿干化技术在食品加工中的应用”，本文面向食品加工企业负责人展开分析，围绕技术原理、参数边界与落地应用组织内容。\n\n读完后，读者应获得这样的核心认识：让食品加工企业负责人理解“低温除湿干化技术在食品加工中的应用”与其业务目标“产出一篇兼顾行业趋势与企业方案的公众号文章”之间的直接价值。\n\n## 工艺场景与现实问题\n《跨界突破｜吉康环境拓展食品烘干领域，夏威夷果项目设备发货》提到，此次与佛山某食品公司的合作，是吉康首次将低温干化技术应用于食品加工场景\n跨界突破｜吉康环境拓展食品烘干领域，夏威夷果项目设备发货说明，这类应用首先面对的不是抽象的技术选型，而是现场原有工艺的能耗与热效率问题。以夏威夷果烘干项目为例，公开资料已经把“天然气消耗量大、热效率低”点了出来，因此技术改造的目标应先收敛到节能改造与工艺适配，而不是直接放大成泛化收益结论。\n\n## 技术原理与参数边界\n《跨界突破｜吉康环境拓展食品烘干领域，夏威夷果项目设备发货》提到，此次与佛山某食品公司的合作，是吉康首次将低温干化技术应用于食品加工场景\n\n更稳妥的做法，是先把核心工艺与关键模块、温湿度、能耗、质量指标的可核验边界收束到热源组织方式、循环路径、关键控制点和可核验参数边界，避免在缺少实测曲线时把原理描述直接写成定量结论。\n\n## 质量控制与实施建议\n《跨界突破｜吉康环境拓展食品烘干领域，夏威夷果项目设备发货》提到，此次与佛山某食品公司的合作，是吉康首次将低温干化技术应用于食品加工场景\n围绕质量控制与验证方法、实施路径与下一步建议，这一节更适合继续补充与本节目标直接相关且可核验的说明。\n\n## 结语\n如果你也在关注产出一篇兼顾行业趋势与企业方案的公众号文章，欢迎进一步交流“低温除湿干化技术在食品加工中的应用”的落地路径。\n\n## 参考线索\n- 跨界突破｜吉康环境拓展食品烘干领域，夏威夷果项目设备发货 -> https://www.gdjikang.com/news_28/808.html\n\n<!-- audience: 食品加工企业负责人; tone: professional; goal: 产出一篇兼顾行业趋势与企业方案的公众号文章 -->",
+        "body_plaintext_excerpt": "低温除湿干化技术在食品加工中的应用：技术原理、应用边界与实施建议 围绕“低温除湿干化技术在食品加工中的应用”，本文面向食品加工企业负责人展开分析，围绕技术原理、参数边界与落地应用组织内容。 读完后，读者应获得这样的核心认识：让食品加工企业负责人理解“低温除湿干化技术在食品加工中的应用”与其业务目标“产出一篇兼顾行业趋势与企业方案的公众号文章”之间的直接价值。",
+        "cover_asset": {
+          "cover_svg_path": "data/exports/20260514-180600-低温除湿干化技术在食品加工中的应用.cover.svg",
+          "cover_title": "低温除湿干化技术在食品加工中的应用：技术原理、应用边界与实施建议",
+          "visual_direction": "稳重政务风",
+          "palette": [
+            "#0F2747",
+            "#1E4E8C",
+            "#DCE8F7"
+          ],
+          "layout_notes": [
+            "顶部保留主标题区，强调公众号封面可读性。",
+            "中部使用两层色块与短标签强化主题识别。",
+            "底部预留品牌或渠道说明位置。"
+          ],
+          "image_prompt": "为公众号文章《低温除湿干化技术在食品加工中的应用：技术原理、应用边界与实施建议》生成一张稳重政务风封面图，主色使用 #0F2747, #1E4E8C, #DCE8F7，包含这些标签元素：POLICY / 低温除湿 / 食品加工，整体强调专业、清晰、适合市场推广展示。"
+        },
+        "evaluation": {
+          "passed": true,
+          "score": 90,
+          "strengths": [
+            "文章包含明确标题。",
+            "文章结构较完整，包含多个分节。",
+            "文章包含结语收束。",
+            "文章保留了参考线索，具备基础可追溯性。",
+            "文章长度达到最小草稿要求。",
+            "草稿已体现一定的证据意识。"
+          ],
+          "issues": [
+            "章节《技术原理与参数边界》越界引用了不属于本节的证据《跨界突破｜吉康环境拓展食品烘干领域，夏威夷果项目设备发货》。"
+          ],
+          "revision_actions": [
+            "移除章节中不属于本节的证据表述，避免跨节混用。"
+          ]
+        },
+        "evidence_digest": {
+          "internal_sources": [
+            {
+              "title": "喜报 | 获国家认可！吉康环境高效低碳低温干化装备入选重磅权威目录",
+              "source_name": "www.gdjikang.com",
+              "source_id": "",
+              "source_category": "",
+              "url": "https://www.gdjikang.com/news_28/795.html",
+              "published_at": "2025-12-20",
+              "doc_subtype": "internal.technical",
+              "subtype_reason": ""
+            },
+            {
+              "title": "从实验室到生产应用：吉康环境产学研融合破解低温干化设备能效评估难题",
+              "source_name": "www.gdjikang.com",
+              "source_id": "",
+              "source_category": "",
+              "url": "https://www.gdjikang.com/news_28/787.html",
+              "published_at": "2025-07-10",
+              "doc_subtype": "internal.technical",
+              "subtype_reason": ""
+            },
+            {
+              "title": "跨界突破｜吉康环境拓展食品烘干领域，夏威夷果项目设备发货",
+              "source_name": "www.gdjikang.com",
+              "source_id": "",
+              "source_category": "",
+              "url": "https://www.gdjikang.com/news_28/808.html",
+              "published_at": "2026-03-19",
+              "doc_subtype": "internal.technical",
+              "subtype_reason": ""
+            }
+          ],
+          "external_sources": [
+            {
+              "title": "行业动态：低温除湿干化技术在食品加工中的应用",
+              "source_name": "Mock Tavily Search",
+              "source_id": "mock_external_search",
+              "source_category": "mock",
+              "url": "https://example.com/external/1",
+              "published_at": "",
+              "doc_subtype": "",
+              "subtype_reason": ""
+            },
+            {
+              "title": "行业动态：低温除湿干化技术在食品加工中的应用 工艺 参数 质量",
+              "source_name": "Mock Tavily Search",
+              "source_id": "mock_external_search",
+              "source_category": "mock",
+              "url": "https://example.com/external/2",
+              "published_at": "",
+              "doc_subtype": "",
+              "subtype_reason": ""
+            },
+            {
+              "title": "行业动态：低温除湿干化技术在食品加工中的应用 温湿度 能耗 案例",
+              "source_name": "Mock Tavily Search",
+              "source_id": "mock_external_search",
+              "source_category": "mock",
+              "url": "https://example.com/external/3",
+              "published_at": "",
+              "doc_subtype": "",
+              "subtype_reason": ""
+            }
+          ],
+          "external_source_coverage": [
+            {
+              "source_id": "mock_external_search",
+              "source_name": "Mock Tavily Search",
+              "source_category": "mock",
+              "selected_domains": [],
+              "coverage_hit": true,
+              "matched_items": 3,
+              "matched_doc_subtypes": [],
+              "matched_titles": [],
+              "matched_reason_lines": []
+            }
+          ],
+          "coverage_report_lines": [
+            "mock_external_search [mock] hit; matched_items=3; subtypes=-; reasons=-; domains=-"
+          ],
+          "primary_citations": [
+            {
+              "section_heading": "工艺场景与现实问题",
+              "title": "跨界突破｜吉康环境拓展食品烘干领域，夏威夷果项目设备发货",
+              "source_name": "www.gdjikang.com",
+              "url": "https://www.gdjikang.com/news_28/808.html",
+              "doc_subtype": "internal.technical"
+            },
+            {
+              "section_heading": "质量控制与实施建议",
+              "title": "跨界突破｜吉康环境拓展食品烘干领域，夏威夷果项目设备发货",
+              "source_name": "www.gdjikang.com",
+              "url": "https://www.gdjikang.com/news_28/808.html",
+              "doc_subtype": "internal.technical"
+            }
+          ],
+          "source_coverage_count": 1
+        },
+        "runtime_summary": {
+          "planner_mode": "rules",
+          "writer_mode": "rules",
+          "reviewer_mode": "rules",
+          "internal_retrieval_mode": "faiss",
+          "external_retrieval_mode": "mock_external",
+          "used_real_tools": true,
+          "used_llm": false,
+          "requested_use_real_tools": false,
+          "requested_use_llm": false,
+          "warnings": []
+        },
+        "presentation_summary": {
+          "mode_badge": "部分降级",
+          "mode_explanation_lines": [
+            "planner=rules; writer=rules; reviewer=rules",
+            "internal=faiss; external=mock_external; requested_use_llm=false; requested_use_real_tools=false"
+          ],
+          "evaluation_summary": {
+            "passed": true,
+            "score": 90,
+            "strengths": [
+              "文章包含明确标题。",
+              "文章结构较完整，包含多个分节。",
+              "文章包含结语收束。",
+              "文章保留了参考线索，具备基础可追溯性。",
+              "文章长度达到最小草稿要求。"
+            ],
+            "issues": [
+              "章节《技术原理与参数边界》越界引用了不属于本节的证据《跨界突破｜吉康环境拓展食品烘干领域，夏威夷果项目设备发货》。"
+            ],
+            "revision_actions": [
+              "移除章节中不属于本节的证据表述，避免跨节混用。"
+            ]
+          },
+          "evidence_summary": {
+            "internal_source_count": 3,
+            "external_source_count": 3,
+            "source_coverage_count": 1,
+            "primary_citation_titles": [
+              "跨界突破｜吉康环境拓展食品烘干领域，夏威夷果项目设备发货",
+              "跨界突破｜吉康环境拓展食品烘干领域，夏威夷果项目设备发货"
+            ],
+            "summary_lines": [
+              "内部证据 3 条，外部证据 3 条，coverage 命中来源 1 个。",
+              "主引用章节涉及：工艺场景与现实问题 <- 跨界突破｜吉康环境拓展食品烘干领域，夏威夷果项目设备发货；质量控制与实施建议 <- 跨界突破｜吉康环境拓展食品烘干领域，夏威夷果项目设备发货。",
+              "coverage 摘要：mock_external_search [mock] hit; matched_items=3; subtypes=-; reasons=-; domains=-"
+            ]
+          },
+          "coverage_highlights": [
+            {
+              "source_id": "mock_external_search",
+              "source_name": "Mock Tavily Search",
+              "source_category": "mock",
+              "summary_line": "mock_external_search [mock] matched_items=3; subtypes=-; titles=-; reasons=-"
+            }
+          ],
+          "demo_talking_points": [
+            "本次产物标题为《低温除湿干化技术在食品加工中的应用：技术原理、应用边界与实施建议》，最终 package 已同时导出文章、JSON、封面和展示页。",
+            "运行模式为 部分降级，planner=rules、writer=rules、reviewer=rules。",
+            "评审结果 passed=true，score=90。",
+            "证据层共汇总内部 3 条、外部 3 条，coverage 命中 1 个来源。",
+            "修改建议已随 package 固化，可直接展示 reviewer 给出的后续优化动作。"
+          ]
+        },
+        "export_paths": {
+          "markdown": "data/exports/20260514-180600-低温除湿干化技术在食品加工中的应用.md",
+          "json": "data/exports/20260514-180600-低温除湿干化技术在食品加工中的应用.json",
+          "cover_svg": "data/exports/20260514-180600-低温除湿干化技术在食品加工中的应用.cover.svg",
+          "display_markdown": "data/exports/20260514-180600-低温除湿干化技术在食品加工中的应用.display.md",
+          "display_html": "data/exports/20260514-180600-低温除湿干化技术在食品加工中的应用.display.html",
+          "latest": "data/exports/latest.json",
+          "package_index": "data/exports/index.html"
+        }
+      },
+      "export_paths": {
+        "markdown": "data/exports/20260514-180600-低温除湿干化技术在食品加工中的应用.md",
+        "json": "data/exports/20260514-180600-低温除湿干化技术在食品加工中的应用.json",
+        "cover_svg": "data/exports/20260514-180600-低温除湿干化技术在食品加工中的应用.cover.svg",
+        "display_markdown": "data/exports/20260514-180600-低温除湿干化技术在食品加工中的应用.display.md",
+        "display_html": "data/exports/20260514-180600-低温除湿干化技术在食品加工中的应用.display.html",
+        "latest": "data/exports/latest.json",
+        "package_index": "data/exports/index.html"
+      },
+      "runtime_warnings": [],
+      "errors": [],
+      "acceptance_failures": [
+        "has_empty_sections"
+      ]
+    },
+    {
+      "slug": "company-jikang-intro",
+      "case_name": "company",
+      "topic": "吉康环境公司介绍",
+      "status": "finalized",
+      "route_decision": {
+        "strategy": "hybrid",
+        "use_internal_knowledge": true,
+        "use_external_search": true,
+        "next_nodes": [
+          "query_internal_kb",
+          "query_external_sources",
+          "synthesize",
+          "writer"
+        ],
+        "reason": "Task explicitly requires both internal knowledge and external research.",
+        "confidence": 0.98
+      },
+      "runtime_summary": {
+        "planner_mode": "rules",
+        "writer_mode": "rules",
+        "reviewer_mode": "rules",
+        "internal_retrieval_mode": "faiss",
+        "external_retrieval_mode": "mock_external",
+        "used_real_tools": true,
+        "used_llm": false,
+        "requested_use_real_tools": false,
+        "requested_use_llm": false,
+        "warnings": []
+      },
+      "review_report": {
+        "passed": true,
+        "score": 100,
+        "strengths": [
+          "文章包含明确标题。",
+          "文章结构较完整，包含多个分节。",
+          "文章包含结语收束。",
+          "文章保留了参考线索，具备基础可追溯性。",
+          "文章长度达到最小草稿要求。",
+          "草稿已体现一定的证据意识。",
+          "章节正文与已分配证据基本保持一致。"
+        ],
+        "issues": [],
+        "revision_actions": []
+      },
+      "retrieval_summary": {
+        "internal_count": 4,
+        "external_count": 3,
+        "source_coverage_count": 1,
+        "external_titles": [
+          "行业动态：吉康环境公司介绍",
+          "行业动态：吉康环境公司介绍 企业介绍 核心能力",
+          "行业动态：吉康环境公司介绍 产品体系 应用场景"
+        ]
+      },
+      "section_evidence_mapping": [
+        {
+          "heading": "企业背景与业务定位",
+          "objective": "说明公司定位、成立背景和主营方向。",
+          "evidence_count": 1,
+          "primary_evidence": {
+            "title": "南海丹灶女企协到访吉康环境 共探AI赋能企业高质量发展",
+            "source_name": "www.gdjikang.com",
+            "source_id": "",
+            "doc_subtype": "internal.technical",
+            "url": "https://www.gdjikang.com/news_28/791.html"
+          }
+        },
+        {
+          "heading": "产品体系与核心能力",
+          "objective": "介绍产品线、方案能力和适用场景。",
+          "evidence_count": 1,
+          "primary_evidence": {
+            "title": "吉康环境与科大讯飞共探AI+环保创新路径",
+            "source_name": "www.gdjikang.com",
+            "source_id": "",
+            "doc_subtype": "internal.technical",
+            "url": "https://www.gdjikang.com/news_28/794.html"
+          }
+        },
+        {
+          "heading": "客户价值与合作建议",
+          "objective": "总结企业价值并给出合作导向。",
+          "evidence_count": 1,
+          "primary_evidence": {
+            "title": "南海丹灶女企协到访吉康环境 共探AI赋能企业高质量发展",
+            "source_name": "www.gdjikang.com",
+            "source_id": "",
+            "doc_subtype": "internal.technical",
+            "url": "https://www.gdjikang.com/news_28/791.html"
+          }
+        }
+      ],
+      "generated_package": {
+        "package_id": "pkg-24af219e",
+        "run_id": "run-1d254ab3",
+        "task_id": "task-4fbb1a37",
+        "topic": "吉康环境公司介绍",
+        "channel": "wechat",
+        "audience": "潜在客户与合作伙伴",
+        "title": "吉康环境公司介绍：企业定位、产品体系与客户价值",
+        "body_markdown": "# 吉康环境公司介绍：企业定位、产品体系与客户价值\n\n围绕“吉康环境公司介绍”，本文面向潜在客户与合作伙伴展开分析，围绕企业定位、产品体系与客户价值组织内容。\n\n读完后，读者应获得这样的核心认识：让潜在客户与合作伙伴理解“吉康环境公司介绍”与其业务目标“产出一篇公司介绍公众号文章”之间的直接价值。\n\n## 企业背景与业务定位\n《南海丹灶女企协到访吉康环境 共探AI赋能企业高质量发展》提到，吉康环境总经理黄冠英介绍了公司依托AI算法优化污泥干化处理流程、提升资源循环利用效率的实践成果，展示了智能系统如何助力产业项目的精准设计与成本管控；广东吉康环境系统科技有限公司由拥有30余年暖通制冷行业经验的广东西屋康达空调有限公司(中外合资)引进美国先进技术，联合企业高管团队共同出资组建，并聚集一群志同道合的伙伴，深耕污泥低温干化减量处理赛道，通过持续的研发投入与市场拓展，为客户提供从污泥到多元工业物料的定制化低温除湿干化方案，以高效减量、节能降耗产品守护生态环境，助力全球低碳发展\n围绕企业成立背景与团队积累、聚焦的核心业务方向，这一节更适合继续补充与本节目标直接相关且可核验的说明。\n\n## 产品体系与核心能力\n《吉康环境与科大讯飞共探AI+环保创新路径》提到，广东吉康环境系统科技有限公司由拥有30余年暖通制冷行业经验的广东西屋康达空调有限公司(中外合资)引进美国先进技术，联合企业高管团队共同出资组建，并聚集一群志同道合的伙伴，深耕污泥低温干化减量处理赛道，通过持续的研发投入与市场拓展，为客户提供从污泥到多元工业物料的定制化低温除湿干化方案，以高效减量、节能降耗产品守护生态环境，助力全球低碳发展\n围绕主要机组或方案体系、适用行业与场景能力，这一节更适合继续补充与本节目标直接相关且可核验的说明。\n\n## 客户价值与合作建议\n《南海丹灶女企协到访吉康环境 共探AI赋能企业高质量发展》提到，吉康环境总经理黄冠英介绍了公司依托AI算法优化污泥干化处理流程、提升资源循环利用效率的实践成果，展示了智能系统如何助力产业项目的精准设计与成本管控；广东吉康环境系统科技有限公司由拥有30余年暖通制冷行业经验的广东西屋康达空调有限公司(中外合资)引进美国先进技术，联合企业高管团队共同出资组建，并聚集一群志同道合的伙伴，深耕污泥低温干化减量处理赛道，通过持续的研发投入与市场拓展，为客户提供从污泥到多元工业物料的定制化低温除湿干化方案，以高效减量、节能降耗产品守护生态环境，助力全球低碳发展\n围绕客户可获得的核心价值、适合进一步沟通的方向，这一节更适合继续补充与本节目标直接相关且可核验的说明。\n\n## 结语\n如果你也在关注产出一篇公司介绍公众号文章，欢迎进一步交流“吉康环境公司介绍”的落地路径。\n\n## 参考线索\n- 南海丹灶女企协到访吉康环境 共探AI赋能企业高质量发展 -> https://www.gdjikang.com/news_28/791.html\n- 吉康环境与科大讯飞共探AI+环保创新路径 -> https://www.gdjikang.com/news_28/794.html\n\n<!-- audience: 潜在客户与合作伙伴; tone: professional; goal: 产出一篇公司介绍公众号文章 -->",
+        "body_plaintext_excerpt": "吉康环境公司介绍：企业定位、产品体系与客户价值 围绕“吉康环境公司介绍”，本文面向潜在客户与合作伙伴展开分析，围绕企业定位、产品体系与客户价值组织内容。 读完后，读者应获得这样的核心认识：让潜在客户与合作伙伴理解“吉康环境公司介绍”与其业务目标“产出一篇公司介绍公众号文章”之间的直接价值。 企业背景与业务定位 《南海丹灶女企协到访吉康环境 共探AI赋能企业高",
+        "cover_asset": {
+          "cover_svg_path": "data/exports/20260514-180600-吉康环境公司介绍.cover.svg",
+          "cover_title": "吉康环境公司介绍：企业定位、产品体系与客户价值",
+          "visual_direction": "技术蓝图风",
+          "palette": [
+            "#0B2239",
+            "#118AB2",
+            "#D9F0FF"
+          ],
+          "layout_notes": [
+            "顶部保留主标题区，强调公众号封面可读性。",
+            "中部使用两层色块与短标签强化主题识别。",
+            "底部预留品牌或渠道说明位置。"
+          ],
+          "image_prompt": "为公众号文章《吉康环境公司介绍：企业定位、产品体系与客户价值》生成一张技术蓝图风封面图，主色使用 #0B2239, #118AB2, #D9F0FF，包含这些标签元素：TECHNICAL / 吉康环境 / 低温干化，整体强调专业、清晰、适合市场推广展示。"
+        },
+        "evaluation": {
+          "passed": true,
+          "score": 100,
+          "strengths": [
+            "文章包含明确标题。",
+            "文章结构较完整，包含多个分节。",
+            "文章包含结语收束。",
+            "文章保留了参考线索，具备基础可追溯性。",
+            "文章长度达到最小草稿要求。",
+            "草稿已体现一定的证据意识。",
+            "章节正文与已分配证据基本保持一致。"
+          ],
+          "issues": [],
+          "revision_actions": []
+        },
+        "evidence_digest": {
+          "internal_sources": [
+            {
+              "title": "吉康环境与科大讯飞共探AI+环保创新路径",
+              "source_name": "www.gdjikang.com",
+              "source_id": "",
+              "source_category": "",
+              "url": "https://www.gdjikang.com/news_28/794.html",
+              "published_at": "2025-10-24",
+              "doc_subtype": "internal.technical",
+              "subtype_reason": ""
+            },
+            {
+              "title": "南海丹灶女企协到访吉康环境 共探AI赋能企业高质量发展",
+              "source_name": "www.gdjikang.com",
+              "source_id": "",
+              "source_category": "",
+              "url": "https://www.gdjikang.com/news_28/791.html",
+              "published_at": "2025-07-24",
+              "doc_subtype": "internal.technical",
+              "subtype_reason": ""
+            },
+            {
+              "title": "欢迎丹灶镇领导莅临吉康环境考察指导！",
+              "source_name": "www.gdjikang.com",
+              "source_id": "",
+              "source_category": "",
+              "url": "https://www.gdjikang.com/news_28/780.html",
+              "published_at": "2025-03-13",
+              "doc_subtype": "internal.technical",
+              "subtype_reason": ""
+            },
+            {
+              "title": "喜报 | 获国家认可！吉康环境高效低碳低温干化装备入选重磅权威目录",
+              "source_name": "www.gdjikang.com",
+              "source_id": "",
+              "source_category": "",
+              "url": "https://www.gdjikang.com/news_28/795.html",
+              "published_at": "2025-12-20",
+              "doc_subtype": "internal.technical",
+              "subtype_reason": ""
+            }
+          ],
+          "external_sources": [
+            {
+              "title": "行业动态：吉康环境公司介绍",
+              "source_name": "Mock Tavily Search",
+              "source_id": "mock_external_search",
+              "source_category": "mock",
+              "url": "https://example.com/external/1",
+              "published_at": "",
+              "doc_subtype": "",
+              "subtype_reason": ""
+            },
+            {
+              "title": "行业动态：吉康环境公司介绍 企业介绍 核心能力",
+              "source_name": "Mock Tavily Search",
+              "source_id": "mock_external_search",
+              "source_category": "mock",
+              "url": "https://example.com/external/2",
+              "published_at": "",
+              "doc_subtype": "",
+              "subtype_reason": ""
+            },
+            {
+              "title": "行业动态：吉康环境公司介绍 产品体系 应用场景",
+              "source_name": "Mock Tavily Search",
+              "source_id": "mock_external_search",
+              "source_category": "mock",
+              "url": "https://example.com/external/3",
+              "published_at": "",
+              "doc_subtype": "",
+              "subtype_reason": ""
+            }
+          ],
+          "external_source_coverage": [
+            {
+              "source_id": "mock_external_search",
+              "source_name": "Mock Tavily Search",
+              "source_category": "mock",
+              "selected_domains": [],
+              "coverage_hit": true,
+              "matched_items": 3,
+              "matched_doc_subtypes": [],
+              "matched_titles": [],
+              "matched_reason_lines": []
+            }
+          ],
+          "coverage_report_lines": [
+            "mock_external_search [mock] hit; matched_items=3; subtypes=-; reasons=-; domains=-"
+          ],
+          "primary_citations": [
+            {
+              "section_heading": "企业背景与业务定位",
+              "title": "南海丹灶女企协到访吉康环境 共探AI赋能企业高质量发展",
+              "source_name": "www.gdjikang.com",
+              "url": "https://www.gdjikang.com/news_28/791.html",
+              "doc_subtype": "internal.technical"
+            },
+            {
+              "section_heading": "产品体系与核心能力",
+              "title": "吉康环境与科大讯飞共探AI+环保创新路径",
+              "source_name": "www.gdjikang.com",
+              "url": "https://www.gdjikang.com/news_28/794.html",
+              "doc_subtype": "internal.technical"
+            },
+            {
+              "section_heading": "客户价值与合作建议",
+              "title": "南海丹灶女企协到访吉康环境 共探AI赋能企业高质量发展",
+              "source_name": "www.gdjikang.com",
+              "url": "https://www.gdjikang.com/news_28/791.html",
+              "doc_subtype": "internal.technical"
+            }
+          ],
+          "source_coverage_count": 1
+        },
+        "runtime_summary": {
+          "planner_mode": "rules",
+          "writer_mode": "rules",
+          "reviewer_mode": "rules",
+          "internal_retrieval_mode": "faiss",
+          "external_retrieval_mode": "mock_external",
+          "used_real_tools": true,
+          "used_llm": false,
+          "requested_use_real_tools": false,
+          "requested_use_llm": false,
+          "warnings": []
+        },
+        "presentation_summary": {
+          "mode_badge": "部分降级",
+          "mode_explanation_lines": [
+            "planner=rules; writer=rules; reviewer=rules",
+            "internal=faiss; external=mock_external; requested_use_llm=false; requested_use_real_tools=false"
+          ],
+          "evaluation_summary": {
+            "passed": true,
+            "score": 100,
+            "strengths": [
+              "文章包含明确标题。",
+              "文章结构较完整，包含多个分节。",
+              "文章包含结语收束。",
+              "文章保留了参考线索，具备基础可追溯性。",
+              "文章长度达到最小草稿要求。"
+            ],
+            "issues": [],
+            "revision_actions": []
+          },
+          "evidence_summary": {
+            "internal_source_count": 4,
+            "external_source_count": 3,
+            "source_coverage_count": 1,
+            "primary_citation_titles": [
+              "南海丹灶女企协到访吉康环境 共探AI赋能企业高质量发展",
+              "吉康环境与科大讯飞共探AI+环保创新路径",
+              "南海丹灶女企协到访吉康环境 共探AI赋能企业高质量发展"
+            ],
+            "summary_lines": [
+              "内部证据 4 条，外部证据 3 条，coverage 命中来源 1 个。",
+              "主引用章节涉及：企业背景与业务定位 <- 南海丹灶女企协到访吉康环境 共探AI赋能企业高质量发展；产品体系与核心能力 <- 吉康环境与科大讯飞共探AI+环保创新路径；客户价值与合作建议 <- 南海丹灶女企协到访吉康环境 共探AI赋能企业高质量发展。",
+              "coverage 摘要：mock_external_search [mock] hit; matched_items=3; subtypes=-; reasons=-; domains=-"
+            ]
+          },
+          "coverage_highlights": [
+            {
+              "source_id": "mock_external_search",
+              "source_name": "Mock Tavily Search",
+              "source_category": "mock",
+              "summary_line": "mock_external_search [mock] matched_items=3; subtypes=-; titles=-; reasons=-"
+            }
+          ],
+          "demo_talking_points": [
+            "本次产物标题为《吉康环境公司介绍：企业定位、产品体系与客户价值》，最终 package 已同时导出文章、JSON、封面和展示页。",
+            "运行模式为 部分降级，planner=rules、writer=rules、reviewer=rules。",
+            "评审结果 passed=true，score=100。",
+            "证据层共汇总内部 4 条、外部 3 条，coverage 命中 1 个来源。"
+          ]
+        },
+        "export_paths": {
+          "markdown": "data/exports/20260514-180600-吉康环境公司介绍.md",
+          "json": "data/exports/20260514-180600-吉康环境公司介绍.json",
+          "cover_svg": "data/exports/20260514-180600-吉康环境公司介绍.cover.svg",
+          "display_markdown": "data/exports/20260514-180600-吉康环境公司介绍.display.md",
+          "display_html": "data/exports/20260514-180600-吉康环境公司介绍.display.html",
+          "latest": "data/exports/latest.json",
+          "package_index": "data/exports/index.html"
+        }
+      },
+      "export_paths": {
+        "markdown": "data/exports/20260514-180600-吉康环境公司介绍.md",
+        "json": "data/exports/20260514-180600-吉康环境公司介绍.json",
+        "cover_svg": "data/exports/20260514-180600-吉康环境公司介绍.cover.svg",
+        "display_markdown": "data/exports/20260514-180600-吉康环境公司介绍.display.md",
+        "display_html": "data/exports/20260514-180600-吉康环境公司介绍.display.html",
+        "latest": "data/exports/latest.json",
+        "package_index": "data/exports/index.html"
+      },
+      "runtime_warnings": [],
+      "errors": [],
+      "acceptance_failures": []
+    }
+  ]
+}

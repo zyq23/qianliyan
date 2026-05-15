@@ -1,0 +1,1610 @@
+{
+  "generated_at": "2026-05-08T15:44:37",
+  "cases": [
+    {
+      "slug": "policy-trend",
+      "topic": "热泵行业政策动态",
+      "audience": "市场推广负责人",
+      "goal": "生成一篇公众号趋势解读稿",
+      "keywords": [
+        "热泵",
+        "政策",
+        "趋势"
+      ],
+      "runtime_summary": {
+        "planner_mode": "spark",
+        "writer_mode": "spark",
+        "reviewer_mode": "spark",
+        "internal_retrieval_mode": "faiss",
+        "external_retrieval_mode": "source_registry_collect_dedupe_extract",
+        "used_llm": true,
+        "used_real_tools": true,
+        "requested_use_llm": true,
+        "requested_use_real_tools": true,
+        "runtime_warnings": [],
+        "status": "finalized"
+      },
+      "review_report": {
+        "passed": true,
+        "score": 98,
+        "strengths": [
+          "文章包含明确标题。",
+          "文章结构较完整，包含多个分节。",
+          "文章包含结语收束。",
+          "文章保留了参考线索，具备基础可追溯性。",
+          "文章长度达到最小草稿要求。",
+          "草稿已体现一定的证据意识。",
+          "章节正文与已分配证据基本保持一致。",
+          "内容主题明确，针对热泵行业政策动态进行解读，符合市场推广负责人的需求。",
+          "文章结构合理，逻辑清晰，按照标题、正文、落地价值与下一步建议的结构进行组织。",
+          "技术/政策表述准确，引用了官方文件和权威来源，确保信息的准确性。",
+          "证据使用克制且专业，没有过度夸大或误导读者。",
+          "整体适合企业市场推广场景，能够为企业提供有价值的参考和指导。"
+        ],
+        "issues": [
+          "文章中存在一些拼写错误，例如“发改环资”应为“发改环资委”，需要修正以提高文章的专业度。",
+          "虽然文章提到了国家发展改革委的负责同志，但没有提供具体的发言或观点，可以进一步补充以增加文章的深度。"
+        ],
+        "revision_actions": [
+          "对拼写错误进行修正，如将“发改环资”改为“发改环资委”。",
+          "补充国家发展改革委的负责同志的具体发言或观点，以增强文章的权威性和说服力。",
+          "添加具体的执行步骤和案例分析，使建议更加具体可行。"
+        ]
+      },
+      "acceptance_failures": [],
+      "content_plan": {
+        "title": "热泵行业政策动态：关键信号、现实影响与应对建议",
+        "angle": "围绕政策文件的关键信号、核心要求与落地建议组织内容。",
+        "target_takeaway": "让市场推广负责人理解“热泵行业政策动态”与其业务目标“生成一篇公众号趋势解读稿”之间的直接价值。",
+        "retrieval_queries": [
+          "热泵行业政策动态",
+          "热泵行业政策动态 政策 文件 解读",
+          "热泵行业政策动态 通知 指南 标准",
+          "热泵行业政策动态 行业 影响 应对"
+        ],
+        "outline": [
+          {
+            "heading": "行业背景与现实问题",
+            "objective": "用外部变化建立文章切入点。",
+            "source_preference": "external",
+            "key_points": [
+              "最近行业或政策信号",
+              "这些变化对读者带来的新挑战"
+            ]
+          },
+          {
+            "heading": "企业方案如何响应这些变化",
+            "objective": "把外部趋势与企业能力建立连接。",
+            "source_preference": "hybrid",
+            "key_points": [
+              "企业方案与行业需求的对应关系",
+              "内部能力如何解决外部问题"
+            ]
+          },
+          {
+            "heading": "落地价值与下一步建议",
+            "objective": "强化说服力并收束全文。",
+            "source_preference": "hybrid",
+            "key_points": [
+              "读者可获得的业务价值",
+              "下一步了解或合作建议"
+            ]
+          }
+        ]
+      },
+      "writer_material_pack": {
+        "global_writing_guidance": [
+          "先围绕提纲写作，再使用证据支撑关键判断。",
+          "优先引用与章节目标最贴近的证据，不要堆砌所有检索结果。",
+          "面向市场推广负责人，保持professional语气。"
+        ],
+        "sections": [
+          {
+            "heading": "行业背景与现实问题",
+            "objective": "用外部变化建立文章切入点。",
+            "source_preference": "external",
+            "key_points": [
+              "最近行业或政策信号",
+              "这些变化对读者带来的新挑战"
+            ],
+            "selected_evidence": [
+              {
+                "title": "关于印发《推动热泵行业高质量发展行动方案》的通知(发改环资 ...",
+                "source_name": "国家发改委",
+                "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202504/t20250402_1396954.html",
+                "doc_subtype": "policy.guide"
+              }
+            ]
+          },
+          {
+            "heading": "企业方案如何响应这些变化",
+            "objective": "把外部趋势与企业能力建立连接。",
+            "source_preference": "hybrid",
+            "key_points": [
+              "企业方案与行业需求的对应关系",
+              "内部能力如何解决外部问题"
+            ],
+            "selected_evidence": [
+              {
+                "title": "国家发展改革委有关负责同志就《推动热泵行业高质量发展行动方案 ...",
+                "source_name": "国家发改委",
+                "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202504/t20250402_1396972.html",
+                "doc_subtype": "policy.guide"
+              }
+            ]
+          },
+          {
+            "heading": "落地价值与下一步建议",
+            "objective": "强化说服力并收束全文。",
+            "source_preference": "hybrid",
+            "key_points": [
+              "读者可获得的业务价值",
+              "下一步了解或合作建议"
+            ],
+            "selected_evidence": [
+              {
+                "title": "加快热泵技术推广应用培育热泵绿色低碳产业 - 发展改革委",
+                "source_name": "国家发改委",
+                "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202504/t20250408_1397092.html",
+                "doc_subtype": "policy.guide"
+              }
+            ]
+          }
+        ]
+      },
+      "draft_article": "# 热泵行业政策动态：关键信号、现实影响与应对建议\n\n围绕“热泵行业政策动态”，本文面向市场推广负责人展开分析，围绕政策文件的关键信号、核心要求与落地建议组织内容，帮助读者把握关键信息并形成可执行判断。\n\n## 行业背景与现实问题\n关于印发《推动热泵行业高质量发展行动方案》的通知(发改环资 ...属于公开政策解读材料，至少可以用来确认本节讨论的政策方向与执行关注点。\n\n对市场推广负责人来说，更重要的不是先放大地方补贴或地区差异，而是先把政策关注点翻译成客户真正关心的应用场景、项目边界和节能改造价值。\n\n## 企业方案如何响应这些变化\n国家发展改革委有关负责同志就《推动热泵行业高质量发展行动方案 ...》显示，在热泵产业升级方面，重点是推动热泵设计、生产、维护、技术等重点环节优化提升\n\n更稳妥的动作是把对外叙事收拢到可核验能力，例如适用场景、交付经验、运维保障和已有案例，避免在配套细则尚未充分展开时提前承诺具体红利。\n\n## 落地价值与下一步建议\n《加快热泵技术推广应用培育热泵绿色低碳产业 - 发展改革委》属于公开政策解读材料，至少可以用来确认本节讨论的政策方向与执行关注点。\n\n下一步更值得跟踪的是正式通知、解读口径和地方执行安排是否继续细化；市场推广端可以同步更新宣传材料、客户问答与项目筛选标准，先把可核验信息沉淀成统一口径。\n\n## 结语\n围绕热泵行业政策动态，更稳妥的下一步是持续跟踪正式文件、适用条款和一线应用反馈，再据此更新内部判断与后续动作。\n\n## 参考线索\n- 关于印发《推动热泵行业高质量发展行动方案》的通知(发改环资 ... -> https://www.ndrc.gov.cn/xxgk/zcfb/tz/202504/t20250402_1396954.html\n- 国家发展改革委有关负责同志就《推动热泵行业高质量发展行动方案 ... -> https://www.ndrc.gov.cn/xxgk/jd/jd/202504/t20250402_1396972.html\n- 加快热泵技术推广应用培育热泵绿色低碳产业 - 发展改革委 -> https://www.ndrc.gov.cn/xxgk/jd/jd/202504/t20250408_1397092.html\n\n<!-- audience: 市场推广负责人; tone: professional; goal: 生成一篇公众号趋势解读稿 -->",
+      "generated_package": {
+        "package_id": "pkg-3b1174d3",
+        "run_id": "run-95e49e20",
+        "task_id": "task-28343301",
+        "topic": "热泵行业政策动态",
+        "channel": "wechat",
+        "audience": "市场推广负责人",
+        "title": "热泵行业政策动态：关键信号、现实影响与应对建议",
+        "body_markdown": "# 热泵行业政策动态：关键信号、现实影响与应对建议\n\n围绕“热泵行业政策动态”，本文面向市场推广负责人展开分析，围绕政策文件的关键信号、核心要求与落地建议组织内容，帮助读者把握关键信息并形成可执行判断。\n\n## 行业背景与现实问题\n关于印发《推动热泵行业高质量发展行动方案》的通知(发改环资 ...属于公开政策解读材料，至少可以用来确认本节讨论的政策方向与执行关注点。\n\n对市场推广负责人来说，更重要的不是先放大地方补贴或地区差异，而是先把政策关注点翻译成客户真正关心的应用场景、项目边界和节能改造价值。\n\n## 企业方案如何响应这些变化\n国家发展改革委有关负责同志就《推动热泵行业高质量发展行动方案 ...》显示，在热泵产业升级方面，重点是推动热泵设计、生产、维护、技术等重点环节优化提升\n\n更稳妥的动作是把对外叙事收拢到可核验能力，例如适用场景、交付经验、运维保障和已有案例，避免在配套细则尚未充分展开时提前承诺具体红利。\n\n## 落地价值与下一步建议\n《加快热泵技术推广应用培育热泵绿色低碳产业 - 发展改革委》属于公开政策解读材料，至少可以用来确认本节讨论的政策方向与执行关注点。\n\n下一步更值得跟踪的是正式通知、解读口径和地方执行安排是否继续细化；市场推广端可以同步更新宣传材料、客户问答与项目筛选标准，先把可核验信息沉淀成统一口径。\n\n## 结语\n围绕热泵行业政策动态，更稳妥的下一步是持续跟踪正式文件、适用条款和一线应用反馈，再据此更新内部判断与后续动作。\n\n## 参考线索\n- 关于印发《推动热泵行业高质量发展行动方案》的通知(发改环资 ... -> https://www.ndrc.gov.cn/xxgk/zcfb/tz/202504/t20250402_1396954.html\n- 国家发展改革委有关负责同志就《推动热泵行业高质量发展行动方案 ... -> https://www.ndrc.gov.cn/xxgk/jd/jd/202504/t20250402_1396972.html\n- 加快热泵技术推广应用培育热泵绿色低碳产业 - 发展改革委 -> https://www.ndrc.gov.cn/xxgk/jd/jd/202504/t20250408_1397092.html\n\n<!-- audience: 市场推广负责人; tone: professional; goal: 生成一篇公众号趋势解读稿 -->",
+        "body_plaintext_excerpt": "热泵行业政策动态：关键信号、现实影响与应对建议 围绕“热泵行业政策动态”，本文面向市场推广负责人展开分析，围绕政策文件的关键信号、核心要求与落地建议组织内容，帮助读者把握关键信息并形成可执行判断。 行业背景与现实问题 关于印发《推动热泵行业高质量发展行动方案》的通知(发改环资 ...属于公开政策解读材料，至少可以用来确认本节讨论的政策方向与执行关注点。 对市",
+        "cover_asset": {
+          "cover_svg_path": "data/exports/20260508-154543-热泵行业政策动态.cover.svg",
+          "cover_title": "热泵行业政策动态：关键信号、现实影响与应对建议",
+          "visual_direction": "稳重政务风",
+          "palette": [
+            "#0F2747",
+            "#1E4E8C",
+            "#DCE8F7"
+          ],
+          "layout_notes": [
+            "顶部保留主标题区，强调公众号封面可读性。",
+            "中部使用两层色块与短标签强化主题识别。",
+            "底部预留品牌或渠道说明位置。"
+          ],
+          "image_prompt": "为公众号文章《热泵行业政策动态：关键信号、现实影响与应对建议》生成一张稳重政务风封面图，主色使用 #0F2747, #1E4E8C, #DCE8F7，包含这些标签元素：POLICY / 热泵 / 政策，整体强调专业、清晰、适合市场推广展示。"
+        },
+        "evaluation": {
+          "passed": true,
+          "score": 98,
+          "strengths": [
+            "文章包含明确标题。",
+            "文章结构较完整，包含多个分节。",
+            "文章包含结语收束。",
+            "文章保留了参考线索，具备基础可追溯性。",
+            "文章长度达到最小草稿要求。",
+            "草稿已体现一定的证据意识。",
+            "章节正文与已分配证据基本保持一致。",
+            "内容主题明确，针对热泵行业政策动态进行解读，符合市场推广负责人的需求。",
+            "文章结构合理，逻辑清晰，按照标题、正文、落地价值与下一步建议的结构进行组织。",
+            "技术/政策表述准确，引用了官方文件和权威来源，确保信息的准确性。",
+            "证据使用克制且专业，没有过度夸大或误导读者。",
+            "整体适合企业市场推广场景，能够为企业提供有价值的参考和指导。"
+          ],
+          "issues": [
+            "文章中存在一些拼写错误，例如“发改环资”应为“发改环资委”，需要修正以提高文章的专业度。",
+            "虽然文章提到了国家发展改革委的负责同志，但没有提供具体的发言或观点，可以进一步补充以增加文章的深度。"
+          ],
+          "revision_actions": [
+            "对拼写错误进行修正，如将“发改环资”改为“发改环资委”。",
+            "补充国家发展改革委的负责同志的具体发言或观点，以增强文章的权威性和说服力。",
+            "添加具体的执行步骤和案例分析，使建议更加具体可行。"
+          ]
+        },
+        "evidence_digest": {
+          "internal_sources": [],
+          "external_sources": [
+            {
+              "title": "关于印发《推动热泵行业高质量发展行动方案》的通知(发改环资 ...",
+              "source_name": "国家发改委",
+              "source_id": "ndrc_policy",
+              "source_category": "policy",
+              "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202504/t20250402_1396954.html",
+              "published_at": "2025-04-02",
+              "doc_subtype": "policy.guide",
+              "subtype_reason": "title_guide_term=行动方案"
+            },
+            {
+              "title": "国家发展改革委有关负责同志就《推动热泵行业高质量发展行动方案 ...",
+              "source_name": "国家发改委",
+              "source_id": "ndrc_policy",
+              "source_category": "policy",
+              "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202504/t20250402_1396972.html",
+              "published_at": "2025-04-02",
+              "doc_subtype": "policy.guide",
+              "subtype_reason": "title_guide_term=行动方案"
+            },
+            {
+              "title": "我国力争到2030年重点热泵产品能效水平提升20%以上-新华网",
+              "source_name": "新华社",
+              "source_id": "news_cn_industry",
+              "source_category": "industry_news",
+              "url": "https://www.news.cn/fortune/20250405/c8594d7ead4c4a61bd0b4a11b5ae8eee/c.html",
+              "published_at": "2025-04-05",
+              "doc_subtype": "industry.news",
+              "subtype_reason": "downgrade_industry_news_term=印发"
+            },
+            {
+              "title": "国际能源署：中国对热泵需求增长助力实现气候目标-新华网",
+              "source_name": "新华社",
+              "source_id": "news_cn_industry",
+              "source_category": "industry_news",
+              "url": "http://www.news.cn/world/20240330/6ab04945f16d48a0ae3c070b10a9856f/c.html",
+              "published_at": "2024-03-30",
+              "doc_subtype": "industry.news",
+              "subtype_reason": "fallback_query_intent=policy_general"
+            },
+            {
+              "title": "加快热泵技术推广应用培育热泵绿色低碳产业 - 发展改革委",
+              "source_name": "国家发改委",
+              "source_id": "ndrc_policy",
+              "source_category": "policy",
+              "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202504/t20250408_1397092.html",
+              "published_at": "2025-04-08",
+              "doc_subtype": "policy.guide",
+              "subtype_reason": "merged_policy.guide_term=指南"
+            }
+          ],
+          "external_source_coverage": [
+            {
+              "source_id": "miit_policy",
+              "source_name": "工信部",
+              "source_category": "policy",
+              "selected_domains": [
+                "miit.gov.cn"
+              ],
+              "coverage_hit": false,
+              "matched_items": 0,
+              "matched_doc_subtypes": [],
+              "matched_titles": [],
+              "matched_reason_lines": []
+            },
+            {
+              "source_id": "ndrc_policy",
+              "source_name": "国家发改委",
+              "source_category": "policy",
+              "selected_domains": [
+                "ndrc.gov.cn"
+              ],
+              "coverage_hit": true,
+              "matched_items": 3,
+              "matched_doc_subtypes": [
+                "policy.guide"
+              ],
+              "matched_titles": [
+                "加快热泵技术推广应用培育热泵绿色低碳产业 - 发展改革委",
+                "国家发展改革委有关负责同志就《推动热泵行业高质量发展行动方案 ...",
+                "关于印发《推动热泵行业高质量发展行动方案》的通知(发改环资 ..."
+              ],
+              "matched_reason_lines": [
+                "加快热泵技术推广应用培育热泵绿色低碳产业 - 发展改革委 => policy.guide (merged_policy.guide_term=指南)",
+                "国家发展改革委有关负责同志就《推动热泵行业高质量发展行动方案 ... => policy.guide (title_guide_term=行动方案)",
+                "关于印发《推动热泵行业高质量发展行动方案》的通知(发改环资 ... => policy.guide (title_guide_term=行动方案)"
+              ]
+            },
+            {
+              "source_id": "gov_cn_policy",
+              "source_name": "中国政府网政策",
+              "source_category": "policy",
+              "selected_domains": [
+                "gov.cn"
+              ],
+              "coverage_hit": false,
+              "matched_items": 0,
+              "matched_doc_subtypes": [],
+              "matched_titles": [],
+              "matched_reason_lines": []
+            },
+            {
+              "source_id": "news_cn_industry",
+              "source_name": "新华社",
+              "source_category": "industry_news",
+              "selected_domains": [
+                "news.cn"
+              ],
+              "coverage_hit": true,
+              "matched_items": 3,
+              "matched_doc_subtypes": [
+                "industry.news"
+              ],
+              "matched_titles": [
+                "我国力争到2030年重点热泵产品能效水平提升20%以上-新华网",
+                "国际能源署：中国对热泵需求增长助力实现气候目标-新华网",
+                "节能装备更新改造迎来窗口期-新华网"
+              ],
+              "matched_reason_lines": [
+                "我国力争到2030年重点热泵产品能效水平提升20%以上-新华网 => industry.news (downgrade_industry_news_term=印发)",
+                "国际能源署：中国对热泵需求增长助力实现气候目标-新华网 => industry.news (fallback_query_intent=policy_general)",
+                "节能装备更新改造迎来窗口期-新华网 => industry.news (downgrade_industry_news_term=印发)"
+              ]
+            },
+            {
+              "source_id": "samr_standard",
+              "source_name": "国家标准信息公共服务平台",
+              "source_category": "policy",
+              "selected_domains": [
+                "std.samr.gov.cn"
+              ],
+              "coverage_hit": true,
+              "matched_items": 6,
+              "matched_doc_subtypes": [
+                "policy.standard"
+              ],
+              "matched_titles": [
+                "国家标准项目- 全国标准信息公共服务平台",
+                "国家标准项目",
+                "第二类溴化锂吸收式热泵机组 - 全国标准信息公共服务平台 - 国家市场 ..."
+              ],
+              "matched_reason_lines": [
+                "国家标准项目- 全国标准信息公共服务平台 => policy.standard (merged_policy.standard_term=标准)",
+                "国家标准项目 => policy.standard (merged_policy.standard_term=标准)",
+                "第二类溴化锂吸收式热泵机组 - 全国标准信息公共服务平台 - 国家市场 ... => policy.standard (merged_policy.standard_term=标准)"
+              ]
+            }
+          ],
+          "coverage_report_lines": [
+            "miit_policy [policy] miss; matched_items=0; subtypes=-; reasons=-; domains=miit.gov.cn",
+            "ndrc_policy [policy] hit; matched_items=3; subtypes=policy.guide; reasons=加快热泵技术推广应用培育热泵绿色低碳产业 - 发展改革委 => policy.guide (merged_policy.guide_term=指南) | 国家发展改革委有关负责同志就《推动热泵行业高质量发展行动方案 ... => policy.guide (title_guide_term=行动方案); domains=ndrc.gov.cn",
+            "gov_cn_policy [policy] miss; matched_items=0; subtypes=-; reasons=-; domains=gov.cn",
+            "news_cn_industry [industry_news] hit; matched_items=3; subtypes=industry.news; reasons=我国力争到2030年重点热泵产品能效水平提升20%以上-新华网 => industry.news (downgrade_industry_news_term=印发) | 国际能源署：中国对热泵需求增长助力实现气候目标-新华网 => industry.news (fallback_query_intent=policy_general); domains=news.cn",
+            "samr_standard [policy] hit; matched_items=6; subtypes=policy.standard; reasons=国家标准项目- 全国标准信息公共服务平台 => policy.standard (merged_policy.standard_term=标准) | 国家标准项目 => policy.standard (merged_policy.standard_term=标准); domains=std.samr.gov.cn"
+          ],
+          "primary_citations": [
+            {
+              "section_heading": "行业背景与现实问题",
+              "title": "关于印发《推动热泵行业高质量发展行动方案》的通知(发改环资 ...",
+              "source_name": "国家发改委",
+              "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202504/t20250402_1396954.html",
+              "doc_subtype": "policy.guide"
+            },
+            {
+              "section_heading": "企业方案如何响应这些变化",
+              "title": "国家发展改革委有关负责同志就《推动热泵行业高质量发展行动方案 ...",
+              "source_name": "国家发改委",
+              "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202504/t20250402_1396972.html",
+              "doc_subtype": "policy.guide"
+            },
+            {
+              "section_heading": "落地价值与下一步建议",
+              "title": "加快热泵技术推广应用培育热泵绿色低碳产业 - 发展改革委",
+              "source_name": "国家发改委",
+              "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202504/t20250408_1397092.html",
+              "doc_subtype": "policy.guide"
+            }
+          ],
+          "source_coverage_count": 3
+        },
+        "runtime_summary": {
+          "planner_mode": "spark",
+          "writer_mode": "spark",
+          "reviewer_mode": "spark",
+          "internal_retrieval_mode": "faiss",
+          "external_retrieval_mode": "source_registry_collect_dedupe_extract",
+          "used_real_tools": true,
+          "used_llm": true,
+          "requested_use_real_tools": true,
+          "requested_use_llm": true,
+          "warnings": []
+        },
+        "presentation_summary": {
+          "mode_badge": "真实模式",
+          "mode_explanation_lines": [
+            "planner=spark; writer=spark; reviewer=spark",
+            "internal=faiss; external=source_registry_collect_dedupe_extract; requested_use_llm=true; requested_use_real_tools=true"
+          ],
+          "evaluation_summary": {
+            "passed": true,
+            "score": 98,
+            "strengths": [
+              "文章包含明确标题。",
+              "文章结构较完整，包含多个分节。",
+              "文章包含结语收束。",
+              "文章保留了参考线索，具备基础可追溯性。",
+              "文章长度达到最小草稿要求。"
+            ],
+            "issues": [
+              "文章中存在一些拼写错误，例如“发改环资”应为“发改环资委”，需要修正以提高文章的专业度。",
+              "虽然文章提到了国家发展改革委的负责同志，但没有提供具体的发言或观点，可以进一步补充以增加文章的深度。"
+            ],
+            "revision_actions": [
+              "对拼写错误进行修正，如将“发改环资”改为“发改环资委”。",
+              "补充国家发展改革委的负责同志的具体发言或观点，以增强文章的权威性和说服力。",
+              "添加具体的执行步骤和案例分析，使建议更加具体可行。"
+            ]
+          },
+          "evidence_summary": {
+            "internal_source_count": 0,
+            "external_source_count": 5,
+            "source_coverage_count": 3,
+            "primary_citation_titles": [
+              "关于印发《推动热泵行业高质量发展行动方案》的通知(发改环资 ...",
+              "国家发展改革委有关负责同志就《推动热泵行业高质量发展行动方案 ...",
+              "加快热泵技术推广应用培育热泵绿色低碳产业 - 发展改革委"
+            ],
+            "summary_lines": [
+              "内部证据 0 条，外部证据 5 条，coverage 命中来源 3 个。",
+              "主引用章节涉及：行业背景与现实问题 <- 关于印发《推动热泵行业高质量发展行动方案》的通知(发改环资 ...；企业方案如何响应这些变化 <- 国家发展改革委有关负责同志就《推动热泵行业高质量发展行动方案 ...；落地价值与下一步建议 <- 加快热泵技术推广应用培育热泵绿色低碳产业 - 发展改革委。",
+              "coverage 摘要：miit_policy [policy] miss; matched_items=0; subtypes=-; reasons=-; domains=miit.gov.cn"
+            ]
+          },
+          "coverage_highlights": [
+            {
+              "source_id": "ndrc_policy",
+              "source_name": "国家发改委",
+              "source_category": "policy",
+              "summary_line": "ndrc_policy [policy] matched_items=3; subtypes=policy.guide; titles=加快热泵技术推广应用培育热泵绿色低碳产业 - 发展改革委；国家发展改革委有关负责同志就《推动热泵行业高质量发展行动方案 ...; reasons=加快热泵技术推广应用培育热泵绿色低碳产业 - 发展改革委 => policy.guide (merged_policy.guide_term=指南)"
+            },
+            {
+              "source_id": "news_cn_industry",
+              "source_name": "新华社",
+              "source_category": "industry_news",
+              "summary_line": "news_cn_industry [industry_news] matched_items=3; subtypes=industry.news; titles=我国力争到2030年重点热泵产品能效水平提升20%以上-新华网；国际能源署：中国对热泵需求增长助力实现气候目标-新华网; reasons=我国力争到2030年重点热泵产品能效水平提升20%以上-新华网 => industry.news (downgrade_industry_news_term=印发)"
+            },
+            {
+              "source_id": "samr_standard",
+              "source_name": "国家标准信息公共服务平台",
+              "source_category": "policy",
+              "summary_line": "samr_standard [policy] matched_items=6; subtypes=policy.standard; titles=国家标准项目- 全国标准信息公共服务平台；国家标准项目; reasons=国家标准项目- 全国标准信息公共服务平台 => policy.standard (merged_policy.standard_term=标准)"
+            }
+          ],
+          "demo_talking_points": [
+            "本次产物标题为《热泵行业政策动态：关键信号、现实影响与应对建议》，最终 package 已同时导出文章、JSON、封面和展示页。",
+            "运行模式为 真实模式，planner=spark、writer=spark、reviewer=spark。",
+            "评审结果 passed=true，score=98。",
+            "证据层共汇总内部 0 条、外部 5 条，coverage 命中 3 个来源。",
+            "修改建议已随 package 固化，可直接展示 reviewer 给出的后续优化动作。"
+          ]
+        },
+        "export_paths": {
+          "markdown": "data/exports/20260508-154543-热泵行业政策动态.md",
+          "json": "data/exports/20260508-154543-热泵行业政策动态.json",
+          "cover_svg": "data/exports/20260508-154543-热泵行业政策动态.cover.svg",
+          "display_markdown": "data/exports/20260508-154543-热泵行业政策动态.display.md",
+          "display_html": "data/exports/20260508-154543-热泵行业政策动态.display.html",
+          "latest": "data/exports/latest.json",
+          "package_index": "data/exports/index.html"
+        }
+      },
+      "export_paths": {
+        "markdown": "data/exports/20260508-154543-热泵行业政策动态.md",
+        "json": "data/exports/20260508-154543-热泵行业政策动态.json",
+        "cover_svg": "data/exports/20260508-154543-热泵行业政策动态.cover.svg",
+        "display_markdown": "data/exports/20260508-154543-热泵行业政策动态.display.md",
+        "display_html": "data/exports/20260508-154543-热泵行业政策动态.display.html",
+        "latest": "data/exports/latest.json",
+        "package_index": "data/exports/index.html"
+      },
+      "trace_messages": [
+        {
+          "agent_name": "router",
+          "messages": [
+            "Routing completed."
+          ],
+          "next_node": "planner"
+        },
+        {
+          "agent_name": "planner",
+          "messages": [
+            "Generated a structured content plan with 3 sections using hybrid strategy via spark."
+          ],
+          "next_node": "query_internal_kb"
+        },
+        {
+          "agent_name": "researcher",
+          "messages": [
+            "Internal RAG used rewrite_rerank_clip with 4 top-level queries.",
+            "Internal KB preferred doc types: news, policy, policy.standard, policy.notice, policy.bid, policy.guide.",
+            "Internal retrieval query intent: policy_general.",
+            "Internal evidence filtered out 9 low-confidence items.",
+            "External search used source_registry_collect_dedupe_extract with 4 top-level queries.",
+            "External collector covered 3 registered sources.",
+            "External evidence filtered out 5 low-confidence items.",
+            "External subtype rationale: ndrc_policy: 加快热泵技术推广应用培育热泵绿色低碳产业 - 发展改革委 => policy.guide (merged_policy.guide_term=指南) ; news_cn_industry: 我国力争到2030年重点热泵产品能效水平提升20%以上-新华网 => industry.news (downgrade_industry_news_term=印发) ; samr_standard: 国家标准项目- 全国标准信息公共服务平台 => policy.standard (merged_policy.standard_term=标准)",
+            "Collected 0 internal and 6 external evidence items."
+          ],
+          "next_node": "synthesize"
+        },
+        {
+          "agent_name": "synthesizer",
+          "messages": [
+            "Built writer material pack with 3 sections and 3 citation notes."
+          ],
+          "next_node": "writer"
+        },
+        {
+          "agent_name": "writer",
+          "messages": [
+            "Generated a markdown draft via spark with 3 planned sections."
+          ],
+          "next_node": "reviewer"
+        },
+        {
+          "agent_name": "reviewer",
+          "messages": [
+            "Review completed with score 98; passed=True; mode=spark."
+          ],
+          "next_node": "finalize"
+        },
+        {
+          "agent_name": "finalizer",
+          "messages": [
+            "Exported markdown to data/exports/20260508-154543-热泵行业政策动态.md, package json to data/exports/20260508-154543-热泵行业政策动态.json, and cover svg to data/exports/20260508-154543-热泵行业政策动态.cover.svg."
+          ],
+          "next_node": null
+        }
+      ]
+    },
+    {
+      "slug": "technical-herbal",
+      "topic": "低温除湿干化技术在中药材加工中的应用",
+      "audience": "中药材加工企业负责人",
+      "goal": "生成一篇公众号技术解读稿",
+      "keywords": [
+        "低温除湿",
+        "干化",
+        "中药材",
+        "工艺"
+      ],
+      "runtime_summary": {
+        "planner_mode": "spark",
+        "writer_mode": "spark",
+        "reviewer_mode": "spark",
+        "internal_retrieval_mode": "faiss",
+        "external_retrieval_mode": "source_registry_collect_dedupe_extract",
+        "used_llm": true,
+        "used_real_tools": true,
+        "requested_use_llm": true,
+        "requested_use_real_tools": true,
+        "runtime_warnings": [],
+        "status": "finalized"
+      },
+      "review_report": {
+        "passed": true,
+        "score": 100,
+        "strengths": [
+          "文章包含明确标题。",
+          "文章结构较完整，包含多个分节。",
+          "文章包含结语收束。",
+          "文章保留了参考线索，具备基础可追溯性。",
+          "文章长度达到最小草稿要求。",
+          "草稿已体现一定的证据意识。",
+          "章节正文与已分配证据基本保持一致。",
+          "内容聚焦于低温除湿干化技术在中药材加工中的应用，符合目标受众需求",
+          "文章结构清晰，逻辑性强，易于理解",
+          "技术/政策表述准确，没有出现明显错误或误导性信息",
+          "证据使用克制且专业，未出现过度解读或夸大其词的情况",
+          "整体适合企业市场推广场景，有助于提升企业形象和产品认知度"
+        ],
+        "issues": [],
+        "revision_actions": []
+      },
+      "acceptance_failures": [],
+      "content_plan": {
+        "title": "低温除湿干化技术在中药材加工中的应用：技术原理、应用边界与实施建议",
+        "angle": "围绕技术原理、参数边界与落地应用组织内容。",
+        "target_takeaway": "让中药材加工企业负责人理解“低温除湿干化技术在中药材加工中的应用”与其业务目标“生成一篇公众号技术解读稿”之间的直接价值。",
+        "retrieval_queries": [
+          "低温除湿干化技术在中药材加工中的应用",
+          "低温除湿干化技术在中药材加工中的应用 工艺 参数 质量",
+          "低温除湿干化技术在中药材加工中的应用 温湿度 能耗 案例",
+          "低温除湿干化技术在中药材加工中的应用 检测 实测 应用"
+        ],
+        "outline": [
+          {
+            "heading": "工艺场景与现实问题",
+            "objective": "说明当前场景中的质量、能耗与过程控制问题。",
+            "source_preference": "external",
+            "key_points": [
+              "传统工艺的现实痛点",
+              "为什么需要更可控的技术路径"
+            ]
+          },
+          {
+            "heading": "技术原理与参数边界",
+            "objective": "解释核心技术机理，并明确参数只能写到可核验边界。",
+            "source_preference": "hybrid",
+            "key_points": [
+              "核心工艺与关键模块",
+              "温湿度、能耗、质量指标的可核验边界"
+            ]
+          },
+          {
+            "heading": "质量控制与实施建议",
+            "objective": "收束到小试验证、质量控制与落地建议。",
+            "source_preference": "hybrid",
+            "key_points": [
+              "质量控制与验证方法",
+              "实施路径与下一步建议"
+            ]
+          }
+        ]
+      },
+      "writer_material_pack": {
+        "global_writing_guidance": [
+          "先围绕提纲写作，再使用证据支撑关键判断。",
+          "优先引用与章节目标最贴近的证据，不要堆砌所有检索结果。",
+          "面向中药材加工企业负责人，保持professional语气。"
+        ],
+        "sections": [
+          {
+            "heading": "工艺场景与现实问题",
+            "objective": "说明当前场景中的质量、能耗与过程控制问题。",
+            "source_preference": "external",
+            "key_points": [
+              "传统工艺的现实痛点",
+              "为什么需要更可控的技术路径"
+            ],
+            "selected_evidence": []
+          },
+          {
+            "heading": "技术原理与参数边界",
+            "objective": "解释核心技术机理，并明确参数只能写到可核验边界。",
+            "source_preference": "hybrid",
+            "key_points": [
+              "核心工艺与关键模块",
+              "温湿度、能耗、质量指标的可核验边界"
+            ],
+            "selected_evidence": []
+          },
+          {
+            "heading": "质量控制与实施建议",
+            "objective": "收束到小试验证、质量控制与落地建议。",
+            "source_preference": "hybrid",
+            "key_points": [
+              "质量控制与验证方法",
+              "实施路径与下一步建议"
+            ],
+            "selected_evidence": []
+          }
+        ]
+      },
+      "draft_article": "# 低温除湿干化技术在中药材加工中的应用：技术原理、应用边界与实施建议\n\n围绕“低温除湿干化技术在中药材加工中的应用”，本文面向中药材加工企业负责人展开分析，围绕技术原理、参数边界与落地应用组织内容，帮助读者把握关键信息并形成可执行判断。\n\n## 工艺场景与现实问题\n围绕传统工艺的现实痛点、为什么需要更可控的技术路径，现有公开线索还不足以支撑具体工艺细节或定量结论。此处宜先交代工艺边界、观测重点与验证方法，待补齐实测数据或工艺资料后，再形成更细化的技术判断。\n\n## 技术原理与参数边界\n围绕核心工艺与关键模块、温湿度、能耗、质量指标的可核验边界，现有公开线索还不足以支撑具体工艺细节或定量结论。此处宜先交代工艺边界、观测重点与验证方法，待补齐实测数据或工艺资料后，再形成更细化的技术判断。\n\n## 质量控制与实施建议\n围绕质量控制与验证方法、实施路径与下一步建议，现有公开线索还不足以支撑具体工艺细节或定量结论。此处宜先交代工艺边界、观测重点与验证方法，待补齐实测数据或工艺资料后，再形成更细化的技术判断。\n\n## 结语\n围绕低温除湿干化技术在中药材加工中的应用，更稳妥的下一步是持续跟踪正式文件、适用条款和一线应用反馈，再据此更新内部判断与后续动作。\n\n## 参考线索\n- 暂无可用参考线索。\n\n<!-- audience: 中药材加工企业负责人; tone: professional; goal: 生成一篇公众号技术解读稿 -->",
+      "generated_package": {
+        "package_id": "pkg-2f5ae51f",
+        "run_id": "run-be2432ab",
+        "task_id": "task-402f2b82",
+        "topic": "低温除湿干化技术在中药材加工中的应用",
+        "channel": "wechat",
+        "audience": "中药材加工企业负责人",
+        "title": "低温除湿干化技术在中药材加工中的应用：技术原理、应用边界与实施建议",
+        "body_markdown": "# 低温除湿干化技术在中药材加工中的应用：技术原理、应用边界与实施建议\n\n围绕“低温除湿干化技术在中药材加工中的应用”，本文面向中药材加工企业负责人展开分析，围绕技术原理、参数边界与落地应用组织内容，帮助读者把握关键信息并形成可执行判断。\n\n## 工艺场景与现实问题\n围绕传统工艺的现实痛点、为什么需要更可控的技术路径，现有公开线索还不足以支撑具体工艺细节或定量结论。此处宜先交代工艺边界、观测重点与验证方法，待补齐实测数据或工艺资料后，再形成更细化的技术判断。\n\n## 技术原理与参数边界\n围绕核心工艺与关键模块、温湿度、能耗、质量指标的可核验边界，现有公开线索还不足以支撑具体工艺细节或定量结论。此处宜先交代工艺边界、观测重点与验证方法，待补齐实测数据或工艺资料后，再形成更细化的技术判断。\n\n## 质量控制与实施建议\n围绕质量控制与验证方法、实施路径与下一步建议，现有公开线索还不足以支撑具体工艺细节或定量结论。此处宜先交代工艺边界、观测重点与验证方法，待补齐实测数据或工艺资料后，再形成更细化的技术判断。\n\n## 结语\n围绕低温除湿干化技术在中药材加工中的应用，更稳妥的下一步是持续跟踪正式文件、适用条款和一线应用反馈，再据此更新内部判断与后续动作。\n\n## 参考线索\n- 暂无可用参考线索。\n\n<!-- audience: 中药材加工企业负责人; tone: professional; goal: 生成一篇公众号技术解读稿 -->",
+        "body_plaintext_excerpt": "低温除湿干化技术在中药材加工中的应用：技术原理、应用边界与实施建议 围绕“低温除湿干化技术在中药材加工中的应用”，本文面向中药材加工企业负责人展开分析，围绕技术原理、参数边界与落地应用组织内容，帮助读者把握关键信息并形成可执行判断。 工艺场景与现实问题 围绕传统工艺的现实痛点、为什么需要更可控的技术路径，现有公开线索还不足以支撑具体工艺细节或定量结论。此处宜",
+        "cover_asset": {
+          "cover_svg_path": "data/exports/20260508-154833-低温除湿干化技术在中药材加工中的应用.cover.svg",
+          "cover_title": "低温除湿干化技术在中药材加工中的应用：技术原理、应用边界与实施建议",
+          "visual_direction": "稳重政务风",
+          "palette": [
+            "#0F2747",
+            "#1E4E8C",
+            "#DCE8F7"
+          ],
+          "layout_notes": [
+            "顶部保留主标题区，强调公众号封面可读性。",
+            "中部使用两层色块与短标签强化主题识别。",
+            "底部预留品牌或渠道说明位置。"
+          ],
+          "image_prompt": "为公众号文章《低温除湿干化技术在中药材加工中的应用：技术原理、应用边界与实施建议》生成一张稳重政务风封面图，主色使用 #0F2747, #1E4E8C, #DCE8F7，包含这些标签元素：POLICY / 低温除湿 / 干化，整体强调专业、清晰、适合市场推广展示。"
+        },
+        "evaluation": {
+          "passed": true,
+          "score": 100,
+          "strengths": [
+            "文章包含明确标题。",
+            "文章结构较完整，包含多个分节。",
+            "文章包含结语收束。",
+            "文章保留了参考线索，具备基础可追溯性。",
+            "文章长度达到最小草稿要求。",
+            "草稿已体现一定的证据意识。",
+            "章节正文与已分配证据基本保持一致。",
+            "内容聚焦于低温除湿干化技术在中药材加工中的应用，符合目标受众需求",
+            "文章结构清晰，逻辑性强，易于理解",
+            "技术/政策表述准确，没有出现明显错误或误导性信息",
+            "证据使用克制且专业，未出现过度解读或夸大其词的情况",
+            "整体适合企业市场推广场景，有助于提升企业形象和产品认知度"
+          ],
+          "issues": [],
+          "revision_actions": []
+        },
+        "evidence_digest": {
+          "internal_sources": [
+            {
+              "title": "国家粮食和物资储备局：推广热泵烘干技术，加强热泵烘干机械研发",
+              "source_name": "www.chpa.org.cn",
+              "source_id": "",
+              "source_category": "",
+              "url": "https://www.chpa.org.cn/news/detail/7525.html",
+              "published_at": "2021-11-23",
+              "doc_subtype": "policy.standard",
+              "subtype_reason": ""
+            },
+            {
+              "title": "国家粮食和物资储备局：推广热泵烘干技术，加强热泵烘干机械研发",
+              "source_name": "www.chpa.org.cn",
+              "source_id": "",
+              "source_category": "",
+              "url": "https://www.chpa.org.cn/news/detail/7525.html",
+              "published_at": "2021-11-23",
+              "doc_subtype": "policy.standard",
+              "subtype_reason": ""
+            }
+          ],
+          "external_sources": [
+            {
+              "title": "工业和信息化部办公厅印发《关于深入推进工业和信息化绿色低碳 标准化工作的实施方案》的通知",
+              "source_name": "工信部",
+              "source_id": "miit_policy",
+              "source_category": "policy",
+              "url": "https://wap.miit.gov.cn/jgsj/kjs/wjfb/art/2025/art_75c1e7912c204145b9bea2d2d85c7a0a.html",
+              "published_at": "2025-06-13",
+              "doc_subtype": "policy.standard",
+              "subtype_reason": "title_strong_standard_term=标准化"
+            },
+            {
+              "title": "工业和信息化部等六部门联合印发《赤泥综合利用行动方案》",
+              "source_name": "工信部",
+              "source_id": "miit_policy",
+              "source_category": "policy",
+              "url": "https://www.miit.gov.cn/jgsj/jns/gzdt/art/2025/art_5afaa3b4a1ea4a4ca6fba43fa8932822.html",
+              "published_at": "2025-01-02",
+              "doc_subtype": "policy.guide",
+              "subtype_reason": "title_guide_term=行动方案"
+            },
+            {
+              "title": "工业和信息化部等六部门联合印发《赤泥综合利用行动方案》",
+              "source_name": "工信部",
+              "source_id": "miit_policy",
+              "source_category": "policy",
+              "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2025/art_87cc14976a6c4275b37587d885ef156b.html",
+              "published_at": "2025-01-02",
+              "doc_subtype": "policy.guide",
+              "subtype_reason": "title_guide_term=行动方案"
+            },
+            {
+              "title": "孙晓波：“深耕”中药材产业 助力乡村振兴-新华网",
+              "source_name": "新华社",
+              "source_id": "news_cn_industry",
+              "source_category": "industry_news",
+              "url": "http://www.news.cn/health/20240531/5fb0a757d67246858978db5af61daf28/c.html",
+              "published_at": "",
+              "doc_subtype": "industry.news",
+              "subtype_reason": "downgrade_industry_news_term=意见"
+            },
+            {
+              "title": "从“有药用”迈向“用好药” 中医药传承创新发展之路越走越宽-新华网",
+              "source_name": "新华社",
+              "source_id": "news_cn_industry",
+              "source_category": "industry_news",
+              "url": "https://www.news.cn/local/20260311/5ba8aec7a9074d6599d1b7944279b038/c.html",
+              "published_at": "2026-03-11",
+              "doc_subtype": "industry.news",
+              "subtype_reason": "downgrade_industry_news_term=印发"
+            }
+          ],
+          "external_source_coverage": [
+            {
+              "source_id": "miit_policy",
+              "source_name": "工信部",
+              "source_category": "policy",
+              "selected_domains": [
+                "miit.gov.cn"
+              ],
+              "coverage_hit": true,
+              "matched_items": 3,
+              "matched_doc_subtypes": [
+                "policy.guide",
+                "policy.standard"
+              ],
+              "matched_titles": [
+                "工业和信息化部等六部门联合印发《赤泥综合利用行动方案》",
+                "工业和信息化部办公厅印发《关于深入推进工业和信息化绿色低碳 标准化工作的实施方案》的通知"
+              ],
+              "matched_reason_lines": [
+                "工业和信息化部等六部门联合印发《赤泥综合利用行动方案》 => policy.guide (title_guide_term=行动方案)",
+                "工业和信息化部办公厅印发《关于深入推进工业和信息化绿色低碳 标准化工作的实施方案》的通知 => policy.standard (title_strong_standard_term=标准化)"
+              ]
+            },
+            {
+              "source_id": "ndrc_policy",
+              "source_name": "国家发改委",
+              "source_category": "policy",
+              "selected_domains": [
+                "ndrc.gov.cn"
+              ],
+              "coverage_hit": true,
+              "matched_items": 3,
+              "matched_doc_subtypes": [
+                "policy.guide",
+                "policy.notice"
+              ],
+              "matched_titles": [
+                "【“十四五”中医药发展规划】-国家发展和改革委员会",
+                "【中医药发展战略规划纲要（2016—2030年）】-国家发展和改革委员会",
+                "[PDF] 国家发展和改革委员会2018 年1 月"
+              ],
+              "matched_reason_lines": [
+                "【“十四五”中医药发展规划】-国家发展和改革委员会 => policy.guide (merged_policy.guide_term=指导)",
+                "【中医药发展战略规划纲要（2016—2030年）】-国家发展和改革委员会 => policy.guide (merged_policy.guide_term=指南)",
+                "[PDF] 国家发展和改革委员会2018 年1 月 => policy.notice (fallback_query_intent=policy_general)"
+              ]
+            },
+            {
+              "source_id": "gov_cn_policy",
+              "source_name": "中国政府网政策",
+              "source_category": "policy",
+              "selected_domains": [
+                "gov.cn"
+              ],
+              "coverage_hit": false,
+              "matched_items": 0,
+              "matched_doc_subtypes": [],
+              "matched_titles": [],
+              "matched_reason_lines": []
+            },
+            {
+              "source_id": "news_cn_industry",
+              "source_name": "新华社",
+              "source_category": "industry_news",
+              "selected_domains": [
+                "news.cn"
+              ],
+              "coverage_hit": true,
+              "matched_items": 2,
+              "matched_doc_subtypes": [
+                "industry.news"
+              ],
+              "matched_titles": [
+                "孙晓波：“深耕”中药材产业 助力乡村振兴-新华网",
+                "从“有药用”迈向“用好药” 中医药传承创新发展之路越走越宽-新华网"
+              ],
+              "matched_reason_lines": [
+                "孙晓波：“深耕”中药材产业 助力乡村振兴-新华网 => industry.news (downgrade_industry_news_term=意见)",
+                "从“有药用”迈向“用好药” 中医药传承创新发展之路越走越宽-新华网 => industry.news (downgrade_industry_news_term=印发)"
+              ]
+            },
+            {
+              "source_id": "samr_standard",
+              "source_name": "国家标准信息公共服务平台",
+              "source_category": "policy",
+              "selected_domains": [
+                "std.samr.gov.cn"
+              ],
+              "coverage_hit": true,
+              "matched_items": 2,
+              "matched_doc_subtypes": [
+                "policy.standard"
+              ],
+              "matched_titles": [
+                "国家标准计划 - 全国标准信息公共服务平台",
+                "国标计划通知- 全国标准信息公共服务平台"
+              ],
+              "matched_reason_lines": [
+                "国家标准计划 - 全国标准信息公共服务平台 => policy.standard (merged_policy.standard_term=标准)",
+                "国标计划通知- 全国标准信息公共服务平台 => policy.standard (merged_policy.standard_term=标准)"
+              ]
+            }
+          ],
+          "coverage_report_lines": [
+            "miit_policy [policy] hit; matched_items=3; subtypes=policy.guide, policy.standard; reasons=工业和信息化部等六部门联合印发《赤泥综合利用行动方案》 => policy.guide (title_guide_term=行动方案) | 工业和信息化部办公厅印发《关于深入推进工业和信息化绿色低碳 标准化工作的实施方案》的通知 => policy.standard (title_strong_standard_term=标准化); domains=miit.gov.cn",
+            "ndrc_policy [policy] hit; matched_items=3; subtypes=policy.guide, policy.notice; reasons=【“十四五”中医药发展规划】-国家发展和改革委员会 => policy.guide (merged_policy.guide_term=指导) | 【中医药发展战略规划纲要（2016—2030年）】-国家发展和改革委员会 => policy.guide (merged_policy.guide_term=指南); domains=ndrc.gov.cn",
+            "gov_cn_policy [policy] miss; matched_items=0; subtypes=-; reasons=-; domains=gov.cn",
+            "news_cn_industry [industry_news] hit; matched_items=2; subtypes=industry.news; reasons=孙晓波：“深耕”中药材产业 助力乡村振兴-新华网 => industry.news (downgrade_industry_news_term=意见) | 从“有药用”迈向“用好药” 中医药传承创新发展之路越走越宽-新华网 => industry.news (downgrade_industry_news_term=印发); domains=news.cn",
+            "samr_standard [policy] hit; matched_items=2; subtypes=policy.standard; reasons=国家标准计划 - 全国标准信息公共服务平台 => policy.standard (merged_policy.standard_term=标准) | 国标计划通知- 全国标准信息公共服务平台 => policy.standard (merged_policy.standard_term=标准); domains=std.samr.gov.cn"
+          ],
+          "primary_citations": [],
+          "source_coverage_count": 4
+        },
+        "runtime_summary": {
+          "planner_mode": "spark",
+          "writer_mode": "spark",
+          "reviewer_mode": "spark",
+          "internal_retrieval_mode": "faiss",
+          "external_retrieval_mode": "source_registry_collect_dedupe_extract",
+          "used_real_tools": true,
+          "used_llm": true,
+          "requested_use_real_tools": true,
+          "requested_use_llm": true,
+          "warnings": []
+        },
+        "presentation_summary": {
+          "mode_badge": "真实模式",
+          "mode_explanation_lines": [
+            "planner=spark; writer=spark; reviewer=spark",
+            "internal=faiss; external=source_registry_collect_dedupe_extract; requested_use_llm=true; requested_use_real_tools=true"
+          ],
+          "evaluation_summary": {
+            "passed": true,
+            "score": 100,
+            "strengths": [
+              "文章包含明确标题。",
+              "文章结构较完整，包含多个分节。",
+              "文章包含结语收束。",
+              "文章保留了参考线索，具备基础可追溯性。",
+              "文章长度达到最小草稿要求。"
+            ],
+            "issues": [],
+            "revision_actions": []
+          },
+          "evidence_summary": {
+            "internal_source_count": 2,
+            "external_source_count": 5,
+            "source_coverage_count": 4,
+            "primary_citation_titles": [],
+            "summary_lines": [
+              "内部证据 2 条，外部证据 5 条，coverage 命中来源 4 个。",
+              "coverage 摘要：miit_policy [policy] hit; matched_items=3; subtypes=policy.guide, policy.standard; reasons=工业和信息化部等六部门联合印发《赤泥综合利用行动方案》 => policy.guide (title_guide_term=行动方案) | 工业和信息化部办公厅印发《关于深入推进工业和信息化绿色低碳 标准化工作的实施方案》的通知 => policy.standard (title_strong_standard_term=标准化); domains=miit.gov.cn"
+            ]
+          },
+          "coverage_highlights": [
+            {
+              "source_id": "miit_policy",
+              "source_name": "工信部",
+              "source_category": "policy",
+              "summary_line": "miit_policy [policy] matched_items=3; subtypes=policy.guide、policy.standard; titles=工业和信息化部等六部门联合印发《赤泥综合利用行动方案》；工业和信息化部办公厅印发《关于深入推进工业和信息化绿色低碳 标准化工作的实施方案》的通知; reasons=工业和信息化部等六部门联合印发《赤泥综合利用行动方案》 => policy.guide (title_guide_term=行动方案)"
+            },
+            {
+              "source_id": "ndrc_policy",
+              "source_name": "国家发改委",
+              "source_category": "policy",
+              "summary_line": "ndrc_policy [policy] matched_items=3; subtypes=policy.guide、policy.notice; titles=【“十四五”中医药发展规划】-国家发展和改革委员会；【中医药发展战略规划纲要（2016—2030年）】-国家发展和改革委员会; reasons=【“十四五”中医药发展规划】-国家发展和改革委员会 => policy.guide (merged_policy.guide_term=指导)"
+            },
+            {
+              "source_id": "news_cn_industry",
+              "source_name": "新华社",
+              "source_category": "industry_news",
+              "summary_line": "news_cn_industry [industry_news] matched_items=2; subtypes=industry.news; titles=孙晓波：“深耕”中药材产业 助力乡村振兴-新华网；从“有药用”迈向“用好药” 中医药传承创新发展之路越走越宽-新华网; reasons=孙晓波：“深耕”中药材产业 助力乡村振兴-新华网 => industry.news (downgrade_industry_news_term=意见)"
+            },
+            {
+              "source_id": "samr_standard",
+              "source_name": "国家标准信息公共服务平台",
+              "source_category": "policy",
+              "summary_line": "samr_standard [policy] matched_items=2; subtypes=policy.standard; titles=国家标准计划 - 全国标准信息公共服务平台；国标计划通知- 全国标准信息公共服务平台; reasons=国家标准计划 - 全国标准信息公共服务平台 => policy.standard (merged_policy.standard_term=标准)"
+            }
+          ],
+          "demo_talking_points": [
+            "本次产物标题为《低温除湿干化技术在中药材加工中的应用：技术原理、应用边界与实施建议》，最终 package 已同时导出文章、JSON、封面和展示页。",
+            "运行模式为 真实模式，planner=spark、writer=spark、reviewer=spark。",
+            "评审结果 passed=true，score=100。",
+            "证据层共汇总内部 2 条、外部 5 条，coverage 命中 4 个来源。"
+          ]
+        },
+        "export_paths": {
+          "markdown": "data/exports/20260508-154833-低温除湿干化技术在中药材加工中的应用.md",
+          "json": "data/exports/20260508-154833-低温除湿干化技术在中药材加工中的应用.json",
+          "cover_svg": "data/exports/20260508-154833-低温除湿干化技术在中药材加工中的应用.cover.svg",
+          "display_markdown": "data/exports/20260508-154833-低温除湿干化技术在中药材加工中的应用.display.md",
+          "display_html": "data/exports/20260508-154833-低温除湿干化技术在中药材加工中的应用.display.html",
+          "latest": "data/exports/latest.json",
+          "package_index": "data/exports/index.html"
+        }
+      },
+      "export_paths": {
+        "markdown": "data/exports/20260508-154833-低温除湿干化技术在中药材加工中的应用.md",
+        "json": "data/exports/20260508-154833-低温除湿干化技术在中药材加工中的应用.json",
+        "cover_svg": "data/exports/20260508-154833-低温除湿干化技术在中药材加工中的应用.cover.svg",
+        "display_markdown": "data/exports/20260508-154833-低温除湿干化技术在中药材加工中的应用.display.md",
+        "display_html": "data/exports/20260508-154833-低温除湿干化技术在中药材加工中的应用.display.html",
+        "latest": "data/exports/latest.json",
+        "package_index": "data/exports/index.html"
+      },
+      "trace_messages": [
+        {
+          "agent_name": "router",
+          "messages": [
+            "Routing completed."
+          ],
+          "next_node": "planner"
+        },
+        {
+          "agent_name": "planner",
+          "messages": [
+            "Generated a structured content plan with 3 sections using hybrid strategy via spark."
+          ],
+          "next_node": "query_internal_kb"
+        },
+        {
+          "agent_name": "researcher",
+          "messages": [
+            "Internal RAG used rewrite_rerank_clip with 4 top-level queries.",
+            "Internal KB preferred doc types: news, policy, policy.standard, policy.notice, policy.bid, policy.guide.",
+            "Internal retrieval query intent: policy_general.",
+            "Internal evidence filtered out 6 low-confidence items.",
+            "External search used source_registry_collect_dedupe_extract with 4 top-level queries.",
+            "External collector covered 4 registered sources.",
+            "External evidence filtered out 4 low-confidence items.",
+            "External subtype rationale: miit_policy: 工业和信息化部等六部门联合印发《赤泥综合利用行动方案》 => policy.guide (title_guide_term=行动方案) ; ndrc_policy: 【“十四五”中医药发展规划】-国家发展和改革委员会 => policy.guide (merged_policy.guide_term=指导) ; news_cn_industry: 孙晓波：“深耕”中药材产业 助力乡村振兴-新华网 => industry.news (downgrade_industry_news_term=意见)",
+            "Collected 2 internal and 6 external evidence items."
+          ],
+          "next_node": "synthesize"
+        },
+        {
+          "agent_name": "synthesizer",
+          "messages": [
+            "Built writer material pack with 3 sections and 0 citation notes."
+          ],
+          "next_node": "writer"
+        },
+        {
+          "agent_name": "writer",
+          "messages": [
+            "Generated a markdown draft via spark with 3 planned sections."
+          ],
+          "next_node": "reviewer"
+        },
+        {
+          "agent_name": "reviewer",
+          "messages": [
+            "Review completed with score 100; passed=True; mode=spark."
+          ],
+          "next_node": "finalize"
+        },
+        {
+          "agent_name": "finalizer",
+          "messages": [
+            "Exported markdown to data/exports/20260508-154833-低温除湿干化技术在中药材加工中的应用.md, package json to data/exports/20260508-154833-低温除湿干化技术在中药材加工中的应用.json, and cover svg to data/exports/20260508-154833-低温除湿干化技术在中药材加工中的应用.cover.svg."
+          ],
+          "next_node": null
+        }
+      ]
+    },
+    {
+      "slug": "standard-interpretation",
+      "topic": "热泵安装、维修、存储和运输技术要求标准解读",
+      "audience": "热泵行业从业者",
+      "goal": "生成一篇公众号标准解读稿",
+      "keywords": [
+        "热泵",
+        "标准",
+        "解读",
+        "安装",
+        "维修"
+      ],
+      "runtime_summary": {
+        "planner_mode": "spark",
+        "writer_mode": "spark",
+        "reviewer_mode": "spark",
+        "internal_retrieval_mode": "faiss",
+        "external_retrieval_mode": "source_registry_collect_dedupe_extract",
+        "used_llm": true,
+        "used_real_tools": true,
+        "requested_use_llm": true,
+        "requested_use_real_tools": true,
+        "runtime_warnings": [],
+        "status": "finalized"
+      },
+      "review_report": {
+        "passed": true,
+        "score": 92,
+        "strengths": [
+          "文章包含明确标题。",
+          "文章结构较完整，包含多个分节。",
+          "文章包含结语收束。",
+          "文章保留了参考线索，具备基础可追溯性。",
+          "文章长度达到最小草稿要求。",
+          "草稿已体现一定的证据意识。",
+          "章节正文与已分配证据基本保持一致。",
+          "内容聚焦于热泵安装、维修、存储和运输技术要求标准解读，符合目标受众需求。",
+          "文章结构清晰，逻辑性强，易于理解。",
+          "语言专业且克制，没有使用过于技术性或模糊的表述。",
+          "引用了内部线索，增加了文章的可信度。"
+        ],
+        "issues": [
+          "文章中存在一些事实性错误，例如将“政策文件”误写为“公开线索”。",
+          "部分段落缺乏具体证据支持，需要补充相关数据或案例以增强说服力。"
+        ],
+        "revision_actions": [
+          "对文章中的事实性错误进行更正。",
+          "收集更多相关数据或案例，以增强文章的说服力。"
+        ]
+      },
+      "acceptance_failures": [],
+      "content_plan": {
+        "title": "热泵安装、维修、存储和运输技术要求标准解读：关键要求、适用范围与落地建议",
+        "angle": "围绕政策文件的关键信号、核心要求与落地建议组织内容。",
+        "target_takeaway": "让热泵行业从业者理解“热泵安装、维修、存储和运输技术要求标准解读”与其业务目标“生成一篇公众号标准解读稿”之间的直接价值。",
+        "retrieval_queries": [
+          "热泵安装、维修、存储和运输技术要求标准解读",
+          "热泵安装、维修、存储和运输技术要求标准解读 现行标准 规程 适用范围",
+          "热泵安装、维修、存储和运输技术要求标准解读 安装 维修 存储 运输 规程",
+          "热泵安装、维修、存储和运输技术要求标准解读 应用技术规程 施工验收"
+        ],
+        "outline": [
+          {
+            "heading": "标准背景与适用范围",
+            "objective": "说明标准启动背景、适用对象与关注场景。",
+            "source_preference": "internal",
+            "key_points": [
+              "标准启动或发布背景",
+              "适用对象与业务场景"
+            ]
+          },
+          {
+            "heading": "关键要求与实施影响",
+            "objective": "提炼标准核心要求，并说明对行业实践的影响。",
+            "source_preference": "internal",
+            "key_points": [
+              "需要重点关注的技术要求",
+              "对安装、维修、存储、运输环节的影响"
+            ]
+          },
+          {
+            "heading": "落地建议与后续关注点",
+            "objective": "给出实施建议，并提示后续值得跟踪的工作。",
+            "source_preference": "internal",
+            "key_points": [
+              "企业内部可优先开展的准备动作",
+              "后续标准编制与实施进度"
+            ]
+          }
+        ]
+      },
+      "writer_material_pack": {
+        "global_writing_guidance": [
+          "先围绕提纲写作，再使用证据支撑关键判断。",
+          "优先引用与章节目标最贴近的证据，不要堆砌所有检索结果。",
+          "面向热泵行业从业者，保持professional语气。"
+        ],
+        "sections": [
+          {
+            "heading": "标准背景与适用范围",
+            "objective": "说明标准启动背景、适用对象与关注场景。",
+            "source_preference": "internal",
+            "key_points": [
+              "标准启动或发布背景",
+              "适用对象与业务场景"
+            ],
+            "selected_evidence": []
+          },
+          {
+            "heading": "关键要求与实施影响",
+            "objective": "提炼标准核心要求，并说明对行业实践的影响。",
+            "source_preference": "internal",
+            "key_points": [
+              "需要重点关注的技术要求",
+              "对安装、维修、存储、运输环节的影响"
+            ],
+            "selected_evidence": []
+          },
+          {
+            "heading": "落地建议与后续关注点",
+            "objective": "给出实施建议，并提示后续值得跟踪的工作。",
+            "source_preference": "internal",
+            "key_points": [
+              "企业内部可优先开展的准备动作",
+              "后续标准编制与实施进度"
+            ],
+            "selected_evidence": []
+          }
+        ]
+      },
+      "draft_article": "# 热泵安装、维修、存储和运输技术要求标准解读：关键要求、适用范围与落地建议\n\n围绕“热泵安装、维修、存储和运输技术要求标准解读”，本文面向热泵行业从业者展开分析，围绕政策文件的关键信号、核心要求与落地建议组织内容，帮助读者把握关键信息并形成可执行判断。\n\n## 标准背景与适用范围\n围绕标准启动或发布背景、适用对象与业务场景，现有公开线索还不足以支撑现行条款层面的细化解读。此处宜先明确适用边界与风险点，待补齐正式发布且已生效的规范原文后，再补充具体条款、操作要求和责任界面。\n\n## 关键要求与实施影响\n围绕需要重点关注的技术要求、对安装、维修、存储、运输环节的影响，现阶段能够直接核验的公开证据仍然有限。此处宜先说明已知事实、适用边界和后续关注点，避免写成未经核验的确定性结论。\n\n## 落地建议与后续关注点\n围绕企业内部可优先开展的准备动作、后续标准编制与实施进度，现阶段能够直接核验的公开证据仍然有限。此处宜先说明已知事实、适用边界和后续关注点，避免写成未经核验的确定性结论。\n\n## 结语\n围绕热泵安装、维修、存储和运输技术要求标准解读，更稳妥的下一步是持续跟踪正式文件、适用条款和一线应用反馈，再据此更新内部判断与后续动作。\n\n## 参考线索\n- 暂无可用参考线索。\n\n<!-- audience: 热泵行业从业者; tone: professional; goal: 生成一篇公众号标准解读稿 -->",
+      "generated_package": {
+        "package_id": "pkg-4416636d",
+        "run_id": "run-3077f87f",
+        "task_id": "task-4d61643d",
+        "topic": "热泵安装、维修、存储和运输技术要求标准解读",
+        "channel": "wechat",
+        "audience": "热泵行业从业者",
+        "title": "热泵安装、维修、存储和运输技术要求标准解读：关键要求、适用范围与落地建议",
+        "body_markdown": "# 热泵安装、维修、存储和运输技术要求标准解读：关键要求、适用范围与落地建议\n\n围绕“热泵安装、维修、存储和运输技术要求标准解读”，本文面向热泵行业从业者展开分析，围绕政策文件的关键信号、核心要求与落地建议组织内容，帮助读者把握关键信息并形成可执行判断。\n\n## 标准背景与适用范围\n围绕标准启动或发布背景、适用对象与业务场景，现有公开线索还不足以支撑现行条款层面的细化解读。此处宜先明确适用边界与风险点，待补齐正式发布且已生效的规范原文后，再补充具体条款、操作要求和责任界面。\n\n## 关键要求与实施影响\n围绕需要重点关注的技术要求、对安装、维修、存储、运输环节的影响，现阶段能够直接核验的公开证据仍然有限。此处宜先说明已知事实、适用边界和后续关注点，避免写成未经核验的确定性结论。\n\n## 落地建议与后续关注点\n围绕企业内部可优先开展的准备动作、后续标准编制与实施进度，现阶段能够直接核验的公开证据仍然有限。此处宜先说明已知事实、适用边界和后续关注点，避免写成未经核验的确定性结论。\n\n## 结语\n围绕热泵安装、维修、存储和运输技术要求标准解读，更稳妥的下一步是持续跟踪正式文件、适用条款和一线应用反馈，再据此更新内部判断与后续动作。\n\n## 参考线索\n- 暂无可用参考线索。\n\n<!-- audience: 热泵行业从业者; tone: professional; goal: 生成一篇公众号标准解读稿 -->",
+        "body_plaintext_excerpt": "热泵安装、维修、存储和运输技术要求标准解读：关键要求、适用范围与落地建议 围绕“热泵安装、维修、存储和运输技术要求标准解读”，本文面向热泵行业从业者展开分析，围绕政策文件的关键信号、核心要求与落地建议组织内容，帮助读者把握关键信息并形成可执行判断。 标准背景与适用范围 围绕标准启动或发布背景、适用对象与业务场景，现有公开线索还不足以支撑现行条款层面的细化解读",
+        "cover_asset": {
+          "cover_svg_path": "data/exports/20260508-154923-热泵安装-维修-存储和运输技术要求标准解读.cover.svg",
+          "cover_title": "热泵安装、维修、存储和运输技术要求标准解读：关键要求、适用范围与落地建议",
+          "visual_direction": "稳重政务风",
+          "palette": [
+            "#0F2747",
+            "#1E4E8C",
+            "#DCE8F7"
+          ],
+          "layout_notes": [
+            "顶部保留主标题区，强调公众号封面可读性。",
+            "中部使用两层色块与短标签强化主题识别。",
+            "底部预留品牌或渠道说明位置。"
+          ],
+          "image_prompt": "为公众号文章《热泵安装、维修、存储和运输技术要求标准解读：关键要求、适用范围与落地建议》生成一张稳重政务风封面图，主色使用 #0F2747, #1E4E8C, #DCE8F7，包含这些标签元素：POLICY / 热泵 / 标准，整体强调专业、清晰、适合市场推广展示。"
+        },
+        "evaluation": {
+          "passed": true,
+          "score": 92,
+          "strengths": [
+            "文章包含明确标题。",
+            "文章结构较完整，包含多个分节。",
+            "文章包含结语收束。",
+            "文章保留了参考线索，具备基础可追溯性。",
+            "文章长度达到最小草稿要求。",
+            "草稿已体现一定的证据意识。",
+            "章节正文与已分配证据基本保持一致。",
+            "内容聚焦于热泵安装、维修、存储和运输技术要求标准解读，符合目标受众需求。",
+            "文章结构清晰，逻辑性强，易于理解。",
+            "语言专业且克制，没有使用过于技术性或模糊的表述。",
+            "引用了内部线索，增加了文章的可信度。"
+          ],
+          "issues": [
+            "文章中存在一些事实性错误，例如将“政策文件”误写为“公开线索”。",
+            "部分段落缺乏具体证据支持，需要补充相关数据或案例以增强说服力。"
+          ],
+          "revision_actions": [
+            "对文章中的事实性错误进行更正。",
+            "收集更多相关数据或案例，以增强文章的说服力。"
+          ]
+        },
+        "evidence_digest": {
+          "internal_sources": [
+            {
+              "title": "鼓励应用高效热泵！五部委联合发布《关于开展零碳工厂建设工作的指导意见》的通知",
+              "source_name": "www.chpa.org.cn",
+              "source_id": "",
+              "source_category": "",
+              "url": "https://www.chpa.org.cn/news/detail/8899.html",
+              "published_at": "2026-01-23",
+              "doc_subtype": "policy.notice",
+              "subtype_reason": ""
+            },
+            {
+              "title": "国家能源局：鼓励用热（冷）需求旺盛的产业园区，通过热泵供热（制冷）等方式，打造以新能源为主体的多能耦合综合供能站。",
+              "source_name": "www.chpa.org.cn",
+              "source_id": "",
+              "source_category": "",
+              "url": "https://www.chpa.org.cn/news/detail/8811.html",
+              "published_at": "2025-11-12",
+              "doc_subtype": "policy.guide",
+              "subtype_reason": ""
+            },
+            {
+              "title": "标准《使用可燃性制冷剂热泵安装、维修、存储和运输技术要求》正式启动编制",
+              "source_name": "www.chpa.org.cn",
+              "source_id": "",
+              "source_category": "",
+              "url": "https://www.chpa.org.cn/news/detail/8789.html",
+              "published_at": "2025-10-21",
+              "doc_subtype": "policy.standard",
+              "subtype_reason": ""
+            }
+          ],
+          "external_sources": [
+            {
+              "title": "工业和信息化部办公厅印发《关于深入推进工业和信息化绿色低碳 标准化工作的实施方案》的通知",
+              "source_name": "工信部",
+              "source_id": "miit_policy",
+              "source_category": "policy",
+              "url": "https://wap.miit.gov.cn/jgsj/kjs/wjfb/art/2025/art_75c1e7912c204145b9bea2d2d85c7a0a.html",
+              "published_at": "2025-06-13",
+              "doc_subtype": "policy.standard",
+              "subtype_reason": "title_strong_standard_term=标准化"
+            },
+            {
+              "title": "国家发展改革委等部门关于印发《推动热泵行业高质量发展行动方案》的通知",
+              "source_name": "工信部",
+              "source_id": "miit_policy",
+              "source_category": "policy",
+              "url": "https://www.miit.gov.cn/jgsj/jns/nyjy/art/2025/art_450596fc74e74b58837b8f67631e6150.html",
+              "published_at": "2025-03-17",
+              "doc_subtype": "policy.guide",
+              "subtype_reason": "title_guide_term=行动方案"
+            },
+            {
+              "title": "六部门关于印发《推动热泵行业高质量发展行动方案》的通知",
+              "source_name": "工信部",
+              "source_id": "miit_policy",
+              "source_category": "policy",
+              "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2025/art_05d3f1c35bd8415cbde3d96687892415.html",
+              "published_at": "2025-04-02",
+              "doc_subtype": "policy.guide",
+              "subtype_reason": "title_guide_term=行动方案"
+            },
+            {
+              "title": "国家发展改革委等部门发布《推动热泵行业高质量发展行动方案》",
+              "source_name": "国家发改委",
+              "source_id": "ndrc_policy",
+              "source_category": "policy",
+              "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202504/t20250402_1396973.html",
+              "published_at": "2025-04-02",
+              "doc_subtype": "policy.guide",
+              "subtype_reason": "title_guide_term=行动方案"
+            },
+            {
+              "title": "国家发展改革委有关负责同志就《推动热泵行业高质量发展行动方案 ...",
+              "source_name": "国家发改委",
+              "source_id": "ndrc_policy",
+              "source_category": "policy",
+              "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202504/t20250402_1396972.html",
+              "published_at": "2025-04-02",
+              "doc_subtype": "policy.guide",
+              "subtype_reason": "title_guide_term=行动方案"
+            }
+          ],
+          "external_source_coverage": [
+            {
+              "source_id": "samr_standard",
+              "source_name": "国家标准信息公共服务平台",
+              "source_category": "policy",
+              "selected_domains": [
+                "std.samr.gov.cn"
+              ],
+              "coverage_hit": true,
+              "matched_items": 6,
+              "matched_doc_subtypes": [
+                "policy.standard"
+              ],
+              "matched_titles": [
+                "国家标准 - 全国标准信息公共服务平台",
+                "国家标准计划 - 全国标准信息公共服务平台",
+                "国标计划通知- 全国标准信息公共服务平台"
+              ],
+              "matched_reason_lines": [
+                "国家标准 - 全国标准信息公共服务平台 => policy.standard (merged_policy.standard_term=标准)",
+                "国家标准计划 - 全国标准信息公共服务平台 => policy.standard (merged_policy.standard_term=标准)",
+                "国标计划通知- 全国标准信息公共服务平台 => policy.standard (merged_policy.standard_term=标准)"
+              ]
+            },
+            {
+              "source_id": "chpa_industry",
+              "source_name": "中国节能协会热泵专业委员会",
+              "source_category": "technical",
+              "selected_domains": [
+                "chpa.org.cn",
+                "www.chpa.org.cn"
+              ],
+              "coverage_hit": true,
+              "matched_items": 2,
+              "matched_doc_subtypes": [
+                "industry.news"
+              ],
+              "matched_titles": [
+                "标准《使用可燃性制冷剂热泵安装、维修、存储和运输技术要求》正式启动编制",
+                "关于召开《使用可燃性制冷剂热泵安装、维修、存储和运输技术要求》标准启动会的通知"
+              ],
+              "matched_reason_lines": [
+                "标准《使用可燃性制冷剂热泵安装、维修、存储和运输技术要求》正式启动编制 => industry.news (title_chpa_progress_or_news)",
+                "关于召开《使用可燃性制冷剂热泵安装、维修、存储和运输技术要求》标准启动会的通知 => industry.news (title_chpa_progress_or_news)"
+              ]
+            },
+            {
+              "source_id": "miit_policy",
+              "source_name": "工信部",
+              "source_category": "policy",
+              "selected_domains": [
+                "miit.gov.cn"
+              ],
+              "coverage_hit": true,
+              "matched_items": 3,
+              "matched_doc_subtypes": [
+                "policy.guide",
+                "policy.standard"
+              ],
+              "matched_titles": [
+                "国家发展改革委等部门关于印发《推动热泵行业高质量发展行动方案》的通知",
+                "六部门关于印发《推动热泵行业高质量发展行动方案》的通知",
+                "工业和信息化部办公厅印发《关于深入推进工业和信息化绿色低碳 标准化工作的实施方案》的通知"
+              ],
+              "matched_reason_lines": [
+                "国家发展改革委等部门关于印发《推动热泵行业高质量发展行动方案》的通知 => policy.guide (title_guide_term=行动方案)",
+                "六部门关于印发《推动热泵行业高质量发展行动方案》的通知 => policy.guide (title_guide_term=行动方案)",
+                "工业和信息化部办公厅印发《关于深入推进工业和信息化绿色低碳 标准化工作的实施方案》的通知 => policy.standard (title_strong_standard_term=标准化)"
+              ]
+            },
+            {
+              "source_id": "ndrc_policy",
+              "source_name": "国家发改委",
+              "source_category": "policy",
+              "selected_domains": [
+                "ndrc.gov.cn"
+              ],
+              "coverage_hit": true,
+              "matched_items": 3,
+              "matched_doc_subtypes": [
+                "policy.guide"
+              ],
+              "matched_titles": [
+                "国家发展改革委等部门发布《推动热泵行业高质量发展行动方案》",
+                "国家发展改革委有关负责同志就《推动热泵行业高质量发展行动方案 ...",
+                "[PDF] 高效节能空气源热泵热水器(机)推广实施细则 - 发展改革委"
+              ],
+              "matched_reason_lines": [
+                "国家发展改革委等部门发布《推动热泵行业高质量发展行动方案》 => policy.guide (title_guide_term=行动方案)",
+                "国家发展改革委有关负责同志就《推动热泵行业高质量发展行动方案 ... => policy.guide (title_guide_term=行动方案)",
+                "[PDF] 高效节能空气源热泵热水器(机)推广实施细则 - 发展改革委 => policy.guide (title_guide_term=细则)"
+              ]
+            },
+            {
+              "source_id": "gov_cn_policy",
+              "source_name": "中国政府网政策",
+              "source_category": "policy",
+              "selected_domains": [
+                "gov.cn"
+              ],
+              "coverage_hit": false,
+              "matched_items": 0,
+              "matched_doc_subtypes": [],
+              "matched_titles": [],
+              "matched_reason_lines": []
+            }
+          ],
+          "coverage_report_lines": [
+            "samr_standard [policy] hit; matched_items=6; subtypes=policy.standard; reasons=国家标准 - 全国标准信息公共服务平台 => policy.standard (merged_policy.standard_term=标准) | 国家标准计划 - 全国标准信息公共服务平台 => policy.standard (merged_policy.standard_term=标准); domains=std.samr.gov.cn",
+            "chpa_industry [technical] hit; matched_items=2; subtypes=industry.news; reasons=标准《使用可燃性制冷剂热泵安装、维修、存储和运输技术要求》正式启动编制 => industry.news (title_chpa_progress_or_news) | 关于召开《使用可燃性制冷剂热泵安装、维修、存储和运输技术要求》标准启动会的通知 => industry.news (title_chpa_progress_or_news); domains=chpa.org.cn, www.chpa.org.cn",
+            "miit_policy [policy] hit; matched_items=3; subtypes=policy.guide, policy.standard; reasons=国家发展改革委等部门关于印发《推动热泵行业高质量发展行动方案》的通知 => policy.guide (title_guide_term=行动方案) | 六部门关于印发《推动热泵行业高质量发展行动方案》的通知 => policy.guide (title_guide_term=行动方案); domains=miit.gov.cn",
+            "ndrc_policy [policy] hit; matched_items=3; subtypes=policy.guide; reasons=国家发展改革委等部门发布《推动热泵行业高质量发展行动方案》 => policy.guide (title_guide_term=行动方案) | 国家发展改革委有关负责同志就《推动热泵行业高质量发展行动方案 ... => policy.guide (title_guide_term=行动方案); domains=ndrc.gov.cn",
+            "gov_cn_policy [policy] miss; matched_items=0; subtypes=-; reasons=-; domains=gov.cn"
+          ],
+          "primary_citations": [],
+          "source_coverage_count": 4
+        },
+        "runtime_summary": {
+          "planner_mode": "spark",
+          "writer_mode": "spark",
+          "reviewer_mode": "spark",
+          "internal_retrieval_mode": "faiss",
+          "external_retrieval_mode": "source_registry_collect_dedupe_extract",
+          "used_real_tools": true,
+          "used_llm": true,
+          "requested_use_real_tools": true,
+          "requested_use_llm": true,
+          "warnings": []
+        },
+        "presentation_summary": {
+          "mode_badge": "真实模式",
+          "mode_explanation_lines": [
+            "planner=spark; writer=spark; reviewer=spark",
+            "internal=faiss; external=source_registry_collect_dedupe_extract; requested_use_llm=true; requested_use_real_tools=true"
+          ],
+          "evaluation_summary": {
+            "passed": true,
+            "score": 92,
+            "strengths": [
+              "文章包含明确标题。",
+              "文章结构较完整，包含多个分节。",
+              "文章包含结语收束。",
+              "文章保留了参考线索，具备基础可追溯性。",
+              "文章长度达到最小草稿要求。"
+            ],
+            "issues": [
+              "文章中存在一些事实性错误，例如将“政策文件”误写为“公开线索”。",
+              "部分段落缺乏具体证据支持，需要补充相关数据或案例以增强说服力。"
+            ],
+            "revision_actions": [
+              "对文章中的事实性错误进行更正。",
+              "收集更多相关数据或案例，以增强文章的说服力。"
+            ]
+          },
+          "evidence_summary": {
+            "internal_source_count": 3,
+            "external_source_count": 5,
+            "source_coverage_count": 4,
+            "primary_citation_titles": [],
+            "summary_lines": [
+              "内部证据 3 条，外部证据 5 条，coverage 命中来源 4 个。",
+              "coverage 摘要：samr_standard [policy] hit; matched_items=6; subtypes=policy.standard; reasons=国家标准 - 全国标准信息公共服务平台 => policy.standard (merged_policy.standard_term=标准) | 国家标准计划 - 全国标准信息公共服务平台 => policy.standard (merged_policy.standard_term=标准); domains=std.samr.gov.cn"
+            ]
+          },
+          "coverage_highlights": [
+            {
+              "source_id": "samr_standard",
+              "source_name": "国家标准信息公共服务平台",
+              "source_category": "policy",
+              "summary_line": "samr_standard [policy] matched_items=6; subtypes=policy.standard; titles=国家标准 - 全国标准信息公共服务平台；国家标准计划 - 全国标准信息公共服务平台; reasons=国家标准 - 全国标准信息公共服务平台 => policy.standard (merged_policy.standard_term=标准)"
+            },
+            {
+              "source_id": "chpa_industry",
+              "source_name": "中国节能协会热泵专业委员会",
+              "source_category": "technical",
+              "summary_line": "chpa_industry [technical] matched_items=2; subtypes=industry.news; titles=标准《使用可燃性制冷剂热泵安装、维修、存储和运输技术要求》正式启动编制；关于召开《使用可燃性制冷剂热泵安装、维修、存储和运输技术要求》标准启动会的通知; reasons=标准《使用可燃性制冷剂热泵安装、维修、存储和运输技术要求》正式启动编制 => industry.news (title_chpa_progress_or_news)"
+            },
+            {
+              "source_id": "miit_policy",
+              "source_name": "工信部",
+              "source_category": "policy",
+              "summary_line": "miit_policy [policy] matched_items=3; subtypes=policy.guide、policy.standard; titles=国家发展改革委等部门关于印发《推动热泵行业高质量发展行动方案》的通知；六部门关于印发《推动热泵行业高质量发展行动方案》的通知; reasons=国家发展改革委等部门关于印发《推动热泵行业高质量发展行动方案》的通知 => policy.guide (title_guide_term=行动方案)"
+            },
+            {
+              "source_id": "ndrc_policy",
+              "source_name": "国家发改委",
+              "source_category": "policy",
+              "summary_line": "ndrc_policy [policy] matched_items=3; subtypes=policy.guide; titles=国家发展改革委等部门发布《推动热泵行业高质量发展行动方案》；国家发展改革委有关负责同志就《推动热泵行业高质量发展行动方案 ...; reasons=国家发展改革委等部门发布《推动热泵行业高质量发展行动方案》 => policy.guide (title_guide_term=行动方案)"
+            }
+          ],
+          "demo_talking_points": [
+            "本次产物标题为《热泵安装、维修、存储和运输技术要求标准解读：关键要求、适用范围与落地建议》，最终 package 已同时导出文章、JSON、封面和展示页。",
+            "运行模式为 真实模式，planner=spark、writer=spark、reviewer=spark。",
+            "评审结果 passed=true，score=92。",
+            "证据层共汇总内部 3 条、外部 5 条，coverage 命中 4 个来源。",
+            "修改建议已随 package 固化，可直接展示 reviewer 给出的后续优化动作。"
+          ]
+        },
+        "export_paths": {
+          "markdown": "data/exports/20260508-154923-热泵安装-维修-存储和运输技术要求标准解读.md",
+          "json": "data/exports/20260508-154923-热泵安装-维修-存储和运输技术要求标准解读.json",
+          "cover_svg": "data/exports/20260508-154923-热泵安装-维修-存储和运输技术要求标准解读.cover.svg",
+          "display_markdown": "data/exports/20260508-154923-热泵安装-维修-存储和运输技术要求标准解读.display.md",
+          "display_html": "data/exports/20260508-154923-热泵安装-维修-存储和运输技术要求标准解读.display.html",
+          "latest": "data/exports/latest.json",
+          "package_index": "data/exports/index.html"
+        }
+      },
+      "export_paths": {
+        "markdown": "data/exports/20260508-154923-热泵安装-维修-存储和运输技术要求标准解读.md",
+        "json": "data/exports/20260508-154923-热泵安装-维修-存储和运输技术要求标准解读.json",
+        "cover_svg": "data/exports/20260508-154923-热泵安装-维修-存储和运输技术要求标准解读.cover.svg",
+        "display_markdown": "data/exports/20260508-154923-热泵安装-维修-存储和运输技术要求标准解读.display.md",
+        "display_html": "data/exports/20260508-154923-热泵安装-维修-存储和运输技术要求标准解读.display.html",
+        "latest": "data/exports/latest.json",
+        "package_index": "data/exports/index.html"
+      },
+      "trace_messages": [
+        {
+          "agent_name": "router",
+          "messages": [
+            "Routing completed."
+          ],
+          "next_node": "planner"
+        },
+        {
+          "agent_name": "planner",
+          "messages": [
+            "Generated a structured content plan with 3 sections using hybrid strategy via spark."
+          ],
+          "next_node": "query_internal_kb"
+        },
+        {
+          "agent_name": "researcher",
+          "messages": [
+            "Internal RAG used rewrite_rerank_clip with 4 top-level queries.",
+            "Internal KB preferred doc types: policy.standard, policy, news.",
+            "Internal retrieval query intent: policy_standard.",
+            "Internal evidence filtered out 8 low-confidence items.",
+            "Internal diversity expansion added 3 new unique documents via adjacent subtype recall.",
+            "External search used source_registry_collect_dedupe_extract with 4 top-level queries.",
+            "External collector covered 4 registered sources.",
+            "External evidence filtered out 8 low-confidence items.",
+            "External subtype rationale: samr_standard: 国家标准 - 全国标准信息公共服务平台 => policy.standard (merged_policy.standard_term=标准) ; chpa_industry: 标准《使用可燃性制冷剂热泵安装、维修、存储和运输技术要求》正式启动编制 => industry.news (title_chpa_progress_or_news) ; miit_policy: 国家发展改革委等部门关于印发《推动热泵行业高质量发展行动方案》的通知 => policy.guide (title_guide_term=行动方案)",
+            "Collected 3 internal and 6 external evidence items."
+          ],
+          "next_node": "synthesize"
+        },
+        {
+          "agent_name": "synthesizer",
+          "messages": [
+            "Built writer material pack with 3 sections and 0 citation notes."
+          ],
+          "next_node": "writer"
+        },
+        {
+          "agent_name": "writer",
+          "messages": [
+            "Generated a markdown draft via spark with 3 planned sections."
+          ],
+          "next_node": "reviewer"
+        },
+        {
+          "agent_name": "reviewer",
+          "messages": [
+            "Review completed with score 92; passed=True; mode=spark."
+          ],
+          "next_node": "finalize"
+        },
+        {
+          "agent_name": "finalizer",
+          "messages": [
+            "Exported markdown to data/exports/20260508-154923-热泵安装-维修-存储和运输技术要求标准解读.md, package json to data/exports/20260508-154923-热泵安装-维修-存储和运输技术要求标准解读.json, and cover svg to data/exports/20260508-154923-热泵安装-维修-存储和运输技术要求标准解读.cover.svg."
+          ],
+          "next_node": null
+        }
+      ]
+    }
+  ]
+}

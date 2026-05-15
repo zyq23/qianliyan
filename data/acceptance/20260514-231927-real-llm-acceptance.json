@@ -1,0 +1,1043 @@
+{
+  "generated_at": "2026-05-14T23:19:27.773419",
+  "requested_modes": {
+    "use_spark": true,
+    "use_real_tools": true
+  },
+  "cases": [
+    {
+      "slug": "policy-heat-pump-interpretation",
+      "case_name": "policy",
+      "topic": "帮我生成一篇热泵政策解读公众号文章",
+      "status": "finalized",
+      "route_decision": {
+        "strategy": "hybrid",
+        "use_internal_knowledge": true,
+        "use_external_search": true,
+        "next_nodes": [
+          "query_internal_kb",
+          "query_external_sources",
+          "synthesize",
+          "writer"
+        ],
+        "reason": "Task explicitly requires both internal knowledge and external research.",
+        "confidence": 0.98
+      },
+      "runtime_summary": {
+        "planner_mode": "spark",
+        "writer_mode": "spark",
+        "reviewer_mode": "spark",
+        "internal_retrieval_mode": "faiss",
+        "external_retrieval_mode": "source_registry_collect_dedupe_extract",
+        "used_real_tools": true,
+        "used_llm": true,
+        "requested_use_real_tools": true,
+        "requested_use_llm": true,
+        "warnings": []
+      },
+      "review_report": {
+        "passed": true,
+        "score": 89,
+        "strengths": [
+          "文章包含明确标题。",
+          "文章结构较完整，包含多个分节。",
+          "文章包含结语收束。",
+          "文章保留了参考线索，具备基础可追溯性。",
+          "文章长度达到最小草稿要求。",
+          "草稿已体现一定的证据意识。",
+          "章节正文与已分配证据基本保持一致。",
+          "文章结构清晰，逻辑性强，易于理解。",
+          "政策解读准确，引用了官方文件和权威来源，增强了文章的可信度。",
+          "使用了专业术语，但表述通俗易懂，适合非专业人士阅读。",
+          "证据使用克制且专业，没有过度解读或夸大其词。"
+        ],
+        "issues": [
+          "正文残留通用保守模板句，章节判断不够具体。",
+          "文章中存在一些拼写错误（如“发改环资”应为“发改环资”），建议进行校对和修正。",
+          "部分段落内容重复，可以考虑合并或简化以提高文章的紧凑性。",
+          "虽然提到了多个官方文件和通知，但未提供具体的案例或数据支持，建议添加相关实例以增强说服力。"
+        ],
+        "revision_actions": [
+          "删除保守模板句，改写成针对本节主证据的具体判断。",
+          "进行全文校对，纠正拼写错误。",
+          "精简重复内容，避免信息冗余。",
+          "补充具体案例或数据支持，提高文章的说服力。"
+        ]
+      },
+      "retrieval_summary": {
+        "internal_count": 3,
+        "external_count": 10,
+        "source_coverage_count": 4,
+        "external_titles": [
+          "关于印发《推动热泵行业高质量发展行动方案》的通知(发改环资 ...",
+          "推动热泵行业高质量发展行动方案》解读之二】-国家发展和改革委员会",
+          "国家发展改革委等部门发布《推动热泵行业高质量发展行动方案》",
+          "国家发展改革委有关负责同志就《推动热泵行业高质量发展行动方案 ...",
+          "加快推动热泵行业高质量发展助力节能降碳培育绿色新动能"
+        ]
+      },
+      "section_evidence_mapping": [
+        {
+          "heading": "行业背景与现实问题",
+          "objective": "用外部变化建立文章切入点。",
+          "evidence_count": 1,
+          "primary_evidence": {
+            "title": "关于印发《推动热泵行业高质量发展行动方案》的通知(发改环资 ...",
+            "source_name": "国家发改委",
+            "source_id": "ndrc_policy",
+            "doc_subtype": "policy.notice",
+            "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202504/t20250402_1396954.html"
+          }
+        },
+        {
+          "heading": "企业方案如何响应这些变化",
+          "objective": "把外部趋势与企业能力建立连接。",
+          "evidence_count": 1,
+          "primary_evidence": {
+            "title": "国家发展改革委有关负责同志就《推动热泵行业高质量发展行动方案 ...",
+            "source_name": "国家发改委",
+            "source_id": "ndrc_policy",
+            "doc_subtype": "policy.guide",
+            "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202504/t20250402_1396972.html"
+          }
+        },
+        {
+          "heading": "落地价值与下一步建议",
+          "objective": "强化说服力并收束全文。",
+          "evidence_count": 1,
+          "primary_evidence": {
+            "title": "推动热泵行业高质量发展行动方案》解读之二】-国家发展和改革委员会",
+            "source_name": "国家发改委",
+            "source_id": "ndrc_policy",
+            "doc_subtype": "policy.guide",
+            "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202504/t20250408_1397093.html"
+          }
+        }
+      ],
+      "generated_package": {
+        "package_id": "pkg-554bc257",
+        "run_id": "run-5df926b6",
+        "task_id": "task-b58d87d6",
+        "topic": "帮我生成一篇热泵政策解读公众号文章",
+        "channel": "wechat",
+        "audience": "市场推广负责人",
+        "title": "帮我生成一篇热泵政策解读公众号文章：关键信号、现实影响与应对建议",
+        "body_markdown": "# 帮我生成一篇热泵政策解读公众号文章：关键信号、现实影响与应对建议\n\n围绕“帮我生成一篇热泵政策解读公众号文章”，本文面向市场推广负责人展开分析，围绕政策文件的关键信号、核心要求与落地建议组织内容，帮助读者把握关键信息并形成可执行判断。\n\n## 行业背景与现实问题\n关于印发《推动热泵行业高质量发展行动方案》的通知(发改环资 ...这份正式通知提到，政务公开>政策>通知。关于印发《推动热泵行业高质量发展行动方案》的通知(发改环资〔2025〕313号)\n\n关于公开征求《空调和热泵智能化长效节能评价标准（征求意见稿）》意见的通知这份正式通知提到，关于公开征求《空调和热泵智能化长效节能评价标准（征求意见稿）》意见的通知\n\n更稳妥的写法，是先说明已知事实、适用边界与后续关注点，把不可核验部分明确留给正式文件、实测记录或后续案例补充。\n\n## 企业方案如何响应这些变化\n国家发展改革委有关负责同志就《推动热泵行业高质量发展行动方案 ...》这份政策解读提到，政务公开>解读>政策解读。国家发展改革委有关负责同志就《推动热泵行业高质量发展行动方案》答记者问\n\n关于公开征求《空调和热泵智能化长效节能评价标准（征求意见稿）》意见的通知这份正式通知提到，关于公开征求《空调和热泵智能化长效节能评价标准（征求意见稿）》意见的通知\n\n更稳妥的写法，是先说明已知事实、适用边界与后续关注点，把不可核验部分明确留给正式文件、实测记录或后续案例补充。\n\n## 落地价值与下一步建议\n《推动热泵行业高质量发展行动方案》解读之二进一步把政策要求延展到，政务公开>解读>政策解读。推动热泵行业高质量发展助力经济社会发展全面绿色转型——《推动热泵行业高质量发展行动方案》解读之二\n\n关于公开征求《空调和热泵智能化长效节能评价标准（征求意见稿）》意见的通知这份正式通知提到，关于公开征求《空调和热泵智能化长效节能评价标准（征求意见稿）》意见的通知\n\n更稳妥的写法，是先说明已知事实、适用边界与后续关注点，把不可核验部分明确留给正式文件、实测记录或后续案例补充。\n\n## 结语\n围绕帮我生成一篇热泵政策解读公众号文章，更稳妥的下一步是持续跟踪正式文件、适用条款和一线应用反馈，再据此更新内部判断与后续动作。\n\n## 参考线索\n- 关于印发《推动热泵行业高质量发展行动方案》的通知(发改环资 ... -> https://www.ndrc.gov.cn/xxgk/zcfb/tz/202504/t20250402_1396954.html\n- 国家发展改革委有关负责同志就《推动热泵行业高质量发展行动方案 ... -> https://www.ndrc.gov.cn/xxgk/jd/jd/202504/t20250402_1396972.html\n- 推动热泵行业高质量发展行动方案》解读之二】-国家发展和改革委员会 -> https://www.ndrc.gov.cn/xxgk/jd/jd/202504/t20250408_1397093.html\n\n<!-- audience: 市场推广负责人; tone: professional; goal: 生成一篇公众号趋势解读稿 -->",
+        "body_plaintext_excerpt": "帮我生成一篇热泵政策解读公众号文章：关键信号、现实影响与应对建议 围绕“帮我生成一篇热泵政策解读公众号文章”，本文面向市场推广负责人展开分析，围绕政策文件的关键信号、核心要求与落地建议组织内容，帮助读者把握关键信息并形成可执行判断。 行业背景与现实问题 关于印发《推动热泵行业高质量发展行动方案》的通知(发改环资 ...这份正式通知提到，政务公开 政策 通知。",
+        "cover_asset": {
+          "cover_svg_path": "data/exports/20260514-231646-帮我生成一篇热泵政策解读公众号文章.cover.svg",
+          "cover_title": "帮我生成一篇热泵政策解读公众号文章：关键信号、现实影响与应对建议",
+          "visual_direction": "稳重政务风",
+          "palette": [
+            "#0F2747",
+            "#1E4E8C",
+            "#DCE8F7"
+          ],
+          "layout_notes": [
+            "顶部保留主标题区，强调公众号封面可读性。",
+            "中部使用两层色块与短标签强化主题识别。",
+            "底部预留品牌或渠道说明位置。"
+          ],
+          "image_prompt": "为公众号文章《帮我生成一篇热泵政策解读公众号文章：关键信号、现实影响与应对建议》生成一张稳重政务风封面图，主色使用 #0F2747, #1E4E8C, #DCE8F7，包含这些标签元素：POLICY / 热泵 / 政策，整体强调专业、清晰、适合市场推广展示。"
+        },
+        "evaluation": {
+          "passed": true,
+          "score": 89,
+          "strengths": [
+            "文章包含明确标题。",
+            "文章结构较完整，包含多个分节。",
+            "文章包含结语收束。",
+            "文章保留了参考线索，具备基础可追溯性。",
+            "文章长度达到最小草稿要求。",
+            "草稿已体现一定的证据意识。",
+            "章节正文与已分配证据基本保持一致。",
+            "文章结构清晰，逻辑性强，易于理解。",
+            "政策解读准确，引用了官方文件和权威来源，增强了文章的可信度。",
+            "使用了专业术语，但表述通俗易懂，适合非专业人士阅读。",
+            "证据使用克制且专业，没有过度解读或夸大其词。"
+          ],
+          "issues": [
+            "正文残留通用保守模板句，章节判断不够具体。",
+            "文章中存在一些拼写错误（如“发改环资”应为“发改环资”），建议进行校对和修正。",
+            "部分段落内容重复，可以考虑合并或简化以提高文章的紧凑性。",
+            "虽然提到了多个官方文件和通知，但未提供具体的案例或数据支持，建议添加相关实例以增强说服力。"
+          ],
+          "revision_actions": [
+            "删除保守模板句，改写成针对本节主证据的具体判断。",
+            "进行全文校对，纠正拼写错误。",
+            "精简重复内容，避免信息冗余。",
+            "补充具体案例或数据支持，提高文章的说服力。"
+          ]
+        },
+        "evidence_digest": {
+          "internal_sources": [
+            {
+              "title": "关于公开征求《空调和热泵智能化长效节能评价标准（征求意见稿）》意见的通知",
+              "source_name": "www.chpa.org.cn",
+              "source_id": "",
+              "source_category": "",
+              "url": "https://www.chpa.org.cn/news/detail/8793.html",
+              "published_at": "2025-11-03",
+              "doc_subtype": "policy.notice",
+              "subtype_reason": ""
+            },
+            {
+              "title": "政策聚焦 | 工信部等四部门联合印发工业热泵等节能装备高质量发展实施方案",
+              "source_name": "www.gdjikang.com",
+              "source_id": "",
+              "source_category": "",
+              "url": "https://www.gdjikang.com/news_29/809.html",
+              "published_at": "2026-03-24",
+              "doc_subtype": "policy.guide",
+              "subtype_reason": ""
+            },
+            {
+              "title": "2022新年贺辞：努力开创热泵发展的新黄金十年",
+              "source_name": "www.chpa.org.cn",
+              "source_id": "",
+              "source_category": "",
+              "url": "https://www.chpa.org.cn/news/detail/7651.html",
+              "published_at": "2022-01-07",
+              "doc_subtype": "policy.standard",
+              "subtype_reason": ""
+            }
+          ],
+          "external_sources": [
+            {
+              "title": "关于印发《推动热泵行业高质量发展行动方案》的通知(发改环资 ...",
+              "source_name": "国家发改委",
+              "source_id": "ndrc_policy",
+              "source_category": "policy",
+              "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202504/t20250402_1396954.html",
+              "published_at": "2025-04-02",
+              "doc_subtype": "policy.notice",
+              "subtype_reason": "title_notice_term=通知"
+            },
+            {
+              "title": "推动热泵行业高质量发展行动方案》解读之二】-国家发展和改革委员会",
+              "source_name": "国家发改委",
+              "source_id": "ndrc_policy",
+              "source_category": "policy",
+              "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202504/t20250408_1397093.html",
+              "published_at": "2025-04-08",
+              "doc_subtype": "policy.guide",
+              "subtype_reason": "title_policy_interpretation_term=解读之"
+            },
+            {
+              "title": "国家发展改革委等部门发布《推动热泵行业高质量发展行动方案》",
+              "source_name": "国家发改委",
+              "source_id": "ndrc_policy",
+              "source_category": "policy",
+              "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202504/t20250402_1396973.html",
+              "published_at": "2025-04-02",
+              "doc_subtype": "policy.guide",
+              "subtype_reason": "title_guide_term=行动方案"
+            },
+            {
+              "title": "国家发展改革委有关负责同志就《推动热泵行业高质量发展行动方案 ...",
+              "source_name": "国家发改委",
+              "source_id": "ndrc_policy",
+              "source_category": "policy",
+              "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202504/t20250402_1396972.html",
+              "published_at": "2025-04-02",
+              "doc_subtype": "policy.guide",
+              "subtype_reason": "title_guide_term=行动方案"
+            },
+            {
+              "title": "加快推动热泵行业高质量发展助力节能降碳培育绿色新动能",
+              "source_name": "国家发改委",
+              "source_id": "ndrc_policy",
+              "source_category": "policy",
+              "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202504/t20250402_1396969.html",
+              "published_at": "2025-04-02",
+              "doc_subtype": "policy.guide",
+              "subtype_reason": "merged_policy_qa_term=答记者问"
+            }
+          ],
+          "external_source_coverage": [
+            {
+              "source_id": "gov_cn_policy",
+              "source_name": "中国政府网政策",
+              "source_category": "policy",
+              "selected_domains": [
+                "gov.cn"
+              ],
+              "coverage_hit": false,
+              "matched_items": 0,
+              "matched_doc_subtypes": [],
+              "matched_titles": [],
+              "matched_reason_lines": []
+            },
+            {
+              "source_id": "ndrc_policy",
+              "source_name": "国家发改委",
+              "source_category": "policy",
+              "selected_domains": [
+                "ndrc.gov.cn"
+              ],
+              "coverage_hit": true,
+              "matched_items": 9,
+              "matched_doc_subtypes": [
+                "policy.guide",
+                "policy.notice"
+              ],
+              "matched_titles": [
+                "关于印发《推动热泵行业高质量发展行动方案》的通知(发改环资 ...",
+                "国家发展改革委等部门发布《推动热泵行业高质量发展行动方案》",
+                "加快热泵技术推广应用培育热泵绿色低碳产业 - 发展改革委"
+              ],
+              "matched_reason_lines": [
+                "关于印发《推动热泵行业高质量发展行动方案》的通知(发改环资 ... => policy.notice (title_notice_term=通知)",
+                "国家发展改革委等部门发布《推动热泵行业高质量发展行动方案》 => policy.guide (title_guide_term=行动方案)",
+                "加快热泵技术推广应用培育热泵绿色低碳产业 - 发展改革委 => policy.guide (merged_policy_qa_term=答记者问)"
+              ]
+            },
+            {
+              "source_id": "news_cn_industry",
+              "source_name": "新华社",
+              "source_category": "industry_news",
+              "selected_domains": [
+                "news.cn"
+              ],
+              "coverage_hit": true,
+              "matched_items": 3,
+              "matched_doc_subtypes": [
+                "event.general",
+                "industry.news"
+              ],
+              "matched_titles": [
+                "《医药代表管理办法》政策解读-新华网",
+                "新华深读丨“Z世代”在读什么？-新华网",
+                "权威部门话开局_新华网"
+              ],
+              "matched_reason_lines": [
+                "《医药代表管理办法》政策解读-新华网 => industry.news (title_news_term=解读)",
+                "新华深读丨“Z世代”在读什么？-新华网 => industry.news (fallback_query_intent=policy_general)",
+                "权威部门话开局_新华网 => event.general (merged_event.general_term=发布会)"
+              ]
+            },
+            {
+              "source_id": "chpa_industry",
+              "source_name": "中国节能协会热泵专业委员会",
+              "source_category": "technical",
+              "selected_domains": [
+                "chpa.org.cn",
+                "www.chpa.org.cn"
+              ],
+              "coverage_hit": true,
+              "matched_items": 1,
+              "matched_doc_subtypes": [
+                "industry.news"
+              ],
+              "matched_titles": [
+                "中国热泵行业国家政策解读- 中国节能协会热泵专业委员会"
+              ],
+              "matched_reason_lines": [
+                "中国热泵行业国家政策解读- 中国节能协会热泵专业委员会 => industry.news (title_news_term=解读)"
+              ]
+            },
+            {
+              "source_id": "miit_policy",
+              "source_name": "工信部",
+              "source_category": "policy",
+              "selected_domains": [
+                "miit.gov.cn"
+              ],
+              "coverage_hit": true,
+              "matched_items": 1,
+              "matched_doc_subtypes": [
+                "policy.guide"
+              ],
+              "matched_titles": [
+                "工业和信息化部政府信息公开工作2020年度报告（文字版）"
+              ],
+              "matched_reason_lines": [
+                "工业和信息化部政府信息公开工作2020年度报告（文字版） => policy.guide (merged_policy.guide_term=指导)"
+              ]
+            }
+          ],
+          "coverage_report_lines": [
+            "gov_cn_policy [policy] miss; matched_items=0; subtypes=-; reasons=-; domains=gov.cn",
+            "ndrc_policy [policy] hit; matched_items=9; subtypes=policy.guide, policy.notice; reasons=关于印发《推动热泵行业高质量发展行动方案》的通知(发改环资 ... => policy.notice (title_notice_term=通知) | 国家发展改革委等部门发布《推动热泵行业高质量发展行动方案》 => policy.guide (title_guide_term=行动方案); domains=ndrc.gov.cn",
+            "news_cn_industry [industry_news] hit; matched_items=3; subtypes=event.general, industry.news; reasons=《医药代表管理办法》政策解读-新华网 => industry.news (title_news_term=解读) | 新华深读丨“Z世代”在读什么？-新华网 => industry.news (fallback_query_intent=policy_general); domains=news.cn",
+            "chpa_industry [technical] hit; matched_items=1; subtypes=industry.news; reasons=中国热泵行业国家政策解读- 中国节能协会热泵专业委员会 => industry.news (title_news_term=解读); domains=chpa.org.cn, www.chpa.org.cn",
+            "miit_policy [policy] hit; matched_items=1; subtypes=policy.guide; reasons=工业和信息化部政府信息公开工作2020年度报告（文字版） => policy.guide (merged_policy.guide_term=指导); domains=miit.gov.cn"
+          ],
+          "primary_citations": [
+            {
+              "section_heading": "行业背景与现实问题",
+              "title": "关于印发《推动热泵行业高质量发展行动方案》的通知(发改环资 ...",
+              "source_name": "国家发改委",
+              "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202504/t20250402_1396954.html",
+              "doc_subtype": "policy.notice"
+            },
+            {
+              "section_heading": "企业方案如何响应这些变化",
+              "title": "国家发展改革委有关负责同志就《推动热泵行业高质量发展行动方案 ...",
+              "source_name": "国家发改委",
+              "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202504/t20250402_1396972.html",
+              "doc_subtype": "policy.guide"
+            },
+            {
+              "section_heading": "落地价值与下一步建议",
+              "title": "推动热泵行业高质量发展行动方案》解读之二】-国家发展和改革委员会",
+              "source_name": "国家发改委",
+              "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202504/t20250408_1397093.html",
+              "doc_subtype": "policy.guide"
+            }
+          ],
+          "source_coverage_count": 4
+        },
+        "runtime_summary": {
+          "planner_mode": "spark",
+          "writer_mode": "spark",
+          "reviewer_mode": "spark",
+          "internal_retrieval_mode": "faiss",
+          "external_retrieval_mode": "source_registry_collect_dedupe_extract",
+          "used_real_tools": true,
+          "used_llm": true,
+          "requested_use_real_tools": true,
+          "requested_use_llm": true,
+          "warnings": []
+        },
+        "presentation_summary": {
+          "mode_badge": "真实模式",
+          "mode_explanation_lines": [
+            "planner=spark; writer=spark; reviewer=spark",
+            "internal=faiss; external=source_registry_collect_dedupe_extract; requested_use_llm=true; requested_use_real_tools=true"
+          ],
+          "evaluation_summary": {
+            "passed": true,
+            "score": 89,
+            "strengths": [
+              "文章包含明确标题。",
+              "文章结构较完整，包含多个分节。",
+              "文章包含结语收束。",
+              "文章保留了参考线索，具备基础可追溯性。",
+              "文章长度达到最小草稿要求。"
+            ],
+            "issues": [
+              "正文残留通用保守模板句，章节判断不够具体。",
+              "文章中存在一些拼写错误（如“发改环资”应为“发改环资”），建议进行校对和修正。",
+              "部分段落内容重复，可以考虑合并或简化以提高文章的紧凑性。",
+              "虽然提到了多个官方文件和通知，但未提供具体的案例或数据支持，建议添加相关实例以增强说服力。"
+            ],
+            "revision_actions": [
+              "删除保守模板句，改写成针对本节主证据的具体判断。",
+              "进行全文校对，纠正拼写错误。",
+              "精简重复内容，避免信息冗余。",
+              "补充具体案例或数据支持，提高文章的说服力。"
+            ]
+          },
+          "evidence_summary": {
+            "internal_source_count": 3,
+            "external_source_count": 5,
+            "source_coverage_count": 4,
+            "primary_citation_titles": [
+              "关于印发《推动热泵行业高质量发展行动方案》的通知(发改环资 ...",
+              "国家发展改革委有关负责同志就《推动热泵行业高质量发展行动方案 ...",
+              "推动热泵行业高质量发展行动方案》解读之二】-国家发展和改革委员会"
+            ],
+            "summary_lines": [
+              "内部证据 3 条，外部证据 5 条，coverage 命中来源 4 个。",
+              "主引用章节涉及：行业背景与现实问题 <- 关于印发《推动热泵行业高质量发展行动方案》的通知(发改环资 ...；企业方案如何响应这些变化 <- 国家发展改革委有关负责同志就《推动热泵行业高质量发展行动方案 ...；落地价值与下一步建议 <- 推动热泵行业高质量发展行动方案》解读之二】-国家发展和改革委员会。",
+              "coverage 摘要：gov_cn_policy [policy] miss; matched_items=0; subtypes=-; reasons=-; domains=gov.cn"
+            ]
+          },
+          "coverage_highlights": [
+            {
+              "source_id": "ndrc_policy",
+              "source_name": "国家发改委",
+              "source_category": "policy",
+              "summary_line": "ndrc_policy [policy] matched_items=9; subtypes=policy.guide、policy.notice; titles=关于印发《推动热泵行业高质量发展行动方案》的通知(发改环资 ...；国家发展改革委等部门发布《推动热泵行业高质量发展行动方案》; reasons=关于印发《推动热泵行业高质量发展行动方案》的通知(发改环资 ... => policy.notice (title_notice_term=通知)"
+            },
+            {
+              "source_id": "news_cn_industry",
+              "source_name": "新华社",
+              "source_category": "industry_news",
+              "summary_line": "news_cn_industry [industry_news] matched_items=3; subtypes=event.general、industry.news; titles=《医药代表管理办法》政策解读-新华网；新华深读丨“Z世代”在读什么？-新华网; reasons=《医药代表管理办法》政策解读-新华网 => industry.news (title_news_term=解读)"
+            },
+            {
+              "source_id": "chpa_industry",
+              "source_name": "中国节能协会热泵专业委员会",
+              "source_category": "technical",
+              "summary_line": "chpa_industry [technical] matched_items=1; subtypes=industry.news; titles=中国热泵行业国家政策解读- 中国节能协会热泵专业委员会; reasons=中国热泵行业国家政策解读- 中国节能协会热泵专业委员会 => industry.news (title_news_term=解读)"
+            },
+            {
+              "source_id": "miit_policy",
+              "source_name": "工信部",
+              "source_category": "policy",
+              "summary_line": "miit_policy [policy] matched_items=1; subtypes=policy.guide; titles=工业和信息化部政府信息公开工作2020年度报告（文字版）; reasons=工业和信息化部政府信息公开工作2020年度报告（文字版） => policy.guide (merged_policy.guide_term=指导)"
+            }
+          ],
+          "demo_talking_points": [
+            "本次产物标题为《帮我生成一篇热泵政策解读公众号文章：关键信号、现实影响与应对建议》，最终 package 已同时导出文章、JSON、封面和展示页。",
+            "运行模式为 真实模式，planner=spark、writer=spark、reviewer=spark。",
+            "评审结果 passed=true，score=89。",
+            "证据层共汇总内部 3 条、外部 5 条，coverage 命中 4 个来源。",
+            "修改建议已随 package 固化，可直接展示 reviewer 给出的后续优化动作。"
+          ]
+        },
+        "export_paths": {
+          "markdown": "data/exports/20260514-231646-帮我生成一篇热泵政策解读公众号文章.md",
+          "json": "data/exports/20260514-231646-帮我生成一篇热泵政策解读公众号文章.json",
+          "cover_svg": "data/exports/20260514-231646-帮我生成一篇热泵政策解读公众号文章.cover.svg",
+          "display_markdown": "data/exports/20260514-231646-帮我生成一篇热泵政策解读公众号文章.display.md",
+          "display_html": "data/exports/20260514-231646-帮我生成一篇热泵政策解读公众号文章.display.html",
+          "latest": "data/exports/latest.json",
+          "package_index": "data/exports/index.html"
+        }
+      },
+      "export_paths": {
+        "markdown": "data/exports/20260514-231646-帮我生成一篇热泵政策解读公众号文章.md",
+        "json": "data/exports/20260514-231646-帮我生成一篇热泵政策解读公众号文章.json",
+        "cover_svg": "data/exports/20260514-231646-帮我生成一篇热泵政策解读公众号文章.cover.svg",
+        "display_markdown": "data/exports/20260514-231646-帮我生成一篇热泵政策解读公众号文章.display.md",
+        "display_html": "data/exports/20260514-231646-帮我生成一篇热泵政策解读公众号文章.display.html",
+        "latest": "data/exports/latest.json",
+        "package_index": "data/exports/index.html"
+      },
+      "runtime_warnings": [],
+      "errors": [],
+      "acceptance_failures": []
+    },
+    {
+      "slug": "technical-food-drying",
+      "case_name": "technical",
+      "topic": "低温除湿干化技术在食品加工中的应用",
+      "status": "finalized",
+      "route_decision": {
+        "strategy": "hybrid",
+        "use_internal_knowledge": true,
+        "use_external_search": true,
+        "next_nodes": [
+          "query_internal_kb",
+          "query_external_sources",
+          "synthesize",
+          "writer"
+        ],
+        "reason": "Task explicitly requires both internal knowledge and external research.",
+        "confidence": 0.98
+      },
+      "runtime_summary": {
+        "planner_mode": "spark",
+        "writer_mode": "spark",
+        "reviewer_mode": "spark",
+        "internal_retrieval_mode": "faiss",
+        "external_retrieval_mode": "source_registry_collect_dedupe_extract",
+        "used_real_tools": true,
+        "used_llm": true,
+        "requested_use_real_tools": true,
+        "requested_use_llm": true,
+        "warnings": []
+      },
+      "review_report": {
+        "passed": true,
+        "score": 89,
+        "strengths": [
+          "文章包含明确标题。",
+          "文章结构较完整，包含多个分节。",
+          "文章包含结语收束。",
+          "文章保留了参考线索，具备基础可追溯性。",
+          "文章长度达到最小草稿要求。",
+          "草稿已体现一定的证据意识。",
+          "章节正文与已分配证据基本保持一致。",
+          "内容聚焦于低温除湿干化技术在食品加工中的应用，符合目标受众需求",
+          "文章结构清晰，逻辑性强，易于理解"
+        ],
+        "issues": [
+          "技术题多个章节重复使用同一类保守兜底句，正文仍偏空话化。",
+          "部分内容缺乏具体案例或实测数据支持，需要补充相关细节以增强说服力",
+          "虽然提到了与高校的合作，但未详细说明合作成果和对技术发展的具体贡献"
+        ],
+        "revision_actions": [
+          "重新拆开各章节职责，避免场景、优势、选型建议反复写成同一层内容。",
+          "补充具体的小试或已投运案例，以展示技术的实际效果和验证方法",
+          "详细描述与高校合作的成果，包括技术创新、产品改进等方面"
+        ]
+      },
+      "retrieval_summary": {
+        "internal_count": 3,
+        "external_count": 1,
+        "source_coverage_count": 3,
+        "external_titles": [
+          "技术创新-广东吉康"
+        ]
+      },
+      "section_evidence_mapping": [
+        {
+          "heading": "工艺场景与现实问题",
+          "objective": "说明当前场景中的质量、能耗与过程控制问题。",
+          "evidence_count": 1,
+          "primary_evidence": {
+            "title": "跨界突破｜吉康环境拓展食品烘干领域，夏威夷果项目设备发货",
+            "source_name": "www.gdjikang.com",
+            "source_id": "",
+            "doc_subtype": "internal.technical",
+            "url": "https://www.gdjikang.com/news_28/808.html"
+          }
+        },
+        {
+          "heading": "技术原理与参数边界",
+          "objective": "解释核心技术机理，并明确参数只能写到可核验边界。",
+          "evidence_count": 1,
+          "primary_evidence": {
+            "title": "从实验室到生产应用：吉康环境产学研融合破解低温干化设备能效评估难题",
+            "source_name": "www.gdjikang.com",
+            "source_id": "",
+            "doc_subtype": "internal.technical",
+            "url": "https://www.gdjikang.com/news_28/787.html"
+          }
+        },
+        {
+          "heading": "质量控制与实施建议",
+          "objective": "收束到小试验证、质量控制与落地建议。",
+          "evidence_count": 1,
+          "primary_evidence": {
+            "title": "跨界突破｜吉康环境拓展食品烘干领域，夏威夷果项目设备发货",
+            "source_name": "www.gdjikang.com",
+            "source_id": "",
+            "doc_subtype": "internal.technical",
+            "url": "https://www.gdjikang.com/news_28/808.html"
+          }
+        }
+      ],
+      "generated_package": {
+        "package_id": "pkg-da35a6cf",
+        "run_id": "run-308d3ac1",
+        "task_id": "task-68ec8d39",
+        "topic": "低温除湿干化技术在食品加工中的应用",
+        "channel": "wechat",
+        "audience": "食品加工企业负责人",
+        "title": "低温除湿干化技术在食品加工中的应用：技术原理、应用边界与实施建议",
+        "body_markdown": "# 低温除湿干化技术在食品加工中的应用：技术原理、应用边界与实施建议\n\n围绕“低温除湿干化技术在食品加工中的应用”，本文面向食品加工企业负责人展开分析，围绕技术原理、参数边界与落地应用组织内容，帮助读者把握关键信息并形成可执行判断。\n\n## 工艺场景与现实问题\n《跨界突破｜吉康环境拓展食品烘干领域，夏威夷果项目设备发货》提到，此次与佛山某食品公司的合作，是吉康首次将低温干化技术应用于食品加工场景\n\n围绕传统工艺的现实痛点、为什么需要更可控的技术路径，现有公开线索还不足以支撑具体工艺细节或定量结论。\n\n更稳妥的做法，是先把传统工艺的现实痛点、为什么需要更可控的技术路径拆成物料特性、现有热源条件、处理目标和现场约束四类问题，补齐案例和实测记录后，再判断技术路线是否真正适配。\n\n## 技术原理与参数边界\n《从实验室到生产应用：吉康环境产学研融合破解低温干化设备能效评估难题》提到，广东吉康未来将继续深化与华南理工大学等高校的校企合作，整合产学研资源，持续推进低温干化技术创新研发，推动热泵式低温干化工艺及产品的高质量发展，助力“双碳”目标的实现\n\n围绕核心工艺与关键模块、温湿度、能耗、质量指标的可核验边界，现有公开线索还不足以支撑具体工艺细节或定量结论。\n\n更稳妥的做法，是先把核心工艺与关键模块、温湿度、能耗、质量指标的可核验边界收束到热源组织方式、循环路径、关键控制点和可核验参数边界，避免在缺少实测曲线时把原理描述直接写成定量结论。\n\n## 质量控制与实施建议\n《跨界突破｜吉康环境拓展食品烘干领域，夏威夷果项目设备发货》提到，此次与佛山某食品公司的合作，是吉康首次将低温干化技术应用于食品加工场景\n\n围绕质量控制与验证方法、实施路径与下一步建议，现有公开线索还不足以支撑具体工艺细节或定量结论。\n\n更稳妥的做法，是先把质量控制与验证方法、实施路径与下一步建议落到试验方案、监测口径、质检记录和实施核查项，等补齐检测记录、交付案例和运行反馈后，再形成更强的实施判断。\n\n## 结语\n围绕低温除湿干化技术在食品加工中的应用，现阶段较稳妥的推进方式，是先把热源组织、循环控制、排放边界和质量验证口径核对清楚，再结合小试或已投运案例补齐运行数据后，形成下一步实施判断。\n\n## 参考线索\n- 跨界突破｜吉康环境拓展食品烘干领域，夏威夷果项目设备发货 -> https://www.gdjikang.com/news_28/808.html\n- 从实验室到生产应用：吉康环境产学研融合破解低温干化设备能效评估难题 -> https://www.gdjikang.com/news_28/787.html\n\n<!-- audience: 食品加工企业负责人; tone: professional; goal: 产出一篇兼顾行业趋势与企业方案的公众号文章 -->",
+        "body_plaintext_excerpt": "低温除湿干化技术在食品加工中的应用：技术原理、应用边界与实施建议 围绕“低温除湿干化技术在食品加工中的应用”，本文面向食品加工企业负责人展开分析，围绕技术原理、参数边界与落地应用组织内容，帮助读者把握关键信息并形成可执行判断。 工艺场景与现实问题 《跨界突破｜吉康环境拓展食品烘干领域，夏威夷果项目设备发货》提到，此次与佛山某食品公司的合作，是吉康首次将低温干",
+        "cover_asset": {
+          "cover_svg_path": "data/exports/20260514-231737-低温除湿干化技术在食品加工中的应用.cover.svg",
+          "cover_title": "低温除湿干化技术在食品加工中的应用：技术原理、应用边界与实施建议",
+          "visual_direction": "稳重政务风",
+          "palette": [
+            "#0F2747",
+            "#1E4E8C",
+            "#DCE8F7"
+          ],
+          "layout_notes": [
+            "顶部保留主标题区，强调公众号封面可读性。",
+            "中部使用两层色块与短标签强化主题识别。",
+            "底部预留品牌或渠道说明位置。"
+          ],
+          "image_prompt": "为公众号文章《低温除湿干化技术在食品加工中的应用：技术原理、应用边界与实施建议》生成一张稳重政务风封面图，主色使用 #0F2747, #1E4E8C, #DCE8F7，包含这些标签元素：POLICY / 低温除湿 / 食品加工，整体强调专业、清晰、适合市场推广展示。"
+        },
+        "evaluation": {
+          "passed": true,
+          "score": 89,
+          "strengths": [
+            "文章包含明确标题。",
+            "文章结构较完整，包含多个分节。",
+            "文章包含结语收束。",
+            "文章保留了参考线索，具备基础可追溯性。",
+            "文章长度达到最小草稿要求。",
+            "草稿已体现一定的证据意识。",
+            "章节正文与已分配证据基本保持一致。",
+            "内容聚焦于低温除湿干化技术在食品加工中的应用，符合目标受众需求",
+            "文章结构清晰，逻辑性强，易于理解"
+          ],
+          "issues": [
+            "技术题多个章节重复使用同一类保守兜底句，正文仍偏空话化。",
+            "部分内容缺乏具体案例或实测数据支持，需要补充相关细节以增强说服力",
+            "虽然提到了与高校的合作，但未详细说明合作成果和对技术发展的具体贡献"
+          ],
+          "revision_actions": [
+            "重新拆开各章节职责，避免场景、优势、选型建议反复写成同一层内容。",
+            "补充具体的小试或已投运案例，以展示技术的实际效果和验证方法",
+            "详细描述与高校合作的成果，包括技术创新、产品改进等方面"
+          ]
+        },
+        "evidence_digest": {
+          "internal_sources": [
+            {
+              "title": "喜报 | 获国家认可！吉康环境高效低碳低温干化装备入选重磅权威目录",
+              "source_name": "www.gdjikang.com",
+              "source_id": "",
+              "source_category": "",
+              "url": "https://www.gdjikang.com/news_28/795.html",
+              "published_at": "2025-12-20",
+              "doc_subtype": "internal.technical",
+              "subtype_reason": ""
+            },
+            {
+              "title": "从实验室到生产应用：吉康环境产学研融合破解低温干化设备能效评估难题",
+              "source_name": "www.gdjikang.com",
+              "source_id": "",
+              "source_category": "",
+              "url": "https://www.gdjikang.com/news_28/787.html",
+              "published_at": "2025-07-10",
+              "doc_subtype": "internal.technical",
+              "subtype_reason": ""
+            },
+            {
+              "title": "跨界突破｜吉康环境拓展食品烘干领域，夏威夷果项目设备发货",
+              "source_name": "www.gdjikang.com",
+              "source_id": "",
+              "source_category": "",
+              "url": "https://www.gdjikang.com/news_28/808.html",
+              "published_at": "2026-03-19",
+              "doc_subtype": "internal.technical",
+              "subtype_reason": ""
+            }
+          ],
+          "external_sources": [
+            {
+              "title": "技术创新-广东吉康",
+              "source_name": "广东吉康官网",
+              "source_id": "gdjikang_technical",
+              "source_category": "technical",
+              "url": "https://www.gdjikang.com/pages_14/",
+              "published_at": "",
+              "doc_subtype": "internal.technical",
+              "subtype_reason": "merged_internal.technical_term=技术创新"
+            }
+          ],
+          "external_source_coverage": [
+            {
+              "source_id": "gdjikang_technical",
+              "source_name": "广东吉康官网",
+              "source_category": "technical",
+              "selected_domains": [
+                "gdjikang.com",
+                "www.gdjikang.com"
+              ],
+              "coverage_hit": true,
+              "matched_items": 14,
+              "matched_doc_subtypes": [
+                "internal.technical"
+              ],
+              "matched_titles": [
+                "跨界突破｜吉康环境拓展食品烘干领域，夏威夷果项目设备发货",
+                "新闻动态 - 污泥脱水设备-广东吉康",
+                "污泥低温干化设备及工作现状-广东吉康"
+              ],
+              "matched_reason_lines": [
+                "跨界突破｜吉康环境拓展食品烘干领域，夏威夷果项目设备发货 => internal.technical (merged_internal.technical_term=技术创新)",
+                "新闻动态 - 污泥脱水设备-广东吉康 => internal.technical (merged_internal.technical_term=技术创新)",
+                "污泥低温干化设备及工作现状-广东吉康 => internal.technical (merged_internal.technical_term=技术创新)"
+              ]
+            },
+            {
+              "source_id": "chpa_industry",
+              "source_name": "中国节能协会热泵专业委员会",
+              "source_category": "technical",
+              "selected_domains": [
+                "chpa.org.cn",
+                "www.chpa.org.cn"
+              ],
+              "coverage_hit": true,
+              "matched_items": 1,
+              "matched_doc_subtypes": [
+                "event.annual_meeting"
+              ],
+              "matched_titles": [
+                "推动热泵行业高质量发展 | 2025中国热泵行业年会盛大召开"
+              ],
+              "matched_reason_lines": [
+                "推动热泵行业高质量发展 | 2025中国热泵行业年会盛大召开 => event.annual_meeting (title_event.annual_meeting_term=年会)"
+              ]
+            },
+            {
+              "source_id": "gdepi_industry",
+              "source_name": "广东省环境保护产业协会",
+              "source_category": "industry_news",
+              "selected_domains": [
+                "gdepi.com",
+                "www.gdepi.com"
+              ],
+              "coverage_hit": false,
+              "matched_items": 0,
+              "matched_doc_subtypes": [],
+              "matched_titles": [],
+              "matched_reason_lines": []
+            },
+            {
+              "source_id": "news_cn_industry",
+              "source_name": "新华社",
+              "source_category": "industry_news",
+              "selected_domains": [
+                "news.cn"
+              ],
+              "coverage_hit": true,
+              "matched_items": 3,
+              "matched_doc_subtypes": [
+                "event.annual_meeting",
+                "industry.news"
+              ],
+              "matched_titles": [
+                "以科技为内核 食品产业在传承与创新中向未来——中国食品科学技术学会第十八届年会线上召开-新华网",
+                "石头科技“第三种烘干技术”撬动新市场-新华网",
+                "酶工程技术：提升食物品质 守护“舌尖健康”-新华网"
+              ],
+              "matched_reason_lines": [
+                "以科技为内核 食品产业在传承与创新中向未来——中国食品科学技术学会第十八届年会线上召开-新华网 => event.annual_meeting (title_event.annual_meeting_term=年会)",
+                "石头科技“第三种烘干技术”撬动新市场-新华网 => industry.news (downgrade_industry_news_term=标准)",
+                "酶工程技术：提升食物品质 守护“舌尖健康”-新华网 => industry.news (fallback_query_intent=technical_general)"
+              ]
+            }
+          ],
+          "coverage_report_lines": [
+            "gdjikang_technical [technical] hit; matched_items=14; subtypes=internal.technical; reasons=跨界突破｜吉康环境拓展食品烘干领域，夏威夷果项目设备发货 => internal.technical (merged_internal.technical_term=技术创新) | 新闻动态 - 污泥脱水设备-广东吉康 => internal.technical (merged_internal.technical_term=技术创新); domains=gdjikang.com, www.gdjikang.com",
+            "chpa_industry [technical] hit; matched_items=1; subtypes=event.annual_meeting; reasons=推动热泵行业高质量发展 | 2025中国热泵行业年会盛大召开 => event.annual_meeting (title_event.annual_meeting_term=年会); domains=chpa.org.cn, www.chpa.org.cn",
+            "gdepi_industry [industry_news] miss; matched_items=0; subtypes=-; reasons=-; domains=gdepi.com, www.gdepi.com",
+            "news_cn_industry [industry_news] hit; matched_items=3; subtypes=event.annual_meeting, industry.news; reasons=以科技为内核 食品产业在传承与创新中向未来——中国食品科学技术学会第十八届年会线上召开-新华网 => event.annual_meeting (title_event.annual_meeting_term=年会) | 石头科技“第三种烘干技术”撬动新市场-新华网 => industry.news (downgrade_industry_news_term=标准); domains=news.cn"
+          ],
+          "primary_citations": [
+            {
+              "section_heading": "工艺场景与现实问题",
+              "title": "跨界突破｜吉康环境拓展食品烘干领域，夏威夷果项目设备发货",
+              "source_name": "www.gdjikang.com",
+              "url": "https://www.gdjikang.com/news_28/808.html",
+              "doc_subtype": "internal.technical"
+            },
+            {
+              "section_heading": "技术原理与参数边界",
+              "title": "从实验室到生产应用：吉康环境产学研融合破解低温干化设备能效评估难题",
+              "source_name": "www.gdjikang.com",
+              "url": "https://www.gdjikang.com/news_28/787.html",
+              "doc_subtype": "internal.technical"
+            },
+            {
+              "section_heading": "质量控制与实施建议",
+              "title": "跨界突破｜吉康环境拓展食品烘干领域，夏威夷果项目设备发货",
+              "source_name": "www.gdjikang.com",
+              "url": "https://www.gdjikang.com/news_28/808.html",
+              "doc_subtype": "internal.technical"
+            }
+          ],
+          "source_coverage_count": 3
+        },
+        "runtime_summary": {
+          "planner_mode": "spark",
+          "writer_mode": "spark",
+          "reviewer_mode": "spark",
+          "internal_retrieval_mode": "faiss",
+          "external_retrieval_mode": "source_registry_collect_dedupe_extract",
+          "used_real_tools": true,
+          "used_llm": true,
+          "requested_use_real_tools": true,
+          "requested_use_llm": true,
+          "warnings": []
+        },
+        "presentation_summary": {
+          "mode_badge": "真实模式",
+          "mode_explanation_lines": [
+            "planner=spark; writer=spark; reviewer=spark",
+            "internal=faiss; external=source_registry_collect_dedupe_extract; requested_use_llm=true; requested_use_real_tools=true"
+          ],
+          "evaluation_summary": {
+            "passed": true,
+            "score": 89,
+            "strengths": [
+              "文章包含明确标题。",
+              "文章结构较完整，包含多个分节。",
+              "文章包含结语收束。",
+              "文章保留了参考线索，具备基础可追溯性。",
+              "文章长度达到最小草稿要求。"
+            ],
+            "issues": [
+              "技术题多个章节重复使用同一类保守兜底句，正文仍偏空话化。",
+              "部分内容缺乏具体案例或实测数据支持，需要补充相关细节以增强说服力",
+              "虽然提到了与高校的合作，但未详细说明合作成果和对技术发展的具体贡献"
+            ],
+            "revision_actions": [
+              "重新拆开各章节职责，避免场景、优势、选型建议反复写成同一层内容。",
+              "补充具体的小试或已投运案例，以展示技术的实际效果和验证方法",
+              "详细描述与高校合作的成果，包括技术创新、产品改进等方面"
+            ]
+          },
+          "evidence_summary": {
+            "internal_source_count": 3,
+            "external_source_count": 1,
+            "source_coverage_count": 3,
+            "primary_citation_titles": [
+              "跨界突破｜吉康环境拓展食品烘干领域，夏威夷果项目设备发货",
+              "从实验室到生产应用：吉康环境产学研融合破解低温干化设备能效评估难题",
+              "跨界突破｜吉康环境拓展食品烘干领域，夏威夷果项目设备发货"
+            ],
+            "summary_lines": [
+              "内部证据 3 条，外部证据 1 条，coverage 命中来源 3 个。",
+              "主引用章节涉及：工艺场景与现实问题 <- 跨界突破｜吉康环境拓展食品烘干领域，夏威夷果项目设备发货；技术原理与参数边界 <- 从实验室到生产应用：吉康环境产学研融合破解低温干化设备能效评估难题；质量控制与实施建议 <- 跨界突破｜吉康环境拓展食品烘干领域，夏威夷果项目设备发货。",
+              "coverage 摘要：gdjikang_technical [technical] hit; matched_items=14; subtypes=internal.technical; reasons=跨界突破｜吉康环境拓展食品烘干领域，夏威夷果项目设备发货 => internal.technical (merged_internal.technical_term=技术创新) | 新闻动态 - 污泥脱水设备-广东吉康 => internal.technical (merged_internal.technical_term=技术创新); domains=gdjikang.com, www.gdjikang.com"
+            ]
+          },
+          "coverage_highlights": [
+            {
+              "source_id": "gdjikang_technical",
+              "source_name": "广东吉康官网",
+              "source_category": "technical",
+              "summary_line": "gdjikang_technical [technical] matched_items=14; subtypes=internal.technical; titles=跨界突破｜吉康环境拓展食品烘干领域，夏威夷果项目设备发货；新闻动态 - 污泥脱水设备-广东吉康; reasons=跨界突破｜吉康环境拓展食品烘干领域，夏威夷果项目设备发货 => internal.technical (merged_internal.technical_term=技术创新)"
+            },
+            {
+              "source_id": "chpa_industry",
+              "source_name": "中国节能协会热泵专业委员会",
+              "source_category": "technical",
+              "summary_line": "chpa_industry [technical] matched_items=1; subtypes=event.annual_meeting; titles=推动热泵行业高质量发展 | 2025中国热泵行业年会盛大召开; reasons=推动热泵行业高质量发展 | 2025中国热泵行业年会盛大召开 => event.annual_meeting (title_event.annual_meeting_term=年会)"
+            },
+            {
+              "source_id": "news_cn_industry",
+              "source_name": "新华社",
+              "source_category": "industry_news",
+              "summary_line": "news_cn_industry [industry_news] matched_items=3; subtypes=event.annual_meeting、industry.news; titles=以科技为内核 食品产业在传承与创新中向未来——中国食品科学技术学会第十八届年会线上召开-新华网；石头科技“第三种烘干技术”撬动新市场-新华网; reasons=以科技为内核 食品产业在传承与创新中向未来——中国食品科学技术学会第十八届年会线上召开-新华网 => event.annual_meeting (title_event.annual_meeting_term=年会)"
+            }
+          ],
+          "demo_talking_points": [
+            "本次产物标题为《低温除湿干化技术在食品加工中的应用：技术原理、应用边界与实施建议》，最终 package 已同时导出文章、JSON、封面和展示页。",
+            "运行模式为 真实模式，planner=spark、writer=spark、reviewer=spark。",
+            "评审结果 passed=true，score=89。",
+            "证据层共汇总内部 3 条、外部 1 条，coverage 命中 3 个来源。",
+            "修改建议已随 package 固化，可直接展示 reviewer 给出的后续优化动作。"
+          ]
+        },
+        "export_paths": {
+          "markdown": "data/exports/20260514-231737-低温除湿干化技术在食品加工中的应用.md",
+          "json": "data/exports/20260514-231737-低温除湿干化技术在食品加工中的应用.json",
+          "cover_svg": "data/exports/20260514-231737-低温除湿干化技术在食品加工中的应用.cover.svg",
+          "display_markdown": "data/exports/20260514-231737-低温除湿干化技术在食品加工中的应用.display.md",
+          "display_html": "data/exports/20260514-231737-低温除湿干化技术在食品加工中的应用.display.html",
+          "latest": "data/exports/latest.json",
+          "package_index": "data/exports/index.html"
+        }
+      },
+      "export_paths": {
+        "markdown": "data/exports/20260514-231737-低温除湿干化技术在食品加工中的应用.md",
+        "json": "data/exports/20260514-231737-低温除湿干化技术在食品加工中的应用.json",
+        "cover_svg": "data/exports/20260514-231737-低温除湿干化技术在食品加工中的应用.cover.svg",
+        "display_markdown": "data/exports/20260514-231737-低温除湿干化技术在食品加工中的应用.display.md",
+        "display_html": "data/exports/20260514-231737-低温除湿干化技术在食品加工中的应用.display.html",
+        "latest": "data/exports/latest.json",
+        "package_index": "data/exports/index.html"
+      },
+      "runtime_warnings": [],
+      "errors": [],
+      "acceptance_failures": []
+    },
+    {
+      "slug": "company-jikang-intro",
+      "case_name": "company",
+      "topic": "吉康环境公司介绍",
+      "status": "failed",
+      "route_decision": {
+        "strategy": "hybrid",
+        "use_internal_knowledge": true,
+        "use_external_search": true,
+        "next_nodes": [
+          "query_internal_kb",
+          "query_external_sources",
+          "synthesize",
+          "writer"
+        ],
+        "reason": "Task explicitly requires both internal knowledge and external research.",
+        "confidence": 0.98
+      },
+      "runtime_summary": {
+        "planner_mode": "spark",
+        "writer_mode": "spark",
+        "reviewer_mode": "spark",
+        "internal_retrieval_mode": "faiss",
+        "external_retrieval_mode": "source_registry_collect_dedupe_extract",
+        "used_real_tools": true,
+        "used_llm": true
+      },
+      "review_report": {
+        "passed": false,
+        "score": 73,
+        "strengths": [
+          "文章包含明确标题。",
+          "文章结构较完整，包含多个分节。",
+          "文章包含结语收束。",
+          "文章保留了参考线索，具备基础可追溯性。",
+          "文章长度达到最小草稿要求。",
+          "草稿已体现一定的证据意识。",
+          "文章结构清晰，逻辑性强，内容条理分明。",
+          "使用了具体案例（如南海丹灶女企协到访吉康环境）来支持观点，增强了说服力。",
+          "语言专业且正式，适合企业市场推广场景。"
+        ],
+        "issues": [
+          "章节《企业背景与业务定位》越界引用了不属于本节的证据《吉康环境与科大讯飞共探AI+环保创新路径》。",
+          "章节《客户价值与合作建议》越界引用了不属于本节的证据《吉康环境与科大讯飞共探AI+环保创新路径》。",
+          "两个章节正文几乎重复，章节分工没有真正拉开。",
+          "正文残留通用保守模板句，章节判断不够具体。",
+          "文章中存在一些事实性错误，例如将广东西屋康达空调有限公司误称为广东吉康环境系统科技有限公司，应更正为广东吉康环境系统科技有限公司。",
+          "部分信息来源未明确标注，建议在正式文件、实测记录或后续案例补充中明确这些信息。"
+        ],
+        "revision_actions": [
+          "移除章节中不属于本节的证据表述，避免跨节混用。",
+          "重新拆开各章节职责，避免场景、优势、选型建议反复写成同一层内容。",
+          "删除保守模板句，改写成针对本节主证据的具体判断。",
+          "更正文中的事实性错误，确保信息的准确性。",
+          "在引用案例时，提供更详细的背景信息和来源，以便读者更好地理解。"
+        ]
+      },
+      "retrieval_summary": {
+        "internal_count": 5,
+        "external_count": 12,
+        "source_coverage_count": 3,
+        "external_titles": [
+          "污泥低温干化含义及主流技术-广东吉康",
+          "吉康环境精益求精铸品质，助力设备完美交付",
+          "污泥低温干化处理设备",
+          "市政低温污泥干化机有哪些优势？-广东吉康",
+          "低温污泥干化设备"
+        ]
+      },
+      "section_evidence_mapping": [
+        {
+          "heading": "企业背景与业务定位",
+          "objective": "说明公司定位、成立背景和主营方向。",
+          "evidence_count": 1,
+          "primary_evidence": {
+            "title": "南海丹灶女企协到访吉康环境 共探AI赋能企业高质量发展",
+            "source_name": "www.gdjikang.com",
+            "source_id": "",
+            "doc_subtype": "internal.technical",
+            "url": "https://www.gdjikang.com/news_28/791.html"
+          }
+        },
+        {
+          "heading": "产品体系与核心能力",
+          "objective": "介绍产品线、方案能力和适用场景。",
+          "evidence_count": 1,
+          "primary_evidence": {
+            "title": "吉康环境与科大讯飞共探AI+环保创新路径",
+            "source_name": "www.gdjikang.com",
+            "source_id": "",
+            "doc_subtype": "internal.technical",
+            "url": "https://www.gdjikang.com/news_28/794.html"
+          }
+        },
+        {
+          "heading": "客户价值与合作建议",
+          "objective": "总结企业价值并给出合作导向。",
+          "evidence_count": 1,
+          "primary_evidence": {
+            "title": "南海丹灶女企协到访吉康环境 共探AI赋能企业高质量发展",
+            "source_name": "www.gdjikang.com",
+            "source_id": "",
+            "doc_subtype": "internal.technical",
+            "url": "https://www.gdjikang.com/news_28/791.html"
+          }
+        }
+      ],
+      "generated_package": {},
+      "export_paths": {},
+      "runtime_warnings": [
+        "Review did not pass and the workflow has exhausted its rewrite budget."
+      ],
+      "errors": [
+        "Review did not pass and the workflow has exhausted its rewrite budget."
+      ],
+      "acceptance_failures": [
+        "workflow_not_finalized",
+        "review_not_passed",
+        "missing_generated_package"
+      ]
+    }
+  ]
+}

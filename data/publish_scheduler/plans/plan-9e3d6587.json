@@ -1,0 +1,88 @@
+{
+  "plan": {
+    "plan_id": "plan-9e3d6587",
+    "name": "热泵政策解读发布计划",
+    "audience": "行业从业者",
+    "goal": "执行公众号发布计划并自动生成市场推广内容",
+    "channel": "wechat",
+    "tone": "professional",
+    "default_keywords": [],
+    "require_internal_knowledge": true,
+    "require_external_research": true,
+    "items": [
+      {
+        "item_id": "plan-item-8af812f2",
+        "topic": "热泵政策解读",
+        "scheduled_for": "2026-05-18T09:00:00+08:00",
+        "content_type": "policy",
+        "angle": "从政策影响与落地建议切入",
+        "keywords": [
+          "政策",
+          "解读",
+          "热泵"
+        ],
+        "goal_override": "",
+        "extra_requirements": [],
+        "require_internal_knowledge": null,
+        "require_external_research": null
+      }
+    ],
+    "notes": [
+      "生成结果需包含标题、正文、配图建议、基础评估与修改建议"
+    ]
+  },
+  "tasks": [
+    {
+      "planned_task_id": "planned-task-d7693ad9",
+      "plan_id": "plan-9e3d6587",
+      "plan_name": "热泵政策解读发布计划",
+      "sequence": 1,
+      "scheduled_for": "2026-05-18T09:00:00+08:00",
+      "content_type": "policy",
+      "topic": "热泵政策解读",
+      "status": "completed",
+      "triggered_at": "2026-05-18T09:00:00+08:00",
+      "completed_at": "2026-05-18T09:00:00+08:00",
+      "failed_at": null,
+      "last_run_id": "run-875dd5bb",
+      "last_error": "",
+      "last_workflow_status": "finalized",
+      "result_title": "热泵政策解读：关键信号、现实影响与应对建议",
+      "result_export_paths": {
+        "markdown": "data/exports/20260511-234434-热泵政策解读.md",
+        "json": "data/exports/20260511-234434-热泵政策解读.json",
+        "cover_svg": "data/exports/20260511-234434-热泵政策解读.cover.svg",
+        "display_markdown": "data/exports/20260511-234434-热泵政策解读.display.md",
+        "display_html": "data/exports/20260511-234434-热泵政策解读.display.html",
+        "latest": "data/exports/latest.json",
+        "package_index": "data/exports/index.html"
+      },
+      "task_card": {
+        "task_id": "task-179ef013",
+        "topic": "热泵政策解读",
+        "audience": "行业从业者",
+        "goal": "输出一篇公众号政策解读推文",
+        "channel": "wechat",
+        "keywords": [
+          "政策",
+          "解读",
+          "落地建议",
+          "热泵"
+        ],
+        "tone": "professional",
+        "require_internal_knowledge": true,
+        "require_external_research": true,
+        "extra_requirements": [
+          "计划名称: 热泵政策解读发布计划",
+          "计划发布时间: 2026-05-18T09:00:00+08:00",
+          "内容类型: policy",
+          "内容角度: 从政策影响与落地建议切入",
+          "给出政策影响、落地建议与业务关联分析",
+          "生成结果需包含标题、正文、配图建议、基础评估与修改建议"
+        ]
+      }
+    }
+  ],
+  "created_at": "2026-05-11T23:44:34.626774+08:00",
+  "updated_at": "2026-05-18T09:00:00+08:00"
+}

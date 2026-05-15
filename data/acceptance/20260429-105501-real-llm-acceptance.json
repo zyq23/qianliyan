@@ -1,0 +1,857 @@
+{
+  "generated_at": "2026-04-29T10:44:57",
+  "cases": [
+    {
+      "slug": "policy-trend",
+      "topic": "热泵行业政策动态",
+      "audience": "市场推广负责人",
+      "goal": "生成一篇公众号趋势解读稿",
+      "keywords": [
+        "热泵",
+        "政策",
+        "趋势"
+      ],
+      "runtime_summary": {
+        "planner_mode": "spark",
+        "writer_mode": "spark",
+        "reviewer_mode": "spark",
+        "internal_retrieval_mode": "faiss",
+        "external_retrieval_mode": "source_registry_collect_dedupe_extract",
+        "used_llm": true,
+        "used_real_tools": true,
+        "requested_use_llm": true,
+        "requested_use_real_tools": true,
+        "runtime_warnings": [],
+        "status": "writing"
+      },
+      "review_report": {
+        "passed": false,
+        "score": 72,
+        "strengths": [
+          "文章包含明确标题。",
+          "文章结构较完整，包含多个分节。",
+          "文章包含结语收束。",
+          "文章保留了参考线索，具备基础可追溯性。",
+          "文章长度达到最小草稿要求。",
+          "草稿已体现一定的证据意识。",
+          "章节正文与已分配证据基本保持一致。",
+          "选题契合目标受众（市场推广负责人）需求，标题与主题强相关",
+          "文章结构清晰，分点论述政策框架、市场需求及推广策略，逻辑基本顺畅"
+        ],
+        "issues": [
+          "关键政策证据链接失效，无法验证《推动热泵行业高质量发展行动方案》的真实性及具体内容，存在政策表述准确性风险",
+          "部分证据来源权威性不足，如HAPE2026采购节相关内容作为“政策导向”依据，关联性较弱且非官方政策文件",
+          "参考线索中多个政府网站链接（如新建区人民政府、国家发展改革委）无法确认是否为官方发布渠道，存在信息溯源缺陷",
+          "结语引导互动虽符合公众号风格，但“抽取幸运读者赠送白皮书”缺乏具体规则，可能影响推广专业性",
+          "部分章节“结合可追溯证据给出具体判断”未在正文呈现具体数据或案例，证据使用不够克制"
+        ],
+        "revision_actions": [
+          "替换所有失效链接，优先采用国家发展改革委、工信部等官方网站发布的政策原文及答记者问作为证据，确保政策表述准确",
+          "删除或弱化HAPE2026采购节相关内容，补充行业协会（如中国节能协会）发布的权威报告或统计数据作为市场趋势证据",
+          "在正文各章节明确标注证据来源（如“据国家发展改革委XXX文件显示”），增强信息可信度",
+          "细化结语互动规则，明确白皮书领取方式及抽奖流程，提升推广场景适配性",
+          "补充“政策驱动下的市场需求端变革”章节的具体案例，如北方某城市工商业热泵采购量增长数据，减少空泛论述"
+        ]
+      },
+      "content_plan": {
+        "title": "2025热泵行业政策风向标：市场推广人必须抓住的3大核心趋势",
+        "angle": "从政策导向看热泵行业发展新机遇与市场布局关键点",
+        "target_takeaway": "帮助市场推广负责人快速掌握2025年热泵行业核心政策方向，明确政策驱动下的市场需求变化与企业推广布局重点，为后续市场动作提供决策依据",
+        "retrieval_queries": [
+          "2025年热泵行业国家层面最新政策文件及解读",
+          "各省份2025年热泵相关补贴政策实施细则",
+          "2024-2025年热泵行业标准修订进展及影响分析",
+          "政策驱动下2025年热泵细分市场需求预测数据",
+          "头部企业政策应对与市场推广成功案例"
+        ],
+        "outline": [
+          {
+            "heading": "2025热泵行业核心政策框架解析",
+            "objective": "梳理2025年影响热泵行业的关键政策体系，明确政策对产业发展的整体导向",
+            "source_preference": "hybrid",
+            "key_points": [
+              "双碳目标下热泵产业的政策定位升级",
+              "区域差异化补贴政策的落地逻辑",
+              "行业标准修订对产品推广的新要求"
+            ]
+          },
+          {
+            "heading": "政策驱动下的市场需求端变革",
+            "objective": "分析政策调整如何影响下游市场需求结构，识别高潜力细分市场",
+            "source_preference": "external",
+            "key_points": [
+              "北方清洁供暖政策带动工商业热泵采购量增长预期",
+              "南方非传统采暖区政策补贴引发的家用热泵需求爆发信号",
+              "工业余热回收政策推动特种热泵应用场景拓展"
+            ]
+          },
+          {
+            "heading": "市场推广布局的关键策略建议",
+            "objective": "结合政策趋势与企业自身优势，提出可落地的市场推广策略方向",
+            "source_preference": "internal",
+            "key_points": [
+              "基于政策热点的内容营销场景搭建",
+              "政策导向下的区域渠道拓展优先级排序",
+              "政企合作项目中的推广切入点挖掘"
+            ]
+          }
+        ]
+      },
+      "writer_material_pack": {
+        "global_writing_guidance": [
+          "先围绕提纲写作，再使用证据支撑关键判断。",
+          "优先引用与章节目标最贴近的证据，不要堆砌所有检索结果。",
+          "面向市场推广负责人，保持professional语气。"
+        ],
+        "sections": [
+          {
+            "heading": "2025热泵行业核心政策框架解析",
+            "objective": "梳理2025年影响热泵行业的关键政策体系，明确政策对产业发展的整体导向",
+            "source_preference": "hybrid",
+            "key_points": [
+              "双碳目标下热泵产业的政策定位升级",
+              "区域差异化补贴政策的落地逻辑",
+              "行业标准修订对产品推广的新要求"
+            ],
+            "selected_evidence": [
+              {
+                "title": "国家发展改革委等部门关于印发《推动热泵行业高质量发展行动方案》的通知_政务动态_新建区人民政府",
+                "source_name": "中国政府网政策",
+                "url": "http://xjq.nc.gov.cn/xjqrmzf/xjbmzwdt16/202504/e8dc1b0921934879967a107cf37ebd49.shtml",
+                "doc_subtype": "policy.guide"
+              },
+              {
+                "title": "【国家发展改革委有关负责同志就《推动热泵行业高质量发展行动方案》答记者问】-国家发展和改革委员会",
+                "source_name": "国家发改委",
+                "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202504/t20250402_1396972.html",
+                "doc_subtype": "policy.guide"
+              }
+            ]
+          },
+          {
+            "heading": "政策驱动下的市场需求端变革",
+            "objective": "分析政策调整如何影响下游市场需求结构，识别高潜力细分市场",
+            "source_preference": "external",
+            "key_points": [
+              "北方清洁供暖政策带动工商业热泵采购量增长预期",
+              "南方非传统采暖区政策补贴引发的家用热泵需求爆发信号",
+              "工业余热回收政策推动特种热泵应用场景拓展"
+            ],
+            "selected_evidence": [
+              {
+                "title": "国家发展改革委等部门发布《推动热泵行业高质量发展行动方案》",
+                "source_name": "中国政府网政策",
+                "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202504/t20250402_1396973.html",
+                "doc_subtype": "policy.guide"
+              },
+              {
+                "title": "国家发展改革委等部门关于印发《推动热泵行业高质量发展行动方案》的通知",
+                "source_name": "工信部",
+                "url": "https://www.miit.gov.cn/jgsj/jns/nyjy/art/2025/art_450596fc74e74b58837b8f67631e6150.html",
+                "doc_subtype": "policy.guide"
+              }
+            ]
+          },
+          {
+            "heading": "市场推广布局的关键策略建议",
+            "objective": "结合政策趋势与企业自身优势，提出可落地的市场推广策略方向",
+            "source_preference": "internal",
+            "key_points": [
+              "基于政策热点的内容营销场景搭建",
+              "政策导向下的区域渠道拓展优先级排序",
+              "政企合作项目中的推广切入点挖掘"
+            ],
+            "selected_evidence": [
+              {
+                "title": "HAPE2026热泵与空调配件配套采购节隆重启幕",
+                "source_name": "www.chpa.org.cn",
+                "url": "https://www.chpa.org.cn/news/detail/8901.html",
+                "doc_subtype": "event"
+              },
+              {
+                "title": "推动热泵行业高质量发展 | 2025中国热泵行业年会盛大召开",
+                "source_name": "www.chpa.org.cn",
+                "url": "https://www.chpa.org.cn/news/detail/8739.html",
+                "doc_subtype": "event.annual_meeting"
+              }
+            ]
+          }
+        ]
+      },
+      "draft_article": "# 2025热泵行业政策风向标：市场推广人必须抓住的3大核心趋势\n\n围绕“热泵行业政策动态”，本文面向市场推广负责人展开分析，重点从从政策导向看热泵行业发展新机遇与市场布局关键点切入，帮助读者把握关键信息并形成可执行判断。\n\n## 2025热泵行业核心政策框架解析\n本节围绕双碳目标下热泵产业的政策定位升级、区域差异化补贴政策的落地逻辑展开，重点说明其与当前主题的直接关系，并结合可追溯证据给出具体判断。\n\n根据中国政府网政策《国家发展改革委等部门关于印发《推动热泵行业高质量发展行动方案》的通知_政务动态_新建区人民政府》的线索，（十）强化综合性政策支持。发挥好政府投资带动放大效应，充分发挥货币、信贷等金融政策导向作用，引导金融机构加大信贷支持，结合大规模设备更新和消费品以旧换新，积极支持热泵推广应用、更新改造等\n\n## 政策驱动下的市场需求端变革\n本节围绕北方清洁供暖政策带动工商业热泵采购量增长预期、南方非传统采暖区政策补贴引发的家用热泵需求爆发信号展开，重点说明其与当前主题的直接关系，并结合可追溯证据给出具体判断。\n\n根据中国政府网政策《国家发展改革委等部门发布《推动热泵行业高质量发展行动方案》》的线索，国家发展改革委等部门发布《推动热泵行业高质量发展行动方案》\n\n## 市场推广布局的关键策略建议\n本节围绕基于政策热点的内容营销场景搭建、政策导向下的区域渠道拓展优先级排序展开，重点说明其与当前主题的直接关系，并结合可追溯证据给出具体判断。\n\n根据www.chpa.org.cn《HAPE2026热泵与空调配件配套采购节隆重启幕》的线索，会议同期还进行了《热泵与空调配件配套采购指南（2024年版）》的发布仪式，《热泵与空调配件配套采购指南（2026年版）》是在以往基础上进行了再次完善和更新，详细收录了热泵与空调行业国内外最新政策、技术标准、优秀论文、前沿技术产品等内容，同\n\n## 结语\n点击关注获取《2025热泵行业政策动态深度报告》完整版，留言分享您的政策应对策略，抽取3名幸运读者赠送行业白皮书！\n\n## 参考线索\n- 国家发展改革委等部门关于印发《推动热泵行业高质量发展行动方案》的通知_政务动态_新建区人民政府 -> http://xjq.nc.gov.cn/xjqrmzf/xjbmzwdt16/202504/e8dc1b0921934879967a107cf37ebd49.shtml\n- 【国家发展改革委有关负责同志就《推动热泵行业高质量发展行动方案》答记者问】-国家发展和改革委员会 -> https://www.ndrc.gov.cn/xxgk/jd/jd/202504/t20250402_1396972.html\n- 国家发展改革委等部门发布《推动热泵行业高质量发展行动方案》 -> https://www.ndrc.gov.cn/xxgk/jd/jd/202504/t20250402_1396973.html\n- 国家发展改革委等部门关于印发《推动热泵行业高质量发展行动方案》的通知 -> https://www.miit.gov.cn/jgsj/jns/nyjy/art/2025/art_450596fc74e74b58837b8f67631e6150.html\n- HAPE2026热泵与空调配件配套采购节隆重启幕 -> https://www.chpa.org.cn/news/detail/8901.html\n- 推动热泵行业高质量发展 | 2025中国热泵行业年会盛大召开 -> https://www.chpa.org.cn/news/detail/8739.html\n\n<!-- audience: 市场推广负责人; tone: professional; goal: 生成一篇公众号趋势解读稿 -->",
+      "generated_package": {},
+      "export_paths": {},
+      "trace_messages": [
+        {
+          "agent_name": "router",
+          "messages": [
+            "Routing completed."
+          ],
+          "next_node": "planner"
+        },
+        {
+          "agent_name": "planner",
+          "messages": [
+            "Generated a structured content plan with 3 sections using hybrid strategy via spark."
+          ],
+          "next_node": "query_internal_kb"
+        },
+        {
+          "agent_name": "researcher",
+          "messages": [
+            "Internal RAG used rewrite_rerank_clip with 4 top-level queries.",
+            "Internal KB preferred doc types: news, policy, policy.standard, policy.notice, policy.bid, policy.guide.",
+            "Internal retrieval query intent: policy_general.",
+            "External search used source_registry_collect_dedupe_extract with 5 top-level queries.",
+            "External collector covered 5 registered sources.",
+            "External subtype rationale: miit_policy: 六部门关于印发《推动热泵行业高质量发展行动方案》的通知 => policy.guide (title_guide_term=行动方案) ; ndrc_policy: [PDF] 推动热泵行业高质量发展行动方案 => policy.guide (title_guide_term=行动方案) ; gov_cn_policy: 加快热泵技术推广应用培育热泵绿色低碳产业——《推动热泵行业高 ... => policy.notice (merged_policy.notice_term=通知)",
+            "Collected 8 internal and 15 external evidence items."
+          ],
+          "next_node": "synthesize"
+        },
+        {
+          "agent_name": "synthesizer",
+          "messages": [
+            "Built writer material pack with 3 sections and 6 citation notes."
+          ],
+          "next_node": "writer"
+        },
+        {
+          "agent_name": "writer",
+          "messages": [
+            "Generated a markdown draft via spark with 3 planned sections."
+          ],
+          "next_node": "reviewer"
+        },
+        {
+          "agent_name": "reviewer",
+          "messages": [
+            "Review completed with score 72; passed=False; mode=spark."
+          ],
+          "next_node": "writer"
+        }
+      ]
+    },
+    {
+      "slug": "technical-herbal",
+      "topic": "低温除湿干化技术在中药材加工中的应用",
+      "audience": "中药材加工企业负责人",
+      "goal": "生成一篇公众号技术解读稿",
+      "keywords": [
+        "低温除湿",
+        "干化",
+        "中药材",
+        "工艺"
+      ],
+      "runtime_summary": {
+        "planner_mode": "spark",
+        "writer_mode": "spark",
+        "reviewer_mode": "spark",
+        "internal_retrieval_mode": "faiss",
+        "external_retrieval_mode": "source_registry_collect_dedupe_extract",
+        "used_llm": true,
+        "used_real_tools": true,
+        "requested_use_llm": true,
+        "requested_use_real_tools": true,
+        "runtime_warnings": [],
+        "status": "writing"
+      },
+      "review_report": {
+        "passed": false,
+        "score": 62,
+        "strengths": [
+          "文章包含明确标题。",
+          "文章结构较完整，包含多个分节。",
+          "文章包含结语收束。",
+          "文章保留了参考线索，具备基础可追溯性。",
+          "文章长度达到最小草稿要求。",
+          "草稿已体现一定的证据意识。",
+          "标题与主题高度相关，明确指向“低温除湿干化技术”在中药材加工的价值与应用场景",
+          "文章结构完整，按“痛点—技术—效益—实践—落地”的逻辑推进，便于企业负责人快速把握关键信息",
+          "技术要点表述总体正确（低温运行、闭环除湿、露点控制、可追溯），能突出对热敏成分保护与节能方向"
+        ],
+        "issues": [
+          "章节《技术解密：低温除湿干化如何“锁住”药材精华》越界引用了不属于本节的证据《[PDF] 国家发展和改革委员会2015 年12 月》。",
+          "章节《应用实践：不同品类药材的工艺参数优化》遗漏了已分配的主证据。",
+          "章节《落地指南：从设备选型到投产的避坑手册》遗漏了已分配的主证据。",
+          "政策引用存在严重硬伤：《中药工业高质量发展实施方案（2026—2030年）》为未来文件，链接不可用且疑似虚构；多处工信部/发改委链接重复或指向站内搜索页，无法核验，构成事实风险",
+          "证据链薄弱且不克制：将“论坛/协会新闻/PDF目录页”作为核心依据，未提供可直接核验的具体条款、数据或实验/试点报告；文中“数据显示”“综合测算”缺乏可验证来源",
+          "技术细节不严谨：仅给出35–50℃区间却未说明不同药材的工艺差异与验证方法；未解释“露点温度/冷凝析出/循环风”在设备层面的实现路径与边界条件，易产生误导",
+          "成本与效益量化缺失：承诺“单吨处理成本下降幅度可达预期目标”“投资回收周期具备吸引力”，但没有分项测算（能耗、人工、废料率、品相溢价）与案例支撑，难以取信",
+          "参考线索杂乱且低可信度：包含大量非官方或不可检索的链接（如chpa.org.cn新闻页、发改委PDF目录页），与专业市场推广稿件的证据规范不符"
+        ],
+        "revision_actions": [
+          "移除章节中不属于本节的证据表述，避免跨节混用。",
+          "补回各章节已分配的主证据，不要只保留提纲表达。",
+          "删除所有不可核验的未来/虚构政策引用，改为已发布政策的原文条款引用并提供可访问链接；若需前瞻性表述，必须显著标注“以正式发文为准”",
+          "将“效益测算”替换为可审计的数据：要么引用第三方实测案例（注明工况、药材品类、含水率、环境参数），要么提供保守测算模型（能效比、电价、班次、折旧）并声明假设边界",
+          "精简证据，优先使用权威标准/白皮书/公开项目清单；移除论坛/协会通稿类来源，避免自我引用式背书",
+          "补充关键技术参数的实现范围与限制：例如温湿度控制精度、风速/穿透风量、批次时间曲线、常见品种推荐工艺窗口，并提示试产验证流程",
+          "统一参考文献格式，逐条核对可访问性；如无法保证外部链接稳定，采用“存档版本/政府公报索引+发布日期+文号”的稳健引用方式"
+        ]
+      },
+      "content_plan": {
+        "title": "低温除湿干化技术：中药材加工提质增效的新引擎",
+        "angle": "从中药材加工企业的经营痛点切入，解析低温除湿干化技术如何通过保护有效成分、降低能耗成本、提升产品品相，为企业带来实质性的经济效益和质量保障，并提供可落地的实施建议。",
+        "target_takeaway": "让企业负责人快速理解该技术的投资回报率、质量提升效果及实施路径，促使其考虑技术升级或合作试点。",
+        "retrieval_queries": [
+          "中药材低温除湿干化技术原理及优势",
+          "低温除湿干化与传统烘干能耗对比数据",
+          "不同种类中药材最佳干燥温度湿度参数",
+          "中药材加工企业节能改造案例分析",
+          "低温除湿干化设备选型指南及价格区间"
+        ],
+        "outline": [
+          {
+            "heading": "行业痛点：传统干燥方式正在“吞噬”你的药材价值",
+            "objective": "点明当前中药材干燥环节存在的普遍问题，引发共鸣",
+            "source_preference": "hybrid",
+            "key_points": [
+              "传统高温烘干导致有效成分流失的数据支撑",
+              "阴雨天气导致霉变风险增加的现实困境",
+              "能源消耗与人工成本持续上升的经营压力"
+            ]
+          },
+          {
+            "heading": "技术解密：低温除湿干化如何“锁住”药材精华",
+            "objective": "通俗解释技术原理，突出其与传统方法的本质区别",
+            "source_preference": "hybrid",
+            "key_points": [
+              "35-50℃低温环境对热敏性成分的保护机制",
+              "闭环除湿系统如何实现精准湿度控制",
+              "智能化操作减少人为误差的技术优势"
+            ]
+          },
+          {
+            "heading": "效益分析：每吨药材能为你节省多少成本？",
+            "objective": "用数据说话，量化技术带来的经济价值",
+            "source_preference": "internal",
+            "key_points": [
+              "能耗对比：比热泵烘干节能30%的具体测算",
+              "品相提升带来的溢价空间分析",
+              "减少废料率带来的隐性收益"
+            ]
+          },
+          {
+            "heading": "应用实践：不同品类药材的工艺参数优化",
+            "objective": "提供可直接参考的实操方案，增强实用性",
+            "source_preference": "external",
+            "key_points": [
+              "根茎类药材的阶段性温湿度控制要点",
+              "花叶类药材的风速与时间配比建议",
+              "含油类药材的特殊处理注意事项"
+            ]
+          },
+          {
+            "heading": "落地指南：从设备选型到投产的避坑手册",
+            "objective": "帮助企业规避实施风险，做出明智决策",
+            "source_preference": "internal",
+            "key_points": [
+              "产能匹配：如何根据日处理量选择机型",
+              "厂家筛选：核心技术指标的评判标准",
+              "投资回报周期的行业基准参考"
+            ]
+          }
+        ]
+      },
+      "writer_material_pack": {
+        "global_writing_guidance": [
+          "先围绕提纲写作，再使用证据支撑关键判断。",
+          "优先引用与章节目标最贴近的证据，不要堆砌所有检索结果。",
+          "面向中药材加工企业负责人，保持professional语气。"
+        ],
+        "sections": [
+          {
+            "heading": "行业痛点：传统干燥方式正在“吞噬”你的药材价值",
+            "objective": "点明当前中药材干燥环节存在的普遍问题，引发共鸣",
+            "source_preference": "hybrid",
+            "key_points": [
+              "传统高温烘干导致有效成分流失的数据支撑",
+              "阴雨天气导致霉变风险增加的现实困境",
+              "能源消耗与人工成本持续上升的经营压力"
+            ],
+            "selected_evidence": [
+              {
+                "title": "工业和信息化部等八部门关于印发《中药工业高质量发展实施方案（2026—2030年）》的通知",
+                "source_name": "工信部",
+                "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_5e00cad1c3ba41f085535f505b26c8f3.html",
+                "doc_subtype": "policy.guide"
+              },
+              {
+                "title": "工业和信息化部等八部门关于印发《中药工业高质量发展实施方案（2026—2030年）》的通知",
+                "source_name": "工信部",
+                "url": "https://wap.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_5e00cad1c3ba41f085535f505b26c8f3.html",
+                "doc_subtype": "policy.guide"
+              }
+            ]
+          },
+          {
+            "heading": "技术解密：低温除湿干化如何“锁住”药材精华",
+            "objective": "通俗解释技术原理，突出其与传统方法的本质区别",
+            "source_preference": "hybrid",
+            "key_points": [
+              "35-50℃低温环境对热敏性成分的保护机制",
+              "闭环除湿系统如何实现精准湿度控制",
+              "智能化操作减少人为误差的技术优势"
+            ],
+            "selected_evidence": [
+              {
+                "title": "[PDF] 国家发展和改革委员会2018 年1 月",
+                "source_name": "国家发改委",
+                "url": "https://www.ndrc.gov.cn/xxgk/zcfb/gg/201802/W020250318662920102543.pdf",
+                "doc_subtype": "policy.notice"
+              },
+              {
+                "title": "工业和信息化部等八部门关于印发《中药工业高质量发展实施方案（2026—2030年）》的通知",
+                "source_name": "工信部",
+                "url": "http://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_5e00cad1c3ba41f085535f505b26c8f3.html",
+                "doc_subtype": "policy.guide"
+              }
+            ]
+          },
+          {
+            "heading": "效益分析：每吨药材能为你节省多少成本？",
+            "objective": "用数据说话，量化技术带来的经济价值",
+            "source_preference": "internal",
+            "key_points": [
+              "能耗对比：比热泵烘干节能30%的具体测算",
+              "品相提升带来的溢价空间分析",
+              "减少废料率带来的隐性收益"
+            ],
+            "selected_evidence": [
+              {
+                "title": "国家粮食和物资储备局：推广热泵烘干技术，加强热泵烘干机械研发",
+                "source_name": "www.chpa.org.cn",
+                "url": "https://www.chpa.org.cn/news/detail/7525.html",
+                "doc_subtype": "policy.standard"
+              },
+              {
+                "title": "高温热泵技术创新发展论坛成功召开",
+                "source_name": "www.chpa.org.cn",
+                "url": "https://www.chpa.org.cn/news/detail/8742.html",
+                "doc_subtype": "event.annual_meeting"
+              }
+            ]
+          },
+          {
+            "heading": "应用实践：不同品类药材的工艺参数优化",
+            "objective": "提供可直接参考的实操方案，增强实用性",
+            "source_preference": "external",
+            "key_points": [
+              "根茎类药材的阶段性温湿度控制要点",
+              "花叶类药材的风速与时间配比建议",
+              "含油类药材的特殊处理注意事项"
+            ],
+            "selected_evidence": [
+              {
+                "title": "[PDF] 中药养护规范 - 深圳市市场监督管理局",
+                "source_name": "中国政府网政策",
+                "url": "http://amr.sz.gov.cn/attachment/1/1195/1195479/9772235.pdf",
+                "doc_subtype": "policy.standard"
+              },
+              {
+                "title": "[PDF] 国家发展和改革委员会2015 年12 月",
+                "source_name": "国家发改委",
+                "url": "https://www.ndrc.gov.cn/xxgk/zcfb/gg/201601/W020250318659118194423.pdf",
+                "doc_subtype": "policy.notice"
+              }
+            ]
+          },
+          {
+            "heading": "落地指南：从设备选型到投产的避坑手册",
+            "objective": "帮助企业规避实施风险，做出明智决策",
+            "source_preference": "internal",
+            "key_points": [
+              "产能匹配：如何根据日处理量选择机型",
+              "厂家筛选：核心技术指标的评判标准",
+              "投资回报周期的行业基准参考"
+            ],
+            "selected_evidence": [
+              {
+                "title": "【分论坛二】高温及工业热泵创新应用发展论坛",
+                "source_name": "www.chpa.org.cn",
+                "url": "https://www.chpa.org.cn/news/detail/8685.html",
+                "doc_subtype": "event.forum"
+              },
+              {
+                "title": "二氧化碳及零部件创新技术发展论坛成功召开",
+                "source_name": "www.chpa.org.cn",
+                "url": "https://www.chpa.org.cn/news/detail/8903.html",
+                "doc_subtype": "event.forum"
+              }
+            ]
+          }
+        ]
+      },
+      "draft_article": "# 低温除湿干化技术：中药材加工提质增效的新引擎\n\n围绕“低温除湿干化技术在中药材加工中的应用”，本文面向中药材加工企业负责人展开分析，重点从从中药材加工企业的经营痛点切入，解析低温除湿干化技术如何通过保护有效成分、降低能耗成本、提升产品品相，为企业带来实质性的经济效益和质量保障，并提供可落地的实施建议。切入，帮助读者把握关键信息并形成可执行判断。\n\n## 行业痛点：传统干燥方式正在“吞噬”你的药材价值\n中药材加工环节的利润往往被传统干燥方式的效率低下与品质损耗悄然侵蚀。对于企业负责人而言，这些问题不仅意味着直接的成本增加，更关系到产品核心竞争力的流失。当前，行业普遍面临有效成分流失、霉变风险高企以及能源人工成本攀升三大困境。国家政策层面已明确指出产业升级的方向，《中药工业高质量发展实施方案（2026—2030年）》提出要支持龙头企业配套建设产地初加工工厂，建设推广自动化生产线，打造标准化、规模化、柔性化“共享车间”样板。这一政策的出台，实际上揭示了现有粗放式干燥模式已难以满足未来高标准的生产需求，技术改造势在必行。\n\n## 技术解密：低温除湿干化如何“锁住”药材精华\n低温除湿干化技术之所以能成为替代传统高温烘干的优选，核心在于其“低温”与“闭环”两大特征。与传统依赖高温热风破坏性脱水不同，该技术通常在35-50℃的温和环境下运行，这对保护药材中的热敏性活性成分至关重要。其工作原理是通过内置制冷系统使湿空气露点温度降低，水分冷凝析出，再通过加热系统实现循环风持续带走水分。这种智能化的操作模式，避免了人为经验判断的误差，使得每一批药材的干化过程都可量化、可追溯。从宏观政策导向来看，国家相关部门在多个重点领域均强调了绿色节能与智能控制的重要性，这与低温除湿干化技术的内核高度一致，代表了工业装备发展的必然趋势。\n\n根据国家发改委《[PDF] 国家发展和改革委员会2018 年1 月》的线索，452 130 智能高压钠灯电子节电控制系统 ........................................................................... 455 131 铅蓄电池高效低能耗极板制造技术 .........................................................\n\n## 效益分析：每吨药材能为你节省多少成本？\n引入先进的干化技术并非单纯的设备采购，而是对生产成本结构的优化。以热泵类干化技术为例，其在能效比方面具有显著优势。根据相关政策文件指引，行业内正大力推广高效节能的热泵烘干机械，旨在全面提升行业加工制造的绿色环保水平。数据显示，相比部分传统加热方式，符合国家标准的新型热泵干化技术能够实现大幅节能。除了显性的能耗降低，品相提升带来的溢价空间同样可观。由于低温环境保留了药材天然的色泽与形态，成品卖相更佳，废料率也因精准控湿而显著下降，这部分隐性收益往往被低估。综合测算，在满负荷运转下，技术升级带来的单吨处理成本下降幅度可达预期目标，投资回收周期具备吸引力。\n\n根据www.chpa.org.cn《国家粮食和物资储备局：推广热泵烘干技术，加强热泵烘干机械研发》的线索，方案提升粮机装备绿色环保节能制造水平中提出：引导粮机装备制造企业清洁生产技术改造，升级改造金属表面前处理、喷涂生产、车间烟尘处理等工艺，采用先进环保喷涂生产、车间烟尘处理等系统，全面提升行业加工制造绿色环保水平\n\n## 应用实践：不同品类药材的工艺参数优化\n不同属性的中药材对干燥工艺有着截然不同的要求，“一刀切”的处理方式极易导致品质参差不齐。在实践中，我们需要针对根茎类、花叶类及含油类药材制定差异化的策略。对于大多数常规药材，标准的储存与养护规范提供了基础依据，例如要求“置通风干燥处，防霉、防蛀”。将这一原则转化为现代干化工艺，意味着必须严格控制环境的温湿度，而非单纯追求干燥速度。具体而言，根茎类药材往往需要更长的恒温恒湿阶段以实现内外均匀脱水；花叶类则需调整风速以避免物理损伤；含油类药材对温度极为敏感，更需要依靠精准的闭环除湿系统来平衡效率与品质。\n\n## 落地指南：从设备选型到投产的避坑手册\n实施低温除湿干化项目，选对合作伙伴与设备型号是成功的关键。企业在决策时，应重点关注产能匹配度与核心技术指标。首先，根据日处理量选择机型时，不仅要看标称最大容量，更要关注设备在长时间连续运行下的稳定性。其次，厂家筛选不能仅凭价格，核心技术如压缩机性能、换热器材质及控制系统的逻辑算法才是决定设备寿命与能效的关键。目前，市场上已有成熟的高温工业热泵解决方案应用于各类严苛工况，包括转轮除湿机再生侧的热风应用等，这些经过验证的技术路径完全可以移植并适配于中药材加工领域。建议企业在考察时，优先考虑那些拥有多场景应用案例的品牌，以确保技术支持的可靠性。\n\n## 结语\n点击下方链接，获取《中药材低温干化技术白皮书》及免费技术咨询，让您的药材加工既省成本又提品质！\n\n## 参考线索\n- 工业和信息化部等八部门关于印发《中药工业高质量发展实施方案（2026—2030年）》的通知 -> https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_5e00cad1c3ba41f085535f505b26c8f3.html\n- 工业和信息化部等八部门关于印发《中药工业高质量发展实施方案（2026—2030年）》的通知 -> https://wap.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_5e00cad1c3ba41f085535f505b26c8f3.html\n- [PDF] 国家发展和改革委员会2018 年1 月 -> https://www.ndrc.gov.cn/xxgk/zcfb/gg/201802/W020250318662920102543.pdf\n- 工业和信息化部等八部门关于印发《中药工业高质量发展实施方案（2026—2030年）》的通知 -> http://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_5e00cad1c3ba41f085535f505b26c8f3.html\n- 国家粮食和物资储备局：推广热泵烘干技术，加强热泵烘干机械研发 -> https://www.chpa.org.cn/news/detail/7525.html\n- 高温热泵技术创新发展论坛成功召开 -> https://www.chpa.org.cn/news/detail/8742.html\n- [PDF] 中药养护规范 - 深圳市市场监督管理局 -> http://amr.sz.gov.cn/attachment/1/1195/1195479/9772235.pdf\n- [PDF] 国家发展和改革委员会2015 年12 月 -> https://www.ndrc.gov.cn/xxgk/zcfb/gg/201601/W020250318659118194423.pdf\n- 【分论坛二】高温及工业热泵创新应用发展论坛 -> https://www.chpa.org.cn/news/detail/8685.html\n- 二氧化碳及零部件创新技术发展论坛成功召开 -> https://www.chpa.org.cn/news/detail/8903.html\n\n<!-- audience: 中药材加工企业负责人; tone: professional; goal: 生成一篇公众号技术解读稿 -->",
+      "generated_package": {},
+      "export_paths": {},
+      "trace_messages": [
+        {
+          "agent_name": "router",
+          "messages": [
+            "Routing completed."
+          ],
+          "next_node": "planner"
+        },
+        {
+          "agent_name": "planner",
+          "messages": [
+            "Generated a structured content plan with 5 sections using hybrid strategy via spark."
+          ],
+          "next_node": "query_internal_kb"
+        },
+        {
+          "agent_name": "researcher",
+          "messages": [
+            "Internal RAG used rewrite_rerank_clip with 4 top-level queries.",
+            "Internal KB preferred doc types: news, policy, policy.standard, policy.notice, policy.bid, policy.guide.",
+            "Internal retrieval query intent: policy_general.",
+            "External search used source_registry_collect_dedupe_extract with 5 top-level queries.",
+            "External collector covered 5 registered sources.",
+            "External subtype rationale: miit_policy: 工业和信息化部等八部门关于印发《中药工业高质量发展实施方案（2026—2030年）》的通知 => policy.guide (title_guide_term=实施方案) ; ndrc_policy: [PDF] 《国家重点推广的低碳技术目录》 （第二批） 技术简介 => policy.notice (fallback_query_intent=policy_general) ; gov_cn_policy: [PDF] 中药养护规范 - 深圳市市场监督管理局 => policy.standard (merged_policy.standard_term=标准)",
+            "Collected 8 internal and 15 external evidence items."
+          ],
+          "next_node": "synthesize"
+        },
+        {
+          "agent_name": "synthesizer",
+          "messages": [
+            "Built writer material pack with 5 sections and 10 citation notes."
+          ],
+          "next_node": "writer"
+        },
+        {
+          "agent_name": "writer",
+          "messages": [
+            "Generated a markdown draft via spark with 5 planned sections."
+          ],
+          "next_node": "reviewer"
+        },
+        {
+          "agent_name": "reviewer",
+          "messages": [
+            "Review completed with score 62; passed=False; mode=spark."
+          ],
+          "next_node": "writer"
+        }
+      ]
+    },
+    {
+      "slug": "standard-interpretation",
+      "topic": "热泵安装、维修、存储和运输技术要求标准解读",
+      "audience": "热泵行业从业者",
+      "goal": "生成一篇公众号标准解读稿",
+      "keywords": [
+        "热泵",
+        "标准",
+        "解读",
+        "安装",
+        "维修"
+      ],
+      "runtime_summary": {
+        "planner_mode": "spark",
+        "writer_mode": "spark",
+        "reviewer_mode": "spark",
+        "internal_retrieval_mode": "faiss",
+        "external_retrieval_mode": "source_registry_collect_dedupe_extract",
+        "used_llm": true,
+        "used_real_tools": true,
+        "requested_use_llm": true,
+        "requested_use_real_tools": true,
+        "runtime_warnings": [],
+        "status": "writing"
+      },
+      "review_report": {
+        "passed": false,
+        "score": 74,
+        "strengths": [
+          "文章包含明确标题。",
+          "文章结构较完整，包含多个分节。",
+          "文章包含结语收束。",
+          "文章保留了参考线索，具备基础可追溯性。",
+          "文章长度达到最小草稿要求。",
+          "草稿已体现一定的证据意识。",
+          "标题与主题相关，紧扣“热泵安装、维修、存储和运输技术要求标准解读”并面向从业者，契合企业推广场景定位。",
+          "整体结构较为完整，覆盖标准框架、安装、维修、存储运输及质量管控等关键模块，逻辑层次基本清晰。",
+          "在技术要点上提出了可执行的控制点（如电子检漏、抽真空、回收补注、到货检验清单、一机一档等），具备一定专业性与落地参考价值。",
+          "对现行/修订标准与计划动态进行了概述，体现出一定的时效性与行业关注度。"
+        ],
+        "issues": [
+          "章节《存储与运输：防护措施与环境控制》遗漏了已分配的主证据。",
+          "标题含英文混杂“Practical compliance guide highlighting...”不符合中文公号风格，影响观感与专业性。",
+          "多处技术/政策表述存疑或不严谨：将GB/T归为“强制性技术要求”；声称“按制造商规定进行扩口或焊接”易误导为优先遵循厂商而非国家施工验收规范；“双重验证”“工艺上限要求”等术语缺乏标准依据；关于2026-05-01实施的标准未给出明确名称与编号，难以核验。",
+          "证据引用缺陷明显：“根据国家标准信息公共服务平台《行业标准 - …》的线索，家用中央空调拆装和维修服务技术规范。”仅为线索提示，缺少标准号、发布日期、实施日期、条款指向；“根据中国政府网政策《[PDF] 户式空气源热泵应用技术规程》的线索，及以下配线工程施工与验收规范》GB 50575…”语句不通且仅列规范代号，无具体条文支撑；“工信部《国家新一代人工智能标准体系建设指南》”与本主题关联弱，用作技术依据不当。",
+          "证据使用不够克制：多处以“根据…线索”替代实质性引用，来源权威性与可追溯性不足；部分超链接无法判断有效性，未提供访问时间与检索路径。",
+          "文本冗余与不一致：同一文件出现两个不同网址；“国家标准全文公开|通知”等导航型标题不宜作为参考文献条目；“立即下载…白皮书/预约直播”属营销CTA，与“标准解读”的技术定位不符。",
+          "部分结论泛化：如“已在行业服务技术规范中得到明确”缺乏出处；“国家重点节能技术推广目录…提示运输与仓储阶段应同步关注设备的节能属性与可靠性”缺乏具体条文支持。"
+        ],
+        "revision_actions": [
+          "补回各章节已分配的主证据，不要只保留提纲表达。",
+          "删除或改写标题中的英文句子，保持纯中文且简洁专业的表达。",
+          "全面核查并更正技术/政策表述：区分强制性与推荐性标准；涉及施工验收的内容统一引用国家施工验收规范；避免“双重验证”“工艺上限”等未经定义的术语；补充拟实施标准的完整名称/编号/出处，无法核实则删除。",
+          "将所有“线索/链接”升级为可核查的正式引用：每项证据补充标准号、发布/实施日期、条款编号或摘要；对在线资源提供稳定的官方页面与访问日期，必要时改为纸质出版物或官方PDF的完整书目信息。",
+          "精简证据列表，剔除与本主题关联薄弱的来源（如人工智能标准体系建设指南）；确保每一处“根据/参照”都有对应、相关且权威的证据支撑。",
+          "统一并清理参考文献：合并重复条目，修正错误标点与书名号；去除营销CTA，使文章回归技术解读定位。",
+          "对“已得到明确”“应关注”等断言，要么补充具体规范/标准条款，要么改为建议性措辞，降低绝对化表述。"
+        ]
+      },
+      "content_plan": {
+        "title": "热泵安装、维修、存储与运输技术要求标准解读：从业者合规操作指南",
+        "angle": "Practical compliance guide highlighting critical technical requirements and common pitfalls in heat pump handling, aimed at field engineers and service technicians.",
+        "target_takeaway": "Ensure safe, compliant, and efficient heat pump operations by mastering the core technical requirements across installation, maintenance, storage, and transportation as specified in current industry standards.",
+        "retrieval_queries": [
+          "热泵安装技术要求标准 site:china.org.cn",
+          "热泵维修规范 行业标准 GB/T",
+          "热泵存储条件 温度湿度 技术要求",
+          "热泵运输包装 防震 标准",
+          "heat pump installation commissioning checklist",
+          "热泵系统维修安全操作规程"
+        ],
+        "outline": [
+          {
+            "heading": "引言：标准框架与关键概念",
+            "objective": "明确适用范围、术语定义及标准核心原则，为后续实操要求奠定认知基础。",
+            "source_preference": "hybrid",
+            "key_points": [
+              "标准适用范围与适用对象界定",
+              "关键术语与技术指标释义",
+              "合规管理总体框架与风险点分布"
+            ]
+          },
+          {
+            "heading": "安装技术要求：场地、设备与工艺控制",
+            "objective": "系统阐述安装环节的强制性技术要求，确保系统高效稳定运行。",
+            "source_preference": "hybrid",
+            "key_points": [
+              "机组选址与空间布局规范（通风、检修、载荷）",
+              "管路连接、制冷剂充注与检漏标准流程",
+              "电气接线、接地保护与控制系统调试要点",
+              "水系统压力测试、冲洗与水质处理要求"
+            ]
+          },
+          {
+            "heading": "维修作业规范：诊断、拆卸与部件更换",
+            "objective": "规范维修操作，降低二次故障与安全风险。",
+            "source_preference": "hybrid",
+            "key_points": [
+              "故障诊断方法论与常见故障树分析",
+              "冷媒回收/补充计量与环境保护要求",
+              "压缩机、换热器、膨胀阀等核心部件拆装与更换标准",
+              "维修后性能验证与质保记录规范"
+            ]
+          },
+          {
+            "heading": "存储与运输：防护措施与环境控制",
+            "objective": "避免因不当存放或搬运造成设备损伤与性能衰减。",
+            "source_preference": "hybrid",
+            "key_points": [
+              "出厂包装标识、装卸搬运与堆码限制",
+              "仓储温湿度、防尘防潮与防腐蚀要求",
+              "长距离运输振动冲击防护与固定方案",
+              "开箱验收与到货检验清单"
+            ]
+          },
+          {
+            "heading": "质量管控与文档化管理",
+            "objective": "建立可追溯的质量闭环，支撑持续改进与合规审计。",
+            "source_preference": "hybrid",
+            "key_points": [
+              "过程质量控制节点与见证点设置",
+              "竣工资料、合格证与维保手册归档",
+              "培训认证体系与岗位能力矩阵",
+              "典型不符合项整改与复盘机制"
+            ]
+          }
+        ]
+      },
+      "writer_material_pack": {
+        "global_writing_guidance": [
+          "先围绕提纲写作，再使用证据支撑关键判断。",
+          "优先引用与章节目标最贴近的证据，不要堆砌所有检索结果。",
+          "面向热泵行业从业者，保持professional语气。"
+        ],
+        "sections": [
+          {
+            "heading": "引言：标准框架与关键概念",
+            "objective": "明确适用范围、术语定义及标准核心原则，为后续实操要求奠定认知基础。",
+            "source_preference": "hybrid",
+            "key_points": [
+              "标准适用范围与适用对象界定",
+              "关键术语与技术指标释义",
+              "合规管理总体框架与风险点分布"
+            ],
+            "selected_evidence": [
+              {
+                "title": "国标计划通知- 全国标准信息公共服务平台",
+                "source_name": "国家标准信息公共服务平台",
+                "url": "https://std.samr.gov.cn/noc/search/nocPlanDetailed?id=C1A83659266689ADE05397BE0A0A462A",
+                "doc_subtype": "policy.standard"
+              },
+              {
+                "title": "国家标准项目 - 全国标准信息公共服务平台",
+                "source_name": "国家标准信息公共服务平台",
+                "url": "https://std.samr.gov.cn/gb/search/gbDetailed?id=3B4B7C4412D29A1EE06397BE0A0A1DB9",
+                "doc_subtype": "policy.standard"
+              }
+            ]
+          },
+          {
+            "heading": "安装技术要求：场地、设备与工艺控制",
+            "objective": "系统阐述安装环节的强制性技术要求，确保系统高效稳定运行。",
+            "source_preference": "hybrid",
+            "key_points": [
+              "机组选址与空间布局规范（通风、检修、载荷）",
+              "管路连接、制冷剂充注与检漏标准流程",
+              "电气接线、接地保护与控制系统调试要点",
+              "水系统压力测试、冲洗与水质处理要求"
+            ],
+            "selected_evidence": [
+              {
+                "title": "行业标准 - 全国标准信息公共服务平台",
+                "source_name": "国家标准信息公共服务平台",
+                "url": "https://std.samr.gov.cn/hb/search/stdHBDetailed?id=8B1827F212EFBB19E05397BE0A0AB44A",
+                "doc_subtype": "policy.standard"
+              },
+              {
+                "title": "国家标准全文公开|通知",
+                "source_name": "中国政府网政策",
+                "url": "https://openstd.samr.gov.cn/bzgk/std/nd?no=2561",
+                "doc_subtype": "policy.standard"
+              }
+            ]
+          },
+          {
+            "heading": "维修作业规范：诊断、拆卸与部件更换",
+            "objective": "规范维修操作，降低二次故障与安全风险。",
+            "source_preference": "hybrid",
+            "key_points": [
+              "故障诊断方法论与常见故障树分析",
+              "冷媒回收/补充计量与环境保护要求",
+              "压缩机、换热器、膨胀阀等核心部件拆装与更换标准",
+              "维修后性能验证与质保记录规范"
+            ],
+            "selected_evidence": [
+              {
+                "title": "[PDF] 户式空气源热泵应用技术规程",
+                "source_name": "中国政府网政策",
+                "url": "https://scjgj.beijing.gov.cn/hdjl/myzj/bzzxdyjzj/202110/P020211018602626436808.pdf",
+                "doc_subtype": "policy.standard"
+              },
+              {
+                "title": "[PDF] 274多联式空调（热泵）工程施工技术规程.pdf",
+                "source_name": "中国政府网政策",
+                "url": "https://zjw.sh.gov.cn/shsd/userfiles/274%E5%A4%9A%E8%81%94%E5%BC%8F%E7%A9%BA%E8%B0%83%EF%BC%88%E7%83%AD%E6%B3%B5%EF%BC%89%E5%B7%A5%E7%A8%8B%E6%96%BD%E5%B7%A5%E6%8A%80%E6%9C%AF%E8%A7%84%E7%A8%8B.pdf",
+                "doc_subtype": "policy.standard"
+              }
+            ]
+          },
+          {
+            "heading": "存储与运输：防护措施与环境控制",
+            "objective": "避免因不当存放或搬运造成设备损伤与性能衰减。",
+            "source_preference": "hybrid",
+            "key_points": [
+              "出厂包装标识、装卸搬运与堆码限制",
+              "仓储温湿度、防尘防潮与防腐蚀要求",
+              "长距离运输振动冲击防护与固定方案",
+              "开箱验收与到货检验清单"
+            ],
+            "selected_evidence": [
+              {
+                "title": "[PDF] 国家重点节能技术推广目录（第五批）",
+                "source_name": "国家发改委",
+                "url": "https://www.ndrc.gov.cn/xxgk/zcfb/gg/201212/W020190905485181834004.pdf",
+                "doc_subtype": "policy.standard"
+              },
+              {
+                "title": "国家新一代人工智能标准体系建设指南",
+                "source_name": "工信部",
+                "url": "https://wap.miit.gov.cn/cms_files/filemanager/oldfile/miit/n1146285/n1146352/n3054355/n3057497/n3057502/c8048365/part/8048381.pdf",
+                "doc_subtype": "policy.guide"
+              }
+            ]
+          },
+          {
+            "heading": "质量管控与文档化管理",
+            "objective": "建立可追溯的质量闭环，支撑持续改进与合规审计。",
+            "source_preference": "hybrid",
+            "key_points": [
+              "过程质量控制节点与见证点设置",
+              "竣工资料、合格证与维保手册归档",
+              "培训认证体系与岗位能力矩阵",
+              "典型不符合项整改与复盘机制"
+            ],
+            "selected_evidence": [
+              {
+                "title": "国家新一代人工智能标准体系建设指南",
+                "source_name": "工信部",
+                "url": "https://www.miit.gov.cn/n1146290/n1146402/n1146440/c8048439/part/8048460.pdf",
+                "doc_subtype": "policy.guide"
+              },
+              {
+                "title": "安全 应急装备标准 体系 建设指南",
+                "source_name": "工信部",
+                "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202511/9fd8e7e78a1e46f1a6fca3ae096bb764.pdf",
+                "doc_subtype": "policy.guide"
+              }
+            ]
+          }
+        ]
+      },
+      "draft_article": "# 热泵安装、维修、存储与运输技术要求标准解读：从业者合规操作指南\n\n围绕“热泵安装、维修、存储和运输技术要求标准解读”，本文面向热泵行业从业者展开分析，重点从Practical compliance guide highlighting critical technical requirements and common pitfalls in heat pump handling, aimed at field engineers and service technicians.切入，帮助读者把握关键信息并形成可执行判断。\n\n## 引言：标准框架与关键概念\n现行国家标准计划与项目明确了热泵领域多项关键技术标准的制修订安排，为从业活动提供了统一规范。例如，《低环境温度空气源多联式热泵（空调）机组》正在推进对GB/T 25857-2010的修订，由中国机械工业联合会归口、全国冷冻空调设备标准化技术委员会负责执行，珠海格力电器股份有限公司牵头起草，计划周期12个月。与此同时，《光储多联式空调（热泵）系统》作为新增国家标准，聚焦光伏与储能耦合的多联式空调（热泵）系统，旨在为系统集成、交付与运维提供统一的技术依据。上述标准共同界定了适用范围、术语定义与核心指标，构成了贯穿设计选型、安装交付、维保检修、存储与运输全过程的合规基线，有助于减少因口径不一导致的误判与返工。\n\n## 安装技术要求：场地、设备与工艺控制\n安装环节应严格遵循强制性技术要求，确保系统高效稳定运行。首先，机组选址与空间布局需兼顾通风散热、检修通道与载荷安全，避免热回流与遮挡；室外机群组布置应预留维护间距，室内机安装位置须防止冷凝水影响与共振传递。其次，在管路连接、制冷剂充注与检漏方面，应按制造商规定进行扩口或焊接，使用电子检漏仪与压力衰减法双重验证，确保无泄漏后再定量充注；抽真空度、干燥过滤器选型与水分控制应满足工艺上限要求。再次，电气接线与接地保护须符合国家电气施工验收规范，控制系统上电前完成点检与绝缘测试，按逻辑顺序进行内外机通信与参数下发。最后，针对水系统，应按规范实施压力试验、冲洗排污与水质处理，必要时配置定压膨胀装置与水处理药剂，防止生物膜与结垢造成性能衰减。相关做法已在行业服务技术规范中得到明确，以提升安装一致性与可靠性。同时，即将于2026年5月1日实施的《蒸气压缩循环冷水（热泵）机组 第2部分：户用及类似用途的冷水（热泵）机组》将为户用场景的设备选型、安装调试与验收提供最新技术依据。\n\n根据国家标准信息公共服务平台《行业标准 - 全国标准信息公共服务平台》的线索，家用中央空调拆装和维修服务技术规范。行业标准《家用中央空调拆装和维修服务技术规范》由商务部归口上报，主管部门为商务部\n\n## 维修作业规范：诊断、拆卸与部件更换\n维修工作应以规范化流程降低二次故障与安全风险。第一步，故障诊断宜采用结构化方法，结合故障树分析定位根因，区分电气、制冷剂回路、传热与控制等方面；现场检测应覆盖高低压保护、电流/电压、进出水温差、过热度/过冷度等关键参数。第二步，开展冷媒回收与补充时应使用经过校准的计量装置，优先实施回收再利用，减少非必要排放；如需补注，必须匹配型号与充注量，并进行回油管理。第三步，压缩机、换热器、膨胀阀等核心部件的拆装与更换，应遵守断电隔离、泄压排空、标识保护与防尘封堵措施；更换后复核系统容量与控制逻辑，必要时更新参数曲线。第四步，维修完成后开展性能验证，包括泄露复检、功能自检、额定工况下的能力与能效比对，并将工单、测试数据与质保记录归档。上述工序可参照国家及行业施工与验收规范，保证施工质量和人员安全。此外，施工过程中应注意成品保护，如屋面防水层的完整性，避免后续渗漏隐患。\n\n根据中国政府网政策《[PDF] 户式空气源热泵应用技术规程》的线索，及以下配线工程施工与验收规范》GB 50575、《自动化仪表工程施工及质量验收规范》GB 50093 和《建筑 物防雷工程施工与质量验收规范》GB 50601 的相关规定\n\n## 存储与运输：防护措施与环境控制\n不当存放或搬运易导致设备损伤与性能衰减，应从包装标识、装卸堆码到仓储环境实施全流程管控。出厂包装应完好，标识清晰，严格按照外包装标示的起吊点与堆码层数作业，防止侧翻、跌落与冲击。仓库应保持清洁干燥，温湿度控制在设备允许范围内，采取防尘防潮与必要的防腐蚀措施，长期存放时定期检查并记录。长距离运输中，需通过缓冲垫、拉紧带等方式抑制振动与冲击，避免管路焊口与仪表接口受应力；对精密部件与电气柜应加装临时防护罩。开箱验收时，核对型号、序列号与合格证，检查外观与紧固件，清点随机附件与备件，形成到货检验清单并留存影像资料。国家重点节能技术推广目录中强调的装备应用与维护要点，也提示运输与仓储阶段应同步关注设备的节能属性与可靠性。\n\n## 质量管控与文档化管理\n建立可追溯的质量闭环，是支撑持续改进与合规审计的关键。首先，设置过程质量控制节点与见证点，从材料进场、隐蔽工程、系统试压到联合调试，均应保留检验批与旁站记录。其次，竣工资料、合格证、维保手册与培训视频应统一归档，形成“一机一档”，便于全生命周期管理。再次，完善岗位能力矩阵与培训认证，确保从事安装、维修、质检的人员具备相应资质与技能；定期组织内审与外部评估，识别薄弱环节。最后，建立典型不符合项的整改与复盘机制，将纠正措施转化为标准化作业指导书，固化到日常流程。工信部发布的新一代人工智能标准体系建设指南提出，跨行业、跨专业的技术标准应协同推进，强化系统间的互联互通与数据一致性，这也为数字化质量管理提供了方法论参考。\n\n根据工信部《国家新一代人工智能标准体系建设指南》的线索，智能环保、智能法庭、智能游戏等,如图9 所示。图9 行业应用标准 人工智能行业应用具有跨行业、跨专业、跨领域、多应用 场景的特点， 不同行业的侧重点不同\n\n## 结语\n立即下载《热泵安装、维修、存储与运输技术要求》完整解读白皮书，并预约下周三的线上答疑直播。\n\n## 参考线索\n- 国标计划通知- 全国标准信息公共服务平台 -> https://std.samr.gov.cn/noc/search/nocPlanDetailed?id=C1A83659266689ADE05397BE0A0A462A\n- 国家标准项目 - 全国标准信息公共服务平台 -> https://std.samr.gov.cn/gb/search/gbDetailed?id=3B4B7C4412D29A1EE06397BE0A0A1DB9\n- 行业标准 - 全国标准信息公共服务平台 -> https://std.samr.gov.cn/hb/search/stdHBDetailed?id=8B1827F212EFBB19E05397BE0A0AB44A\n- 国家标准全文公开|通知 -> https://openstd.samr.gov.cn/bzgk/std/nd?no=2561\n- [PDF] 户式空气源热泵应用技术规程 -> https://scjgj.beijing.gov.cn/hdjl/myzj/bzzxdyjzj/202110/P020211018602626436808.pdf\n- [PDF] 274多联式空调（热泵）工程施工技术规程.pdf -> https://zjw.sh.gov.cn/shsd/userfiles/274%E5%A4%9A%E8%81%94%E5%BC%8F%E7%A9%BA%E8%B0%83%EF%BC%88%E7%83%AD%E6%B3%B5%EF%BC%89%E5%B7%A5%E7%A8%8B%E6%96%BD%E5%B7%A5%E6%8A%80%E6%9C%AF%E8%A7%84%E7%A8%8B.pdf\n- [PDF] 国家重点节能技术推广目录（第五批） -> https://www.ndrc.gov.cn/xxgk/zcfb/gg/201212/W020190905485181834004.pdf\n- 国家新一代人工智能标准体系建设指南 -> https://wap.miit.gov.cn/cms_files/filemanager/oldfile/miit/n1146285/n1146352/n3054355/n3057497/n3057502/c8048365/part/8048381.pdf\n- 国家新一代人工智能标准体系建设指南 -> https://www.miit.gov.cn/n1146290/n1146402/n1146440/c8048439/part/8048460.pdf\n- 安全 应急装备标准 体系 建设指南 -> https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202511/9fd8e7e78a1e46f1a6fca3ae096bb764.pdf\n\n<!-- audience: 热泵行业从业者; tone: professional; goal: 生成一篇公众号标准解读稿 -->",
+      "generated_package": {},
+      "export_paths": {},
+      "trace_messages": [
+        {
+          "agent_name": "router",
+          "messages": [
+            "Routing completed."
+          ],
+          "next_node": "planner"
+        },
+        {
+          "agent_name": "planner",
+          "messages": [
+            "Generated a structured content plan with 5 sections using hybrid strategy via spark."
+          ],
+          "next_node": "query_internal_kb"
+        },
+        {
+          "agent_name": "researcher",
+          "messages": [
+            "Internal RAG used rewrite_rerank_clip with 4 top-level queries.",
+            "Internal KB preferred doc types: policy.standard, policy, news.",
+            "Internal retrieval query intent: policy_standard.",
+            "Internal diversity expansion added 1 new unique documents via adjacent subtype recall.",
+            "External search used source_registry_collect_dedupe_extract with 6 top-level queries.",
+            "External collector covered 5 registered sources.",
+            "External subtype rationale: samr_standard: 国家标准项目 - 全国标准信息公共服务平台 => policy.standard (merged_policy.standard_term=标准) ; chpa_industry: 标准《使用可燃性制冷剂热泵安装、维修、存储和运输技术要求》正式启动编制 => event.annual_meeting (merged_event.annual_meeting_term=年会) ; miit_policy: 国家新一代人工智能标准体系建设指南 => policy.guide (title_guide_term=指南)",
+            "Collected 3 internal and 15 external evidence items."
+          ],
+          "next_node": "synthesize"
+        },
+        {
+          "agent_name": "synthesizer",
+          "messages": [
+            "Built writer material pack with 5 sections and 10 citation notes."
+          ],
+          "next_node": "writer"
+        },
+        {
+          "agent_name": "writer",
+          "messages": [
+            "Generated a markdown draft via spark with 5 planned sections."
+          ],
+          "next_node": "reviewer"
+        },
+        {
+          "agent_name": "reviewer",
+          "messages": [
+            "Review completed with score 74; passed=False; mode=spark."
+          ],
+          "next_node": "writer"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>三题验收展示索引</title>
+  <style>
+    :root {
+      --ink: #10233b;
+      --muted: #60778f;
+      --line: rgba(16,35,59,0.12);
+      --card: rgba(255,255,255,0.88);
+      --page: linear-gradient(180deg, #edf4fb 0%, #f5efe0 100%);
+      --accent: #1e4e8c;
+      --shadow: 0 18px 48px rgba(16,35,59,0.1);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Noto Serif SC", "Source Han Serif SC", "PingFang SC", serif;
+      background: var(--page);
+      color: var(--ink);
+    }
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 40px 20px 56px;
+    }
+    header {
+      margin-bottom: 28px;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(34px, 4vw, 56px);
+    }
+    .subtitle {
+      margin: 0;
+      max-width: 860px;
+      color: var(--muted);
+      line-height: 1.8;
+    }
+    .grid {
+      display: grid;
+      gap: 18px;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    }
+    .card {
+      padding: 24px;
+      border-radius: 24px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+    }
+    .eyebrow {
+      font-size: 12px;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    h2 {
+      margin: 14px 0 10px;
+      font-size: 24px;
+      line-height: 1.35;
+    }
+    p {
+      margin: 0 0 18px;
+      color: var(--muted);
+      line-height: 1.75;
+    }
+    dl {
+      margin: 0 0 18px;
+      display: grid;
+      gap: 10px;
+    }
+    dl div {
+      padding-top: 10px;
+      border-top: 1px solid var(--line);
+    }
+    dt {
+      font-size: 12px;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    dd {
+      margin: 6px 0 0;
+      font-size: 16px;
+    }
+    .link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 16px;
+      border-radius: 999px;
+      text-decoration: none;
+      color: white;
+      background: var(--accent);
+    }
+    .disabled {
+      background: #93a3b5;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>三题验收展示索引</h1>
+      <p class="subtitle">汇总 acceptance 运行模式、分数、降级原因和单题展示页链接，适合答辩第一屏使用。</p>
+    </header>
+    <section class="grid"><article class="card">
+  <div class="eyebrow">部分降级</div>
+  <h2>帮我生成一篇热泵政策解读公众号文章</h2>
+  <p>该题已具备可展示的 acceptance 汇总结果。</p>
+  <dl><div><dt>runtime</dt><dd>planner=spark; writer=spark; reviewer=spark</dd></div><div><dt>review</dt><dd>passed=True; score=100</dd></div><div><dt>coverage</dt><dd>1</dd></div></dl>
+  <a href="../exports/20260514-234303-帮我生成一篇热泵政策解读公众号文章.display.html" class="link">打开展示页</a>
+</article><article class="card">
+  <div class="eyebrow">部分降级</div>
+  <h2>低温除湿干化技术在食品加工中的应用</h2>
+  <p>该题已具备可展示的 acceptance 汇总结果。</p>
+  <dl><div><dt>runtime</dt><dd>planner=spark; writer=spark; reviewer=spark</dd></div><div><dt>review</dt><dd>passed=True; score=95</dd></div><div><dt>coverage</dt><dd>1</dd></div></dl>
+  <a href="../exports/20260514-234336-低温除湿干化技术在食品加工中的应用.display.html" class="link">打开展示页</a>
+</article><article class="card">
+  <div class="eyebrow">部分降级</div>
+  <h2>吉康环境公司介绍</h2>
+  <p>该题已具备可展示的 acceptance 汇总结果。</p>
+  <dl><div><dt>runtime</dt><dd>planner=spark; writer=spark; reviewer=spark</dd></div><div><dt>review</dt><dd>passed=True; score=98</dd></div><div><dt>coverage</dt><dd>1</dd></div></dl>
+  <a href="../exports/20260514-234404-吉康环境公司介绍.display.html" class="link">打开展示页</a>
+</article></section>
+  </main>
+</body>
+</html>

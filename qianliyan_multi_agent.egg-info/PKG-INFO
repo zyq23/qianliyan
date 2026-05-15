@@ -1,0 +1,33 @@
+Metadata-Version: 2.4
+Name: qianliyan-multi-agent
+Version: 0.1.0
+Summary: A controllable multi-agent content generation workflow for enterprise WeChat articles.
+Requires-Python: <3.13,>=3.11
+Description-Content-Type: text/markdown
+Requires-Dist: pydantic<3.0,>=2.10
+Requires-Dist: pydantic-settings<3.0,>=2.6
+Requires-Dist: python-dotenv<2.0,>=1.0
+Provides-Extra: dev
+Requires-Dist: pytest<9.0,>=7.4; extra == "dev"
+Requires-Dist: pytest-asyncio<1.0,>=0.23; extra == "dev"
+Requires-Dist: ruff<1.0,>=0.11; extra == "dev"
+Provides-Extra: workflow
+Requires-Dist: langgraph<1.0,>=0.2; extra == "workflow"
+Requires-Dist: langchain-core<1.0,>=0.3; extra == "workflow"
+Provides-Extra: ingest
+Requires-Dist: httpx<1.0,>=0.27; extra == "ingest"
+Requires-Dist: beautifulsoup4<5.0,>=4.12; extra == "ingest"
+Requires-Dist: lxml<6.0,>=5.0; extra == "ingest"
+Requires-Dist: readability-lxml<1.0,>=0.8.1; extra == "ingest"
+Requires-Dist: tenacity<10.0,>=8.2; extra == "ingest"
+Provides-Extra: search
+Requires-Dist: tavily-python<1.0,>=0.5; extra == "search"
+Provides-Extra: rag
+Requires-Dist: faiss-cpu<2.0,>=1.8; extra == "rag"
+Requires-Dist: numpy<3.0,>=1.26; extra == "rag"
+Provides-Extra: llm
+Requires-Dist: websockets<16,>=12; extra == "llm"
+
+# qianliyan-multi-agent
+
+A controllable Python multi-agent workflow for enterprise content planning, retrieval, writing, and review.
